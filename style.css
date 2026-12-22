@@ -344,27 +344,66 @@ pre code {
   display: block;
   flex-shrink: 0;
 }
-.brand-mark .m-bg { fill: var(--sheet); }
-.brand-mark .m-rim { stroke: var(--faint); }
-.brand-mark .m-r1 { fill: var(--fill); }
-.brand-mark .m-r2 { fill: var(--ground); }
-.brand-mark .m-us { stroke: var(--past); }
-.brand-mark .m-un { fill: var(--sheet); stroke: var(--past); }
-.brand-mark .m-ms { stroke: var(--ink); }
-.brand-mark .m-mn { fill: var(--sheet); stroke: var(--ink); }
-.brand-mark .m-rr { fill: var(--sheet); stroke: var(--ink); }
-.brand-mark .m-rc { fill: var(--now); }
+.brand-mark .m-bg { fill: #1A1A1E; }
+.brand-mark .m-rim { stroke: #2B2B32; }
+.brand-mark .m-r1 { fill: #222228; }
+.brand-mark .m-r2 { fill: #282830; }
+.brand-mark .m-us { stroke: #9D9DA7; }
+.brand-mark .m-un { fill: #1A1A1E; stroke: #9D9DA7; }
+.brand-mark .m-ms { stroke: #FFFFFF; }
+.brand-mark .m-mn { fill: #1A1A1E; stroke: #FFFFFF; }
+.brand-mark .m-rr { fill: #1A1A1E; stroke: #FFFFFF; }
+.brand-mark .m-rc { fill: #8FAEF0; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme]) .brand-mark .m-rim { stroke: var(--edge); }
-  :root:not([data-theme]) .brand-mark .m-r1 { fill: var(--hov); }
-  :root:not([data-theme]) .brand-mark .m-r2 { fill: var(--fill); }
+  :root:not([data-theme]) .brand-mark .m-bg,
+  :root:not([data-theme]) .brand-mark .m-un,
+  :root:not([data-theme]) .brand-mark .m-mn,
+  :root:not([data-theme]) .brand-mark .m-rr { fill: #212126; }
+  :root:not([data-theme]) .brand-mark .m-rim { stroke: #42424C; }
+  :root:not([data-theme]) .brand-mark .m-r1 { fill: #282830; }
+  :root:not([data-theme]) .brand-mark .m-r2 { fill: #32323C; }
+  :root:not([data-theme]) .brand-mark .m-ms,
+  :root:not([data-theme]) .brand-mark .m-mn,
+  :root:not([data-theme]) .brand-mark .m-rr { stroke: #EDEDF0; }
 }
-:root[data-theme="dark"] .brand-mark .m-rim,
-:root[data-theme="paper-dark"] .brand-mark .m-rim { stroke: var(--edge); }
-:root[data-theme="dark"] .brand-mark .m-r1,
-:root[data-theme="paper-dark"] .brand-mark .m-r1 { fill: var(--hov); }
-:root[data-theme="dark"] .brand-mark .m-r2,
-:root[data-theme="paper-dark"] .brand-mark .m-r2 { fill: var(--fill); }
+:root[data-theme="dark"] .brand-mark .m-bg,
+:root[data-theme="dark"] .brand-mark .m-un,
+:root[data-theme="dark"] .brand-mark .m-mn,
+:root[data-theme="dark"] .brand-mark .m-rr { fill: #212126; }
+:root[data-theme="dark"] .brand-mark .m-rim { stroke: #42424C; }
+:root[data-theme="dark"] .brand-mark .m-r1 { fill: #282830; }
+:root[data-theme="dark"] .brand-mark .m-r2 { fill: #32323C; }
+:root[data-theme="dark"] .brand-mark .m-ms,
+:root[data-theme="dark"] .brand-mark .m-mn,
+:root[data-theme="dark"] .brand-mark .m-rr { stroke: #EDEDF0; }
+
+:root[data-theme="paper"] .brand-mark .m-bg,
+:root[data-theme="paper"] .brand-mark .m-un,
+:root[data-theme="paper"] .brand-mark .m-mn,
+:root[data-theme="paper"] .brand-mark .m-rr { fill: #2B2722; }
+:root[data-theme="paper"] .brand-mark .m-rim { stroke: #3A3229; }
+:root[data-theme="paper"] .brand-mark .m-r1 { fill: #342E27; }
+:root[data-theme="paper"] .brand-mark .m-r2 { fill: #3E362E; }
+:root[data-theme="paper"] .brand-mark .m-us,
+:root[data-theme="paper"] .brand-mark .m-un { stroke: #AC9E8B; }
+:root[data-theme="paper"] .brand-mark .m-ms,
+:root[data-theme="paper"] .brand-mark .m-mn,
+:root[data-theme="paper"] .brand-mark .m-rr { stroke: #FBF8F2; }
+:root[data-theme="paper"] .brand-mark .m-rc { fill: #D08A63; }
+
+:root[data-theme="paper-dark"] .brand-mark .m-bg,
+:root[data-theme="paper-dark"] .brand-mark .m-un,
+:root[data-theme="paper-dark"] .brand-mark .m-mn,
+:root[data-theme="paper-dark"] .brand-mark .m-rr { fill: #28231D; }
+:root[data-theme="paper-dark"] .brand-mark .m-rim { stroke: #54473A; }
+:root[data-theme="paper-dark"] .brand-mark .m-r1 { fill: #302921; }
+:root[data-theme="paper-dark"] .brand-mark .m-r2 { fill: #3A3229; }
+:root[data-theme="paper-dark"] .brand-mark .m-us,
+:root[data-theme="paper-dark"] .brand-mark .m-un { stroke: #AC9E8B; }
+:root[data-theme="paper-dark"] .brand-mark .m-ms,
+:root[data-theme="paper-dark"] .brand-mark .m-mn,
+:root[data-theme="paper-dark"] .brand-mark .m-rr { stroke: #E8E0D4; }
+:root[data-theme="paper-dark"] .brand-mark .m-rc { fill: #D08A63; }
 
 .topnav {
   display: flex;

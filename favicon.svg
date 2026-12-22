@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
   <style>
-    .bg { fill: #FFFFFF; }
-    .rim { stroke: #DCDCE2; }
-    .ring1 { fill: #F4F4F6; }
-    .ring2 { fill: #E7E7EC; }
-    .upper-s { stroke: #7E7E88; }
-    .upper-n { fill: #FFFFFF; stroke: #7E7E88; }
-    .main-s { stroke: #1A1A1E; }
-    .main-n { fill: #FFFFFF; stroke: #1A1A1E; }
-    .root-r { fill: #FFFFFF; stroke: #1A1A1E; }
-    .root-c { fill: #35569E; }
+    .bg { fill: #1A1A1E; }
+    .rim { stroke: #2B2B32; }
+    .ring1 { fill: #222228; }
+    .ring2 { fill: #282830; }
+    .upper-s { stroke: #9D9DA7; }
+    .upper-n { fill: #1A1A1E; stroke: #9D9DA7; }
+    .main-s { stroke: #FFFFFF; }
+    .main-n { fill: #1A1A1E; stroke: #FFFFFF; }
+    .root-r { fill: #1A1A1E; stroke: #FFFFFF; }
+    .root-c { fill: #8FAEF0; }
     @media (prefers-color-scheme: dark) {
-      .bg { fill: #1C1C21; }
-      .rim { stroke: #2B2B32; }
-      .ring1 { fill: #222228; }
-      .ring2 { fill: #282830; }
-      .upper-s { stroke: #85858F; }
-      .upper-n { fill: #1C1C21; stroke: #85858F; }
+      .bg { fill: #212126; }
+      .rim { stroke: #42424C; }
+      .ring1 { fill: #282830; }
+      .ring2 { fill: #32323C; }
+      .upper-s { stroke: #9D9DA7; }
+      .upper-n { fill: #212126; stroke: #9D9DA7; }
       .main-s { stroke: #EDEDF0; }
-      .main-n { fill: #1C1C21; stroke: #EDEDF0; }
-      .root-r { fill: #1C1C21; stroke: #EDEDF0; }
+      .main-n { fill: #212126; stroke: #EDEDF0; }
+      .root-r { fill: #212126; stroke: #EDEDF0; }
       .root-c { fill: #8FAEF0; }
     }
   </style>
