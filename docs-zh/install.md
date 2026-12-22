@@ -33,7 +33,7 @@ bun scripts/desktop-package.ts --sign -
 
 把 `dist/desktop/` 里的 `operad.app` 拖进「应用程序」文件夹，打开它。
 
-> `--sign -` 打出来的 App 只能在这台电脑上用。有 Apple 开发者证书的话，换成你的证书名。想让 App 自己更新，打包之前先问 Bot 怎么设置更新。
+> `--sign -` 打出来的 App 只能在这台电脑上用。有 Apple 开发者证书的话，换成你的证书名。想让 App 自己更新还要多做一步：等有了 Bot，问它怎么设置，再重新打包一次。
 
 ## 3. 确认装好了 {#3-check-that-it-works}
 

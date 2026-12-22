@@ -25,7 +25,7 @@ description: 在 Telegram 里和 Bot 聊，等你处理的事也会发过来。
    { "token": "<your token>" }
    ```
 
-4. 在 `~/.operad/telegram.json` 里写清谁可以发消息、发给哪个 Bot。数字是你的 Telegram 用户 id，`ada` 是这个 Bot 在 `~/.operad/bots.json` 里的名字：
+4. 在 `~/.operad/telegram.json` 里写清谁可以发消息、发给哪个 Bot。数字是你的 Telegram 用户 id，`ada` 是这个 Bot 的 id，也就是它在 `~/.operad/bots.json` 里列出的那个名字：
 
    ```json
    { "users": [123456789], "bot": "ada" }

@@ -97,7 +97,7 @@ operad serve install</code></pre>
 <p>In the same folder:</p>
 <pre data-ui><code class="lang-sh">bun scripts/desktop-package.ts --sign -</code></pre>
 <p>Move <code>operad.app</code> from <code>dist/desktop/</code> to your Applications folder and open it.</p>
-<blockquote><p><code>--sign -</code> makes an app for this computer only. If you have an Apple Developer ID, put its name there instead. For an app that updates itself, ask your bot how to set up updates before you build it.</p></blockquote>
+<blockquote><p><code>--sign -</code> makes an app for this computer only. If you have an Apple Developer ID, put its name there instead. Updates need one more step: once you have a bot, ask it how to set them up, and build the app again.</p></blockquote>
 <h2 id="3-check-that-it-works">3. Check that it works<a class="anchor" href="#3-check-that-it-works" aria-label="Link to this section">#</a></h2>
 <p>At the foot of the app's sidebar it says <strong>This computer</strong> with a green dot. If it does not, run:</p>
 <pre data-ui><code class="lang-sh">operad doctor</code></pre>

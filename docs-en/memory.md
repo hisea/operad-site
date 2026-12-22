@@ -19,7 +19,7 @@ A bot can also look back over your recent chats and suggest what to keep. Press 
 
 ## See and correct it
 
-Memory is plain text, one folder for each bot, under `~/.operad/bots/`. Ask the bot "what do you remember about me?" and correct what is wrong.
+Memory is plain text, one folder for each bot, under `~/.operad/bots/`, or in the bot's own folder if you gave it one. Ask the bot "what do you remember about me?" and correct what is wrong.
 
 What every bot should know, such as your name and how you like to work, goes in `~/.operad/profile.md`. You write that file. Bots read it and never change it.
 

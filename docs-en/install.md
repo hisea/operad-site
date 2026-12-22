@@ -33,7 +33,7 @@ bun scripts/desktop-package.ts --sign -
 
 Move `operad.app` from `dist/desktop/` to your Applications folder and open it.
 
-> `--sign -` makes an app for this computer only. If you have an Apple Developer ID, put its name there instead. For an app that updates itself, ask your bot how to set up updates before you build it.
+> `--sign -` makes an app for this computer only. If you have an Apple Developer ID, put its name there instead. Updates need one more step: once you have a bot, ask it how to set them up, and build the app again.
 
 ## 3. Check that it works
 

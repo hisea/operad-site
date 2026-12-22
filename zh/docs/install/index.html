@@ -97,7 +97,7 @@ operad serve install</code></pre>
 <p>还在这个文件夹里：</p>
 <pre data-ui><code class="lang-sh">bun scripts/desktop-package.ts --sign -</code></pre>
 <p>把 <code>dist/desktop/</code> 里的 <code>operad.app</code> 拖进「应用程序」文件夹，打开它。</p>
-<blockquote><p><code>--sign -</code> 打出来的 App 只能在这台电脑上用。有 Apple 开发者证书的话，换成你的证书名。想让 App 自己更新，打包之前先问 Bot 怎么设置更新。</p></blockquote>
+<blockquote><p><code>--sign -</code> 打出来的 App 只能在这台电脑上用。有 Apple 开发者证书的话，换成你的证书名。想让 App 自己更新还要多做一步：等有了 Bot，问它怎么设置，再重新打包一次。</p></blockquote>
 <h2 id="3-check-that-it-works">3. 确认装好了<a class="anchor" href="#3-check-that-it-works" aria-label="链接到本节">#</a></h2>
 <p>App 侧栏最下面写着<strong>这台电脑</strong>，旁边是绿点，就说明好了。不是的话，运行：</p>
 <pre data-ui><code class="lang-sh">operad doctor</code></pre>

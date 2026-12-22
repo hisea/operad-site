@@ -25,7 +25,7 @@ You do this once, on the computer with the server.
    { "token": "<your token>" }
    ```
 
-4. Say who may write, and to which bot, in `~/.operad/telegram.json`. The number is your Telegram user id, and `ada` is the bot's name in `~/.operad/bots.json`:
+4. Say who may write, and to which bot, in `~/.operad/telegram.json`. The number is your Telegram user id, and `ada` is the bot's id, the name it is listed under in `~/.operad/bots.json`:
 
    ```json
    { "users": [123456789], "bot": "ada" }

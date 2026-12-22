@@ -21,7 +21,7 @@ Changing the agent starts a new chat. The bot keeps its memory.
 - **Edit its folder**: writes in its own folder, and asks before it runs a command.
 - **Full access**: does everything that is not forbidden, without asking.
 
-Start with **Ask first**. If you find yourself always saying yes, raise it. Some agents work only with full access; the app says so when you choose them.
+A new bot has the middle one. Choose **Ask first** if you want to see every change coming, and raise it when you find yourself always saying yes. Codex and Grok work only with full access; the app says so when you choose them.
 
 Whatever you choose, a bot cannot accept a task for you.
 
@@ -34,7 +34,7 @@ Press the plus beside the open bot, or type `/new`. **Close topic** puts one awa
 ## Teach it something
 
 - **Skills** are folders with instructions for one kind of work, such as how you write release notes. Add them in the bot's settings. Bots on Claude Code and pi can use them.
-- **Tool servers** connect a bot to other programs through MCP. Ask the bot to add one, or do it in its settings. If a server's tools change later, it is switched off until you agree to the change.
+- **Tool servers** connect a bot to other programs through MCP. Ask the bot to add one, or do it in its settings. Bots on Claude Code and pi can use these, too. If a server's tools change later, it is switched off until you agree to the change.
 
 ## While it is replying
 

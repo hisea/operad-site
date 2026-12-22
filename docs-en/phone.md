@@ -65,4 +65,4 @@ Making a bot and changing its settings is done on the desktop for now.
 
 ## Leave
 
-**Unpair**, in the phone's settings, removes the server and its key from the phone.
+**Unpair**, in the phone's settings, leaves this server and deletes its key from the phone.
