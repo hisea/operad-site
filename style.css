@@ -561,6 +561,7 @@ h1 {
   line-height: 1.08;
   max-width: 24ch;
 }
+.nb { white-space: nowrap; }
 :lang(zh) h1 {
   font-size: clamp(32px, 3.8vw, 46px);
   max-width: none;
