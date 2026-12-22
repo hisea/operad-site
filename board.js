@@ -1,4 +1,4 @@
-/* operad.io — theme switcher, screenshot view tabs, and interactive Tasks well.
+/* operad.io — theme switcher and interactive Tasks well.
  * Zero external requests, zero tracking, progressive enhancement.
  */
 (function () {
@@ -30,25 +30,6 @@
   var mq = window.matchMedia("(prefers-color-scheme: dark)");
   if (mq.addEventListener) mq.addEventListener("change", syncSwatches);
   syncSwatches();
-
-  /* ---------- Hero screenshot view switcher (Inbox / Wiki) ---------- */
-  var shotTabs = document.querySelectorAll("[data-shot-tab]");
-  var shotPanels = document.querySelectorAll("[data-shot-panel]");
-  var shotCap = document.getElementById("shot-caption");
-  shotTabs.forEach(function (tab) {
-    tab.addEventListener("click", function () {
-      var target = tab.getAttribute("data-shot-tab");
-      shotTabs.forEach(function (t) {
-        t.setAttribute("aria-selected", t === tab ? "true" : "false");
-      });
-      shotPanels.forEach(function (p) {
-        p.hidden = p.getAttribute("data-shot-panel") !== target;
-      });
-      if (shotCap && tab.getAttribute("data-caption")) {
-        shotCap.textContent = tab.getAttribute("data-caption");
-      }
-    });
-  });
 
   /* ---------- Interactive Tasks well (ADR 0002 D2 exact words) ---------- */
   var filterTabs = document.querySelectorAll("[data-task-filter]");

@@ -6,7 +6,8 @@ The site brings operad's desktop and iPhone design system straight to the web: *
 
 - **Typography.** Self-hosted OFL `Newsreader` for editorial titles (and reading prose in the paper themes), `Geist` for interface and body text, and `JetBrains Mono` for task IDs (`261221-a4f2`), commands, and config — with PingFang SC / Songti SC / Noto fallbacks for Chinese and zero external requests.
 - **Four built-in themes.** Follows system `prefers-color-scheme` automatically (`Light` and `Dark`) and offers a four-swatch theme switcher (`Light`, `Dark`, `Paper`, `Paper dark`) matching `Settings > Theme`, paired with theme-matched real native screenshots of the new macOS and iPhone apps.
-- **Real product, exact words.** Every app label, state (`Queued`, `Working`, `Pending`, `Done`, `Closed`), step (`Code`, `Checks`, `Review`, `Merge`), filter (`Active`, `Done`, `Closed`, `Scheduled`), and action (`Done`, `Run checks again`, `Done anyway`) follows ADR 0002 D2 in both English and Simplified Chinese. The interactive Tasks well demonstrates both normal acceptance and the confirmation guard when checks fail.
+- **Focused hero.** Short `Newsreader` title, one short line below it, two buttons (`Run from source`, `Read the manual`), and one theme-matched desktop Inbox screenshot directly beneath — nothing else crowding the fold.
+- **Real product, exact words.** Every app label, state (`Queued`, `Working`, `Pending`, `Done`, `Closed`), step (`Code`, `Checks`, `Review`, `Merge`), filter (`Active`, `Done`, `Closed`, `Scheduled`), and action (`Done`, `Run checks again`, `Done anyway`) follows ADR 0002 D2 in both English and Simplified Chinese. Supported agents listed are Claude Code, Codex, pi, Grok and agy (Antigravity). The interactive Tasks well demonstrates both normal acceptance and the confirmation guard when checks fail.
 - **Zero tracking, no build step.** Plain HTML, CSS, and one small progressive-enhancement script (`board.js`). Old 0.6.x DMG links and analytics beacons are removed.
 
 ## Preview
@@ -21,14 +22,19 @@ Then open the local URL printed by `serve` (e.g. `/` for English, `/zh/` for Chi
 
 Captured in headless Chrome at desktop (1440px) and phone (390px) widths (in `screenshots/`, gitignored):
 
-- `screenshots/en-desktop-light.png` — English desktop, Light theme
-- `screenshots/en-desktop-dark.png` — English desktop, Dark theme
-- `screenshots/en-desktop-paper.png` — English desktop, Paper theme
-- `screenshots/en-phone-light.png` — English phone (390px), Light theme
-- `screenshots/en-phone-dark.png` — English phone (390px), Dark theme
-- `screenshots/zh-desktop-light.png` — Chinese desktop, Light theme
-- `screenshots/zh-desktop-dark.png` — Chinese desktop, Dark theme
-- `screenshots/zh-phone-light.png` — Chinese phone (390px), Light theme
+- `screenshots/en-hero-light.png` — English desktop above the fold (1440×900), Light theme
+- `screenshots/en-hero-dark.png` — English desktop above the fold (1440×900), Dark theme
+- `screenshots/en-hero-paper.png` — English desktop above the fold (1440×900), Paper theme
+- `screenshots/zh-hero-light.png` — Chinese desktop above the fold (1440×900), Light theme
+- `screenshots/zh-hero-dark.png` — Chinese desktop above the fold (1440×900), Dark theme
+- `screenshots/en-desktop-light.png` — English desktop full page, Light theme
+- `screenshots/en-desktop-dark.png` — English desktop full page, Dark theme
+- `screenshots/en-desktop-paper.png` — English desktop full page, Paper theme
+- `screenshots/en-phone-light.png` — English phone (390px) full page, Light theme
+- `screenshots/en-phone-dark.png` — English phone (390px) full page, Dark theme
+- `screenshots/zh-desktop-light.png` — Chinese desktop full page, Light theme
+- `screenshots/zh-desktop-dark.png` — Chinese desktop full page, Dark theme
+- `screenshots/zh-phone-light.png` — Chinese phone (390px) full page, Light theme
 - `screenshots/docs-desktop-light.png` — Restyled manual, Light theme
 - `screenshots/docs-desktop-dark.png` — Restyled manual, Dark theme
 
