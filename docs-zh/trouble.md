@@ -47,4 +47,4 @@ operad 是在全新的仓库副本里跑测试的。找找有什么只在你硬�
 
 ## 还是不行 {#still-stuck}
 
-看看 `~/.operad/serve.log` 的末尾，或者到 [GitHub](https://github.com/operad-io/operad/issues) 上提个问题。贴日志之前，先把名字、路径和密钥去掉。
+看看 `~/.operad/serve.log` 的末尾，或者到 [GitHub](https://github.com/hisea/operad/issues) 上提个问题。贴日志之前，先把名字、路径和密钥去掉。

@@ -14,7 +14,7 @@ operad has two parts: a server that does the work, and apps that show it. Both r
 ## 1. Start the server
 
 ```sh
-git clone https://github.com/operad-io/operad
+git clone https://github.com/hisea/operad
 cd operad
 bun install
 bun link

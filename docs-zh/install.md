@@ -14,7 +14,7 @@ operad 分两部分：干活的服务器，和让你看到进展的 App。两样
 ## 1. 启动服务器 {#1-start-the-server}
 
 ```sh
-git clone https://github.com/operad-io/operad
+git clone https://github.com/hisea/operad
 cd operad
 bun install
 bun link

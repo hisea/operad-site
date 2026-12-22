@@ -47,4 +47,4 @@ operad tests in a fresh copy of the repository. Look for something that is only 
 
 ## Still stuck
 
-Look at the end of `~/.operad/serve.log`, or open an issue on [GitHub](https://github.com/operad-io/operad/issues). Take out names, paths and keys before you post a log.
+Look at the end of `~/.operad/serve.log`, or open an issue on [GitHub](https://github.com/hisea/operad/issues). Take out names, paths and keys before you post a log.

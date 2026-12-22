@@ -18,7 +18,7 @@ import { resolve, dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const SITE = "https://operad.io";
-const REPO = "https://github.com/operad-io/operad";
+const REPO = "https://github.com/hisea/operad";
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, "..");
 const srcArg = process.argv[2] || process.env.OPERAD_DOCS;

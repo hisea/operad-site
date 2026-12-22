@@ -25,4 +25,4 @@ The same documentation in Chinese (中文文档): [https://operad.io/zh/docs/](h
 
 ## Source
 
-- [GitHub](https://github.com/operad-io/operad): the operad repository
+- [GitHub](https://github.com/hisea/operad): the operad repository
