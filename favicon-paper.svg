@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <style>
+    .bg { fill: #2B2722; }
+    .ring1 { fill: #342E27; }
+    .ring2 { fill: #3E362E; }
+    .upper-s { stroke: #AC9E8B; }
+    .upper-n { fill: #2B2722; stroke: #AC9E8B; }
+    .main-s { stroke: #FBF8F2; }
+    .main-n { fill: #2B2722; stroke: #FBF8F2; }
+    .root-r { fill: #2B2722; stroke: #FBF8F2; }
+    .root-c { fill: #D08A63; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #28231D; }
+      .ring1 { fill: #302921; }
+      .ring2 { fill: #3A3229; }
+      .upper-s { stroke: #AC9E8B; }
+      .upper-n { fill: #28231D; stroke: #AC9E8B; }
+      .main-s { stroke: #E8E0D4; }
+      .main-n { fill: #28231D; stroke: #E8E0D4; }
+      .root-r { fill: #28231D; stroke: #E8E0D4; }
+      .root-c { fill: #D08A63; }
+    }
+  </style>
+  <defs>
+    <clipPath id="squircle"><rect width="100" height="100" rx="22.5"/></clipPath>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect class="bg" width="100" height="100"/>
+    <circle class="ring1" cx="55" cy="74" r="46"/>
+    <circle class="ring2" cx="55" cy="74" r="27"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path class="upper-s" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/>
+      <path class="main-s" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/>
+    </g>
+    <circle class="upper-n" cx="24" cy="22" r="5.2" stroke-width="3.4"/>
+    <circle class="upper-n" cx="45" cy="22" r="5.2" stroke-width="3.4"/>
+    <circle class="main-n" cx="34" cy="45" r="6.4" stroke-width="4"/>
+    <circle class="main-n" cx="55" cy="45" r="6.4" stroke-width="4"/>
+    <circle class="main-n" cx="76" cy="45" r="6.4" stroke-width="4"/>
+    <circle class="root-r" cx="55" cy="74" r="11.2" stroke-width="4.6"/>
+    <circle class="root-c" cx="55" cy="74" r="5"/>
+  </g>
+</svg>

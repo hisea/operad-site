@@ -29,6 +29,21 @@ Light and dark renders of `favicon.svg` at 16×16, 32×32, and 512×512 px (in `
 ![New operad mark in Light theme at 512, 32, and 16 px](screenshots/mark-specimen-light.png)
 ![New operad mark in Dark theme at 512, 32, and 16 px](screenshots/mark-specimen-dark.png)
 
+### Paper and Paper dark edition (`favicon-paper.svg`)
+
+Built from the `paper` and `paper-dark` tokens (`#2B2722` espresso / `#28231D` dark walnut tile, `#FBF8F2` / `#E8E0D4` warm cream tree, `#AC9E8B` upper leaves, `#D08A63` copper-russet root core, no outer stroke), plus a `paper` terracotta russet (`#9A4A2B` `pri` tile, `#FFFAF4` tree, `#E3B34F` ochre core) alternative:
+
+| Size | Paper | Paper dark | Paper (russet) |
+|---|---|---|---|
+| 16 × 16 px | `screenshots/mark-paper-16.png` | `screenshots/mark-paper-dark-16.png` | `screenshots/mark-paper-russet-16.png` |
+| 32 × 32 px | `screenshots/mark-paper-32.png` | `screenshots/mark-paper-dark-32.png` | `screenshots/mark-paper-russet-32.png` |
+| 512 × 512 px | `screenshots/mark-paper-512.png` | `screenshots/mark-paper-dark-512.png` | `screenshots/mark-paper-russet-512.png` |
+| Specimen | `screenshots/mark-specimen-paper.png` | `screenshots/mark-specimen-paper-dark.png` | `screenshots/mark-specimen-paper-russet.png` |
+
+![New operad mark in Paper theme at 512, 32, and 16 px](screenshots/mark-specimen-paper.png)
+![New operad mark in Paper dark theme at 512, 32, and 16 px](screenshots/mark-specimen-paper-dark.png)
+![New operad mark in Paper russet at 512, 32, and 16 px](screenshots/mark-specimen-paper-russet.png)
+
 ## Preview
 
 ```sh
