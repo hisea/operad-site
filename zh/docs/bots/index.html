@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot · operad 文档</title>
+<meta name="description" content="新建 Bot，决定它能自己做到哪一步，再给它技能和工具。">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://operad.io/zh/docs/bots/">
+<link rel="alternate" hreflang="en" href="https://operad.io/docs/bots/">
+<link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/bots/">
+<link rel="alternate" hreflang="x-default" href="https://operad.io/docs/bots/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="operad">
+<meta property="og:title" content="Bot · operad 文档">
+<meta property="og:description" content="新建 Bot，决定它能自己做到哪一步，再给它技能和工具。">
+<meta property="og:url" content="https://operad.io/zh/docs/bots/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://operad.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bot · operad 文档">
+<meta name="twitter:description" content="新建 Bot，决定它能自己做到哪一步，再给它技能和工具。">
+<meta name="twitter:image" content="https://operad.io/og.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Bot",
+ "description": "新建 Bot，决定它能自己做到哪一步，再给它技能和工具。",
+ "inLanguage": "zh-CN",
+ "url": "https://operad.io/zh/docs/bots/",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "operad",
+  "url": "https://operad.io/"
+ }
+}
+</script>
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../docs.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+
+<header class="top board">
+  <a class="tile logo" href="../../../zh/" aria-label="operad，回到首页"><svg class="brand-mark" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><defs><clipPath id="mk-h"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-h)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g></svg></a>
+  <nav class="tile links" aria-label="章节">
+    <a href="../../../zh/">首页</a>
+    <a href="../" aria-current="true">文档</a>
+    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <a class="gh lang" href="../../../docs/bots/" hreflang="en" lang="en" aria-label="English" title="English"><span>EN</span><i>/</i><b>中</b></a>
+  </nav>
+  <a class="tile go" href="../../../zh/#install">开始用</a>
+</header>
+
+<div class="docs">
+  <aside class="tile side" aria-label="文档">
+    <details class="side-nav" open>
+      <summary class="s3">文档</summary>
+      <ul>
+        <li><a href="../">概览</a></li>
+        <li><a href="../install/">安装 operad</a></li>
+        <li><a href="../first-task/">第一个项目和任务</a></li>
+        <li><a href="../phone/">手机</a></li>
+        <li><a href="../bots/" aria-current="page">Bot</a></li>
+        <li><a href="../accept/">查看和验收</a></li>
+        <li><a href="../memory/">记忆和知识库</a></li>
+        <li><a href="../scheduled/">定时做的事</a></li>
+        <li><a href="../telegram/">Telegram</a></li>
+        <li><a href="../machines/">别的机器</a></li>
+        <li><a href="../trouble/">出问题的时候</a></li>
+      </ul>
+    </details>
+  </aside>
+  <script>if (matchMedia("(max-width: 860px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
+
+  <main class="tile paper doc" id="top">
+<h1 id="bots">Bot</h1>
+<p>Bot 是一段不会结束的聊天。它记得你的习惯，替你在项目里开任务，也能到点自己去做事。</p>
+<p>一开始有一个就够了。等有了另一类事情再加第二个，比如一个管代码，一个管你读的东西。</p>
+<h2 id="make-one">新建一个<a class="anchor" href="#make-one" aria-label="链接到本节">#</a></h2>
+<p>点 <strong>Bot</strong> 旁边的加号，起个名字、选个 Agent 就行。其余的以后都能在它的<strong>设置</strong>里改。</p>
+<p>换 Agent 会开始新的对话，Bot 的记忆会留着。</p>
+<h2 id="how-far-it-may-go">它能自己做到哪一步<a class="anchor" href="#how-far-it-may-go" aria-label="链接到本节">#</a></h2>
+<p><strong>权限</strong>决定哪些事它不用问你：</p>
+<ul><li><strong>先问我</strong>：可以读文件，要写之前先问你。</li><li><strong>可改自己的文件夹</strong>：自己文件夹里的随便写，运行命令前先问你。</li><li><strong>完全放开</strong>：没有明确禁止的都直接做，不问。</li></ul>
+<p>建议从<strong>先问我</strong>开始。发现自己每次都点同意，再往上调。有的 Agent 只能用「完全放开」，选它的时候 App 会告诉你。</p>
+<p>不管选哪一档，Bot 都不能替你验收任务。</p>
+<h2 id="give-each-subject-its-own-chat">一件事一个话题<a class="anchor" href="#give-each-subject-its-own-chat" aria-label="链接到本节">#</a></h2>
+<p>话题把不同的事分开聊。每个话题里 Bot 的记忆是同一份，但说过的话不会混在一起。</p>
+<p>点开着的 Bot 旁边的加号，或者输入 <code>/new</code>。聊完了点<strong>关闭话题</strong>收起来，要用再点<strong>重新打开</strong>。</p>
+<h2 id="teach-it-something">教它本事<a class="anchor" href="#teach-it-something" aria-label="链接到本节">#</a></h2>
+<ul><li><strong>技能</strong>是一个文件夹，里面写着某一类事该怎么做，比如你的发布说明怎么写。在 Bot 的设置里加。目前 Claude Code 和 pi 上的 Bot 能用。</li><li><strong>工具服务</strong>通过 MCP 把 Bot 接到别的程序上。可以让 Bot 帮你加，也可以自己在设置里加。以后它的工具要是变了，会先停用，等你同意了再开。</li></ul>
+<h2 id="while-it-is-replying">它正在回复的时候<a class="anchor" href="#while-it-is-replying" aria-label="链接到本节">#</a></h2>
+<p>你可以接着打字。消息会等它回复完再发，在那之前可以<strong>编辑</strong>、<strong>撤回</strong>，也可以点<strong>发送</strong>马上发出去。点<strong>停止</strong>会打断这次回复。</p>
+<p>只想在这段聊天里换个模型，点输入框里的模型名。</p>
+    <nav class="pn" aria-label="上一页和下一页">
+      <a class="prev" href="../phone/"><small>上一页</small>手机</a>
+      <a class="next" href="../accept/"><small>下一页</small>查看和验收</a>
+    </nav>
+  </main>
+  <aside class="tile toc-wrap"><nav class="toc" aria-label="本页目录"><p class="s3">本页目录</p><ul><li class="l2"><a href="#make-one">新建一个</a></li><li class="l2"><a href="#how-far-it-may-go">它能自己做到哪一步</a></li><li class="l2"><a href="#give-each-subject-its-own-chat">一件事一个话题</a></li><li class="l2"><a href="#teach-it-something">教它本事</a></li><li class="l2"><a href="#while-it-is-replying">它正在回复的时候</a></li></ul></nav></aside>
+</div>
+
+<footer class="foot docs-foot">
+  <p class="fnote">operad.io · <a href="../../../zh/">首页</a> · <a href="https://github.com/operad-io/operad">GitHub</a></p>
+</footer>
+
+</body>
+</html>

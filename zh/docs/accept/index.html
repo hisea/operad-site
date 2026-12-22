@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>查看和验收 · operad 文档</title>
+<meta name="description" content="验收之前看什么，以及怎么让一部分活不经过你就合并。">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://operad.io/zh/docs/accept/">
+<link rel="alternate" hreflang="en" href="https://operad.io/docs/accept/">
+<link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/accept/">
+<link rel="alternate" hreflang="x-default" href="https://operad.io/docs/accept/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="operad">
+<meta property="og:title" content="查看和验收 · operad 文档">
+<meta property="og:description" content="验收之前看什么，以及怎么让一部分活不经过你就合并。">
+<meta property="og:url" content="https://operad.io/zh/docs/accept/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://operad.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="查看和验收 · operad 文档">
+<meta name="twitter:description" content="验收之前看什么，以及怎么让一部分活不经过你就合并。">
+<meta name="twitter:image" content="https://operad.io/og.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "查看和验收",
+ "description": "验收之前看什么，以及怎么让一部分活不经过你就合并。",
+ "inLanguage": "zh-CN",
+ "url": "https://operad.io/zh/docs/accept/",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "operad",
+  "url": "https://operad.io/"
+ }
+}
+</script>
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../docs.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+
+<header class="top board">
+  <a class="tile logo" href="../../../zh/" aria-label="operad，回到首页"><svg class="brand-mark" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><defs><clipPath id="mk-h"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-h)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g></svg></a>
+  <nav class="tile links" aria-label="章节">
+    <a href="../../../zh/">首页</a>
+    <a href="../" aria-current="true">文档</a>
+    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <a class="gh lang" href="../../../docs/accept/" hreflang="en" lang="en" aria-label="English" title="English"><span>EN</span><i>/</i><b>中</b></a>
+  </nav>
+  <a class="tile go" href="../../../zh/#install">开始用</a>
+</header>
+
+<div class="docs">
+  <aside class="tile side" aria-label="文档">
+    <details class="side-nav" open>
+      <summary class="s3">文档</summary>
+      <ul>
+        <li><a href="../">概览</a></li>
+        <li><a href="../install/">安装 operad</a></li>
+        <li><a href="../first-task/">第一个项目和任务</a></li>
+        <li><a href="../phone/">手机</a></li>
+        <li><a href="../bots/">Bot</a></li>
+        <li><a href="../accept/" aria-current="page">查看和验收</a></li>
+        <li><a href="../memory/">记忆和知识库</a></li>
+        <li><a href="../scheduled/">定时做的事</a></li>
+        <li><a href="../telegram/">Telegram</a></li>
+        <li><a href="../machines/">别的机器</a></li>
+        <li><a href="../trouble/">出问题的时候</a></li>
+      </ul>
+    </details>
+  </aside>
+  <script>if (matchMedia("(max-width: 860px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
+
+  <main class="tile paper doc" id="top">
+<h1 id="reviewing-and-accepting-work">查看和验收</h1>
+<p>任务没有验收，就不会进你的主分支。刚开始每一个都由你来验收。以后哪些不用看了，再慢慢放手。</p>
+<h2 id="what-waits-for-you">等你处理的<a class="anchor" href="#what-waits-for-you" aria-label="链接到本节">#</a></h2>
+<p>需要你的事都在<strong>收件箱</strong>里：做完的任务、Agent 的提问、Bot 提议的改动。收件箱是空的，就说明没有谁在等你。</p>
+<h2 id="before-you-press-done">点「完成」之前<a class="anchor" href="#before-you-press-done" aria-label="链接到本节">#</a></h2>
+<ol><li><strong>看 Agent 的最后一条消息。</strong>它会说做了什么，往往也会说哪些没做。</li><li><strong>看「测试」。</strong>「通过」的意思是：在一份全新的仓库副本里，你自己的测试跑过了这次改动。</li><li><strong>看「审查」</strong>，如果项目开了这一步。另一个 Agent 读过改动，列出了它发现的问题。</li><li><strong>看改动本身</strong>，挑你在意的地方看。</li></ol>
+<p>有哪里不明白，直接在任务里问，做这件活的 Agent 会回答你。</p>
+<h2 id="what-the-findings-mean">问题分几级<a class="anchor" href="#what-the-findings-mean" aria-label="链接到本节">#</a></h2>
+<ul><li><strong>严重</strong>和<strong>重要</strong>：确实有错。任务会自己退回去改。</li><li><strong>次要</strong>和<strong>细节</strong>：小地方，不耽误合并。</li></ul>
+<p>退回几次还没改好，任务会停下来等你。</p>
+<h2 id="when-done-asks-again">「完成」又问了一遍<a class="anchor" href="#when-done-asks-again" aria-label="链接到本节">#</a></h2>
+<p>测试没通过，或者还有严重的问题没解决，会出现<strong>仍然完成</strong>。你可以坚持，任务里会记下这是你的决定。Agent 没有这个权力。</p>
+<h2 id="let-work-be-merged-without-you">让一部分活不经过你<a class="anchor" href="#let-work-be-merged-without-you" aria-label="链接到本节">#</a></h2>
+<p>有三种放手的办法，都是项目的设置。想用哪一种，问 Bot 写在哪里，你自己写进去，因为 Agent 不能自己打开这些：</p>
+<ul><li><strong>审查没问题就合并。</strong>另一个 Agent 读过，没发现严重的问题，就合并。项目只要开了审查，就是这样。</li><li><strong>带任务的 Agent 可以验收。</strong>适合你用自己的 Agent 会话来规划，再让它盯着任务。</li><li><strong>测试通过就合并。</strong>只适合测试真的能抓住错误的项目。</li></ul>
+<blockquote><p><strong>重要的地方留给自己。</strong>可以指定一些文件，只要改到它们就一定等你，比如设置、支付代码、设计决定。上面开了什么都不影响这一条。</p></blockquote>
+<h2 id="if-you-change-your-mind">合并了又后悔<a class="anchor" href="#if-you-change-your-mind" aria-label="链接到本节">#</a></h2>
+<p>合并就是 git 里一次普通的合并。让 Bot 撤掉它，它会开一个任务去做。</p>
+    <nav class="pn" aria-label="上一页和下一页">
+      <a class="prev" href="../bots/"><small>上一页</small>Bot</a>
+      <a class="next" href="../memory/"><small>下一页</small>记忆和知识库</a>
+    </nav>
+  </main>
+  <aside class="tile toc-wrap"><nav class="toc" aria-label="本页目录"><p class="s3">本页目录</p><ul><li class="l2"><a href="#what-waits-for-you">等你处理的</a></li><li class="l2"><a href="#before-you-press-done">点「完成」之前</a></li><li class="l2"><a href="#what-the-findings-mean">问题分几级</a></li><li class="l2"><a href="#when-done-asks-again">「完成」又问了一遍</a></li><li class="l2"><a href="#let-work-be-merged-without-you">让一部分活不经过你</a></li><li class="l2"><a href="#if-you-change-your-mind">合并了又后悔</a></li></ul></nav></aside>
+</div>
+
+<footer class="foot docs-foot">
+  <p class="fnote">operad.io · <a href="../../../zh/">首页</a> · <a href="https://github.com/operad-io/operad">GitHub</a></p>
+</footer>
+
+</body>
+</html>

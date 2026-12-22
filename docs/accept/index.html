@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reviewing and accepting work · operad docs</title>
+<meta name="description" content="What to look at before you accept a task, and how to let some work be merged without you.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://operad.io/docs/accept/">
+<link rel="alternate" hreflang="en" href="https://operad.io/docs/accept/">
+<link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/accept/">
+<link rel="alternate" hreflang="x-default" href="https://operad.io/docs/accept/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="operad">
+<meta property="og:title" content="Reviewing and accepting work · operad docs">
+<meta property="og:description" content="What to look at before you accept a task, and how to let some work be merged without you.">
+<meta property="og:url" content="https://operad.io/docs/accept/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://operad.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reviewing and accepting work · operad docs">
+<meta name="twitter:description" content="What to look at before you accept a task, and how to let some work be merged without you.">
+<meta name="twitter:image" content="https://operad.io/og.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Reviewing and accepting work",
+ "description": "What to look at before you accept a task, and how to let some work be merged without you.",
+ "inLanguage": "en",
+ "url": "https://operad.io/docs/accept/",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "operad",
+  "url": "https://operad.io/"
+ }
+}
+</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../docs.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+
+<header class="top board">
+  <a class="tile logo" href="../../" aria-label="operad, home"><svg class="brand-mark" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><defs><clipPath id="mk-h"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-h)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g></svg></a>
+  <nav class="tile links" aria-label="Sections">
+    <a href="../../">Home</a>
+    <a href="../" aria-current="true">Docs</a>
+    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <a class="gh lang" href="../../zh/docs/accept/" hreflang="zh-CN" lang="zh-CN" aria-label="中文" title="中文"><b>EN</b><i>/</i><span>中</span></a>
+  </nav>
+  <a class="tile go" href="../../#install">Run it</a>
+</header>
+
+<div class="docs">
+  <aside class="tile side" aria-label="Documentation">
+    <details class="side-nav" open>
+      <summary class="s3">Docs</summary>
+      <ul>
+        <li><a href="../">Overview</a></li>
+        <li><a href="../install/">Install operad</a></li>
+        <li><a href="../first-task/">Your first project and task</a></li>
+        <li><a href="../phone/">Your phone</a></li>
+        <li><a href="../bots/">Bots</a></li>
+        <li><a href="../accept/" aria-current="page">Reviewing and accepting work</a></li>
+        <li><a href="../memory/">Memory and the wiki</a></li>
+        <li><a href="../scheduled/">Work that repeats</a></li>
+        <li><a href="../telegram/">Telegram</a></li>
+        <li><a href="../machines/">Other machines</a></li>
+        <li><a href="../trouble/">When something goes wrong</a></li>
+      </ul>
+    </details>
+  </aside>
+  <script>if (matchMedia("(max-width: 860px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
+
+  <main class="tile paper doc" id="top">
+<h1 id="reviewing-and-accepting-work">Reviewing and accepting work</h1>
+<p>Nothing reaches your main branch before the task is accepted. At first you do that yourself, every time. Later you can hand over the parts you no longer need to look at.</p>
+<h2 id="what-waits-for-you">What waits for you<a class="anchor" href="#what-waits-for-you" aria-label="Link to this section">#</a></h2>
+<p>The <strong>Inbox</strong> has everything that needs you: finished tasks, questions from agents, and changes a bot suggests. When it is empty, nobody is waiting.</p>
+<h2 id="before-you-press-done">Before you press Done<a class="anchor" href="#before-you-press-done" aria-label="Link to this section">#</a></h2>
+<ol><li><strong>Read the agent's last message.</strong> It says what was done, and often what was not.</li><li><strong>Look at Checks.</strong> <em>Passed</em> means your own tests ran on this change, in a fresh copy of the repository.</li><li><strong>Look at Review</strong>, if your project has one. Another agent read the change and listed what it found.</li><li><strong>Read the change</strong> where it matters to you.</li></ol>
+<p>Not sure about something? Ask in the task. The agent that did the work answers.</p>
+<h2 id="what-the-findings-mean">What the findings mean<a class="anchor" href="#what-the-findings-mean" aria-label="Link to this section">#</a></h2>
+<ul><li><strong>critical</strong> and <strong>major</strong>: something is wrong. The task goes back to work by itself.</li><li><strong>minor</strong> and <strong>nit</strong>: small things. They do not hold up the work.</li></ul>
+<p>If a task was sent back several times and still is not right, it stops and waits for you.</p>
+<h2 id="when-done-asks-again">When Done asks again<a class="anchor" href="#when-done-asks-again" aria-label="Link to this section">#</a></h2>
+<p><strong>Done anyway</strong> appears when the checks failed or a serious finding is still open. You may go on, and the task remembers that you did. An agent cannot.</p>
+<h2 id="let-work-be-merged-without-you">Let work be merged without you<a class="anchor" href="#let-work-be-merged-without-you" aria-label="Link to this section">#</a></h2>
+<p>There are three steps up, each a setting of the project. Ask your bot for the one you want, and where to write it: agents may not turn these on themselves.</p>
+<ul><li><strong>A clean review is enough.</strong> When another agent reads the change and finds nothing serious, it is merged. This is what happens as soon as a project has a review.</li><li><strong>The agent that leads the work may accept.</strong> For when you plan with your own agent session and let it follow the tasks.</li><li><strong>Passing checks are enough.</strong> Only for projects where your tests really catch mistakes.</li></ul>
+<blockquote><p><strong>Keep the last word on what matters.</strong> You can name files that always wait for you, such as your settings, your payment code or your design decisions. This holds whatever else you turned on.</p></blockquote>
+<h2 id="if-you-change-your-mind">If you change your mind<a class="anchor" href="#if-you-change-your-mind" aria-label="Link to this section">#</a></h2>
+<p>A merged change is an ordinary merge in git. Ask a bot to undo it, and it opens a task that does.</p>
+    <nav class="pn" aria-label="Previous and next">
+      <a class="prev" href="../bots/"><small>Previous</small>Bots</a>
+      <a class="next" href="../memory/"><small>Next</small>Memory and the wiki</a>
+    </nav>
+  </main>
+  <aside class="tile toc-wrap"><nav class="toc" aria-label="On this page"><p class="s3">On this page</p><ul><li class="l2"><a href="#what-waits-for-you">What waits for you</a></li><li class="l2"><a href="#before-you-press-done">Before you press Done</a></li><li class="l2"><a href="#what-the-findings-mean">What the findings mean</a></li><li class="l2"><a href="#when-done-asks-again">When Done asks again</a></li><li class="l2"><a href="#let-work-be-merged-without-you">Let work be merged without you</a></li><li class="l2"><a href="#if-you-change-your-mind">If you change your mind</a></li></ul></nav></aside>
+</div>
+
+<footer class="foot docs-foot">
+  <p class="fnote">operad.io · <a href="../../">Home</a> · <a href="https://github.com/operad-io/operad">GitHub</a></p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>出问题的时候 · operad 文档</title>
+<meta name="description" content="最常碰到的问题，和每一个该怎么办。">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://operad.io/zh/docs/trouble/">
+<link rel="alternate" hreflang="en" href="https://operad.io/docs/trouble/">
+<link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/trouble/">
+<link rel="alternate" hreflang="x-default" href="https://operad.io/docs/trouble/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="operad">
+<meta property="og:title" content="出问题的时候 · operad 文档">
+<meta property="og:description" content="最常碰到的问题，和每一个该怎么办。">
+<meta property="og:url" content="https://operad.io/zh/docs/trouble/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://operad.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="出问题的时候 · operad 文档">
+<meta name="twitter:description" content="最常碰到的问题，和每一个该怎么办。">
+<meta name="twitter:image" content="https://operad.io/og.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "出问题的时候",
+ "description": "最常碰到的问题，和每一个该怎么办。",
+ "inLanguage": "zh-CN",
+ "url": "https://operad.io/zh/docs/trouble/",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "operad",
+  "url": "https://operad.io/"
+ }
+}
+</script>
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../docs.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+
+<header class="top board">
+  <a class="tile logo" href="../../../zh/" aria-label="operad，回到首页"><svg class="brand-mark" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><defs><clipPath id="mk-h"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-h)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g></svg></a>
+  <nav class="tile links" aria-label="章节">
+    <a href="../../../zh/">首页</a>
+    <a href="../" aria-current="true">文档</a>
+    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <a class="gh lang" href="../../../docs/trouble/" hreflang="en" lang="en" aria-label="English" title="English"><span>EN</span><i>/</i><b>中</b></a>
+  </nav>
+  <a class="tile go" href="../../../zh/#install">开始用</a>
+</header>
+
+<div class="docs">
+  <aside class="tile side" aria-label="文档">
+    <details class="side-nav" open>
+      <summary class="s3">文档</summary>
+      <ul>
+        <li><a href="../">概览</a></li>
+        <li><a href="../install/">安装 operad</a></li>
+        <li><a href="../first-task/">第一个项目和任务</a></li>
+        <li><a href="../phone/">手机</a></li>
+        <li><a href="../bots/">Bot</a></li>
+        <li><a href="../accept/">查看和验收</a></li>
+        <li><a href="../memory/">记忆和知识库</a></li>
+        <li><a href="../scheduled/">定时做的事</a></li>
+        <li><a href="../telegram/">Telegram</a></li>
+        <li><a href="../machines/">别的机器</a></li>
+        <li><a href="../trouble/" aria-current="page">出问题的时候</a></li>
+      </ul>
+    </details>
+  </aside>
+  <script>if (matchMedia("(max-width: 860px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
+
+  <main class="tile paper doc" id="top">
+<h1 id="when-something-goes-wrong">出问题的时候</h1>
+<p>大多数问题，这两招就能解决：</p>
+<ol><li><strong>在终端里运行 <code>operad doctor</code>。</strong>它会全部查一遍，哪里不对就标 <code>FAIL</code>。</li><li><strong>问 Bot</strong>：「这个任务怎么不动？」它看得到你的任务，也知道 operad 是怎么工作的。</li></ol>
+<h2 id="the-server-does-not-start">服务器起不来<a class="anchor" href="#the-server-does-not-start" aria-label="链接到本节">#</a></h2>
+<ul><li><strong>说文件夹是旧版 operad 的</strong>：你以前装过旧版。用 <code>mv ~/.operad ~/.operad.old</code> 改个名，再启动。</li><li><strong>8766 端口被别的程序占了</strong>：退出那个程序，或者启动时用 <code>--port</code> 换一个端口。</li><li><strong>点名某个设置文件</strong>：那个文件写错了，提示里会说错在哪。</li></ul>
+<h2 id="the-phone-does-not-connect">手机连不上<a class="anchor" href="#the-phone-does-not-connect" aria-label="链接到本节">#</a></h2>
+<ul><li><strong>在家</strong>：是不是同一个 Wi-Fi？电脑的地址可能变了，和 <code>~/.operad/listen.json</code> 里的对一下。</li><li><strong>在外面</strong>：两边的 <strong>Tailnet 节点</strong>都要开着，地址要以 <code>.ts.net</code> 结尾。</li><li><strong>要求重新配对</strong>：像第一次那样运行 <code>operad pair</code>，扫新的二维码。</li></ul>
+<h2 id="a-task-does-not-move">任务不动<a class="anchor" href="#a-task-does-not-move" aria-label="链接到本节">#</a></h2>
+<p>原因就写在它旁边。</p>
+<ul><li><strong>队列满了</strong>：前面还有别的任务。点<strong>移到最前</strong>，下一个就轮到它。</li><li><strong>在等别的任务</strong>：那些做完它就开始。要是其中一个被关闭了，在这个任务里写一句，让它不等了直接做。</li><li><strong>准备失败</strong>：项目的准备命令在全新的仓库副本里跑不通。</li><li><strong>Worker 节点没有回应</strong>：那台机器关了，或者没连上。</li></ul>
+<h2 id="the-tests-pass-for-me-but-not-in-operad">我这里测试能过，operad 里不行<a class="anchor" href="#the-tests-pass-for-me-but-not-in-operad" aria-label="链接到本节">#</a></h2>
+<p>operad 是在全新的仓库副本里跑测试的。找找有什么只在你硬盘上：没提交的文件，或者那边没人装的依赖。</p>
+<h2 id="an-agent-does-not-start">Agent 起不来<a class="anchor" href="#an-agent-does-not-start" aria-label="链接到本节">#</a></h2>
+<ul><li><strong>找不到它</strong>：先装上。已经装了的话，在能用这个 Agent 的终端里再运行一次 <code>operad serve install</code>。</li><li><strong>没登录</strong>：在终端里启动它一次，登录好。</li><li><strong>额度用完了</strong>：菜单栏的 operad 图标里能看到什么时候恢复。</li></ul>
+<h2 id="a-bot-does-not-do-what-i-expect">Bot 和我想的不一样<a class="anchor" href="#a-bot-does-not-do-what-i-expect" aria-label="链接到本节">#</a></h2>
+<ul><li><strong>没记住</strong>：它可能问过你要不要记，去<strong>收件箱</strong>里看看。</li><li><strong>什么都要问</strong>：把它的<strong>权限</strong>调高一档，见 <a href="../../../zh/docs/bots/">Bot</a>。</li><li><strong>在 Telegram 里不说话</strong>：看看你的号码在不在 <code>~/.operad/telegram.json</code> 里，然后重启服务器。</li></ul>
+<h2 id="still-stuck">还是不行<a class="anchor" href="#still-stuck" aria-label="链接到本节">#</a></h2>
+<p>看看 <code>~/.operad/serve.log</code> 的末尾，或者到 <a href="https://github.com/operad-io/operad/issues">GitHub</a> 上提个问题。贴日志之前，先把名字、路径和密钥去掉。</p>
+    <nav class="pn" aria-label="上一页和下一页">
+      <a class="prev" href="../machines/"><small>上一页</small>别的机器</a>
+      <span></span>
+    </nav>
+  </main>
+  <aside class="tile toc-wrap"><nav class="toc" aria-label="本页目录"><p class="s3">本页目录</p><ul><li class="l2"><a href="#the-server-does-not-start">服务器起不来</a></li><li class="l2"><a href="#the-phone-does-not-connect">手机连不上</a></li><li class="l2"><a href="#a-task-does-not-move">任务不动</a></li><li class="l2"><a href="#the-tests-pass-for-me-but-not-in-operad">我这里测试能过，operad 里不行</a></li><li class="l2"><a href="#an-agent-does-not-start">Agent 起不来</a></li><li class="l2"><a href="#a-bot-does-not-do-what-i-expect">Bot 和我想的不一样</a></li><li class="l2"><a href="#still-stuck">还是不行</a></li></ul></nav></aside>
+</div>
+
+<footer class="foot docs-foot">
+  <p class="fnote">operad.io · <a href="../../../zh/">首页</a> · <a href="https://github.com/operad-io/operad">GitHub</a></p>
+</footer>
+
+</body>
+</html>

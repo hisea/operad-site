@@ -1,7 +1,7 @@
 ---
 description: 怎么用 operad：从安装，到你不在的时候让它自己干活。
 ---
-# operad 手册
+# operad 手册 {#the-operad-manual}
 
 operad 让你的 Bot 和编码 Agent 都跑在你自己的电脑上。你说想要什么，它们去做，要不要收下由你决定。
 

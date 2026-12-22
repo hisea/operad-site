@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>安装 operad · operad 文档</title>
+<meta name="description" content="需要准备什么，怎么装服务器和桌面 App，怎么确认装好了。">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://operad.io/zh/docs/install/">
+<link rel="alternate" hreflang="en" href="https://operad.io/docs/install/">
+<link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/install/">
+<link rel="alternate" hreflang="x-default" href="https://operad.io/docs/install/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="operad">
+<meta property="og:title" content="安装 operad · operad 文档">
+<meta property="og:description" content="需要准备什么，怎么装服务器和桌面 App，怎么确认装好了。">
+<meta property="og:url" content="https://operad.io/zh/docs/install/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://operad.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="安装 operad · operad 文档">
+<meta name="twitter:description" content="需要准备什么，怎么装服务器和桌面 App，怎么确认装好了。">
+<meta name="twitter:image" content="https://operad.io/og.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "安装 operad",
+ "description": "需要准备什么，怎么装服务器和桌面 App，怎么确认装好了。",
+ "inLanguage": "zh-CN",
+ "url": "https://operad.io/zh/docs/install/",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "operad",
+  "url": "https://operad.io/"
+ }
+}
+</script>
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../docs.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+
+<header class="top board">
+  <a class="tile logo" href="../../../zh/" aria-label="operad，回到首页"><svg class="brand-mark" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><defs><clipPath id="mk-h"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-h)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g></svg></a>
+  <nav class="tile links" aria-label="章节">
+    <a href="../../../zh/">首页</a>
+    <a href="../" aria-current="true">文档</a>
+    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <a class="gh lang" href="../../../docs/install/" hreflang="en" lang="en" aria-label="English" title="English"><span>EN</span><i>/</i><b>中</b></a>
+  </nav>
+  <a class="tile go" href="../../../zh/#install">开始用</a>
+</header>
+
+<div class="docs">
+  <aside class="tile side" aria-label="文档">
+    <details class="side-nav" open>
+      <summary class="s3">文档</summary>
+      <ul>
+        <li><a href="../">概览</a></li>
+        <li><a href="../install/" aria-current="page">安装 operad</a></li>
+        <li><a href="../first-task/">第一个项目和任务</a></li>
+        <li><a href="../phone/">手机</a></li>
+        <li><a href="../bots/">Bot</a></li>
+        <li><a href="../accept/">查看和验收</a></li>
+        <li><a href="../memory/">记忆和知识库</a></li>
+        <li><a href="../scheduled/">定时做的事</a></li>
+        <li><a href="../telegram/">Telegram</a></li>
+        <li><a href="../machines/">别的机器</a></li>
+        <li><a href="../trouble/">出问题的时候</a></li>
+      </ul>
+    </details>
+  </aside>
+  <script>if (matchMedia("(max-width: 860px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
+
+  <main class="tile paper doc" id="top">
+<h1 id="install-operad">安装 operad</h1>
+<p>operad 分两部分：干活的服务器，和让你看到进展的 App。两样都跑在你自己的电脑上。目前要从源码装，几条命令的事。</p>
+<h2 id="what-you-need">需要准备什么<a class="anchor" href="#what-you-need" aria-label="链接到本节">#</a></h2>
+<ul><li><a href="https://bun.com">Bun</a> 和 git。</li><li>至少一个编码 Agent，装好并登录：Claude Code、Codex、pi、Grok 或 Antigravity（agy）。operad 用的是你自己的账号。</li><li>要用桌面 App 的话：一台 Mac，装好 <a href="https://nsh.dev">Native Shell</a>（<code>nsh</code>）和 Rust。</li></ul>
+<h2 id="1-start-the-server">1. 启动服务器<a class="anchor" href="#1-start-the-server" aria-label="链接到本节">#</a></h2>
+<pre data-ui><code class="lang-sh">git clone https://github.com/operad-io/operad
+cd operad
+bun install
+bun link
+operad serve install</code></pre>
+<p>服务器这就在后台跑起来了。以后每次登录电脑它会自己启动，App 关着的时候任务也照样走。</p>
+<h2 id="2-build-the-desktop-app">2. 打包桌面 App<a class="anchor" href="#2-build-the-desktop-app" aria-label="链接到本节">#</a></h2>
+<p>还在这个文件夹里：</p>
+<pre data-ui><code class="lang-sh">bun scripts/desktop-package.ts --sign -</code></pre>
+<p>把 <code>dist/desktop/</code> 里的 <code>operad.app</code> 拖进「应用程序」文件夹，打开它。</p>
+<blockquote><p><code>--sign -</code> 打出来的 App 只能在这台电脑上用。有 Apple 开发者证书的话，换成你的证书名。想让 App 自己更新，打包之前先问 Bot 怎么设置更新。</p></blockquote>
+<h2 id="3-check-that-it-works">3. 确认装好了<a class="anchor" href="#3-check-that-it-works" aria-label="链接到本节">#</a></h2>
+<p>App 侧栏最下面写着<strong>这台电脑</strong>，旁边是绿点，就说明好了。不是的话，运行：</p>
+<pre data-ui><code class="lang-sh">operad doctor</code></pre>
+<p>它会把 operad 需要的东西查一遍，哪里不对就在哪里标 <code>FAIL</code>。怎么处理见<a href="../../../zh/docs/trouble/">出问题的时候</a>。</p>
+<h2 id="where-your-things-are">东西都放在哪<a class="anchor" href="#where-your-things-are" aria-label="链接到本节">#</a></h2>
+<p>都在 <code>~/.operad</code> 这一个文件夹里：聊天、任务、Bot 和设置。要备份的话，先运行 <code>operad serve stop</code>，复制这个文件夹，再用 <code>operad serve restart</code> 启动。</p>
+<h2 id="take-a-new-version">更新到新版本<a class="anchor" href="#take-a-new-version" aria-label="链接到本节">#</a></h2>
+<pre data-ui><code class="lang-sh">git pull
+bun install
+operad serve restart</code></pre>
+<p>装好了，接着做<a href="../../../zh/docs/first-task/">第一个项目和任务</a>。</p>
+    <nav class="pn" aria-label="上一页和下一页">
+      <a class="prev" href="../"><small>上一页</small>概览</a>
+      <a class="next" href="../first-task/"><small>下一页</small>第一个项目和任务</a>
+    </nav>
+  </main>
+  <aside class="tile toc-wrap"><nav class="toc" aria-label="本页目录"><p class="s3">本页目录</p><ul><li class="l2"><a href="#what-you-need">需要准备什么</a></li><li class="l2"><a href="#1-start-the-server">1. 启动服务器</a></li><li class="l2"><a href="#2-build-the-desktop-app">2. 打包桌面 App</a></li><li class="l2"><a href="#3-check-that-it-works">3. 确认装好了</a></li><li class="l2"><a href="#where-your-things-are">东西都放在哪</a></li><li class="l2"><a href="#take-a-new-version">更新到新版本</a></li></ul></nav></aside>
+</div>
+
+<footer class="foot docs-foot">
+  <p class="fnote">operad.io · <a href="../../../zh/">首页</a> · <a href="https://github.com/operad-io/operad">GitHub</a></p>
+</footer>
+
+</body>
+</html>

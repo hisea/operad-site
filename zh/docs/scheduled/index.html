@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>定时做的事 · operad 文档</title>
+<meta name="description" content="让 Bot 每天、每周，或者到某个时间去做一件事。">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://operad.io/zh/docs/scheduled/">
+<link rel="alternate" hreflang="en" href="https://operad.io/docs/scheduled/">
+<link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/scheduled/">
+<link rel="alternate" hreflang="x-default" href="https://operad.io/docs/scheduled/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="operad">
+<meta property="og:title" content="定时做的事 · operad 文档">
+<meta property="og:description" content="让 Bot 每天、每周，或者到某个时间去做一件事。">
+<meta property="og:url" content="https://operad.io/zh/docs/scheduled/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://operad.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="定时做的事 · operad 文档">
+<meta name="twitter:description" content="让 Bot 每天、每周，或者到某个时间去做一件事。">
+<meta name="twitter:image" content="https://operad.io/og.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "定时做的事",
+ "description": "让 Bot 每天、每周，或者到某个时间去做一件事。",
+ "inLanguage": "zh-CN",
+ "url": "https://operad.io/zh/docs/scheduled/",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "operad",
+  "url": "https://operad.io/"
+ }
+}
+</script>
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../docs.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+
+<header class="top board">
+  <a class="tile logo" href="../../../zh/" aria-label="operad，回到首页"><svg class="brand-mark" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><defs><clipPath id="mk-h"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-h)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g></svg></a>
+  <nav class="tile links" aria-label="章节">
+    <a href="../../../zh/">首页</a>
+    <a href="../" aria-current="true">文档</a>
+    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <a class="gh lang" href="../../../docs/scheduled/" hreflang="en" lang="en" aria-label="English" title="English"><span>EN</span><i>/</i><b>中</b></a>
+  </nav>
+  <a class="tile go" href="../../../zh/#install">开始用</a>
+</header>
+
+<div class="docs">
+  <aside class="tile side" aria-label="文档">
+    <details class="side-nav" open>
+      <summary class="s3">文档</summary>
+      <ul>
+        <li><a href="../">概览</a></li>
+        <li><a href="../install/">安装 operad</a></li>
+        <li><a href="../first-task/">第一个项目和任务</a></li>
+        <li><a href="../phone/">手机</a></li>
+        <li><a href="../bots/">Bot</a></li>
+        <li><a href="../accept/">查看和验收</a></li>
+        <li><a href="../memory/">记忆和知识库</a></li>
+        <li><a href="../scheduled/" aria-current="page">定时做的事</a></li>
+        <li><a href="../telegram/">Telegram</a></li>
+        <li><a href="../machines/">别的机器</a></li>
+        <li><a href="../trouble/">出问题的时候</a></li>
+      </ul>
+    </details>
+  </aside>
+  <script>if (matchMedia("(max-width: 860px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
+
+  <main class="tile paper doc" id="top">
+<h1 id="work-that-repeats">定时做的事</h1>
+<p>在 Bot 的聊天里直接说，跟交代给人一样：</p>
+<blockquote><p>每个工作日早上 9 点，告诉我项目里从昨天到现在变了什么。</p></blockquote>
+<blockquote><p>周五晚上 6 点，把 greeter 的依赖更新一下。</p></blockquote>
+<blockquote><p>明天早上 8 点，提醒我回小梅的消息。</p></blockquote>
+<p>没有表要填。它会告诉你定好了什么，下一次是什么时候。</p>
+<h2 id="what-happens-at-that-time">到点以后<a class="anchor" href="#what-happens-at-that-time" aria-label="链接到本节">#</a></h2>
+<p>每次运行都是一个单独的任务，可以打开看，也可以回复。项目里的活照样要过测试和后面几步，和平时一样。</p>
+<p>电脑得开着。要是当时在睡眠，醒来后补跑一次，错过几次也只补一次。上一次还没跑完，这一次就跳过。</p>
+<h2 id="see-pause-stop">查看、暂停、停掉<a class="anchor" href="#see-pause-stop" aria-label="链接到本节">#</a></h2>
+<p>在<strong>任务</strong>页选<strong>定时</strong>。每一条都写着什么时候运行、下一次是什么时候、上一次怎么样。</p>
+<ul><li><strong>立即运行</strong>：不用等，先试一次。</li><li><strong>暂停</strong>：停下来，直到你点<strong>继续</strong>。这期间错过的不补。</li><li><strong>关闭</strong>：在桌面的 <code>⋯</code> 菜单里，彻底停掉。</li></ul>
+<p>要改时间，回到当初交代它的那段聊天里说一声。</p>
+<p>旧的运行记录两周后自动清理。</p>
+    <nav class="pn" aria-label="上一页和下一页">
+      <a class="prev" href="../memory/"><small>上一页</small>记忆和知识库</a>
+      <a class="next" href="../telegram/"><small>下一页</small>Telegram</a>
+    </nav>
+  </main>
+  
+</div>
+
+<footer class="foot docs-foot">
+  <p class="fnote">operad.io · <a href="../../../zh/">首页</a> · <a href="https://github.com/operad-io/operad">GitHub</a></p>
+</footer>
+
+</body>
+</html>

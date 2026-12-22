@@ -10,7 +10,16 @@
 ## Documentation
 
 - [Overview](https://operad.io/docs/): How to use operad, from installing it to letting it work while you are away.
+- [Install operad](https://operad.io/docs/install/): What you need, how to install the server and the desktop app, and how to check that it works.
 - [Your first project and task](https://operad.io/docs/first-task/): Add a repository, hand a bot its first piece of work, and accept the result.
+- [Your phone](https://operad.io/docs/phone/): Install the iPhone app and pair it with your server, at home or from anywhere.
+- [Bots](https://operad.io/docs/bots/): Make bots, decide how far they may act alone, and give them skills and tools.
+- [Reviewing and accepting work](https://operad.io/docs/accept/): What to look at before you accept a task, and how to let some work be merged without you.
+- [Memory and the wiki](https://operad.io/docs/memory/): What a bot remembers, how to correct it, and the notes that all bots share.
+- [Work that repeats](https://operad.io/docs/scheduled/): Let a bot do something every day, every week, or once at a set time.
+- [Telegram](https://operad.io/docs/telegram/): Talk to a bot from Telegram, and get what waits for you as a message.
+- [Other machines](https://operad.io/docs/machines/): Let a second computer run your tests and agents, so your own stays free.
+- [When something goes wrong](https://operad.io/docs/trouble/): The problems people meet most, and what to do about each.
 
 The same documentation in Chinese (中文文档): [https://operad.io/zh/docs/](https://operad.io/zh/docs/)
 

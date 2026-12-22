@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory and the wiki · operad docs</title>
+<meta name="description" content="What a bot remembers, how to correct it, and the notes that all bots share.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://operad.io/docs/memory/">
+<link rel="alternate" hreflang="en" href="https://operad.io/docs/memory/">
+<link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/memory/">
+<link rel="alternate" hreflang="x-default" href="https://operad.io/docs/memory/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="operad">
+<meta property="og:title" content="Memory and the wiki · operad docs">
+<meta property="og:description" content="What a bot remembers, how to correct it, and the notes that all bots share.">
+<meta property="og:url" content="https://operad.io/docs/memory/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://operad.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Memory and the wiki · operad docs">
+<meta name="twitter:description" content="What a bot remembers, how to correct it, and the notes that all bots share.">
+<meta name="twitter:image" content="https://operad.io/og.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Memory and the wiki",
+ "description": "What a bot remembers, how to correct it, and the notes that all bots share.",
+ "inLanguage": "en",
+ "url": "https://operad.io/docs/memory/",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "operad",
+  "url": "https://operad.io/"
+ }
+}
+</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../docs.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+
+<header class="top board">
+  <a class="tile logo" href="../../" aria-label="operad, home"><svg class="brand-mark" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><defs><clipPath id="mk-h"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-h)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g></svg></a>
+  <nav class="tile links" aria-label="Sections">
+    <a href="../../">Home</a>
+    <a href="../" aria-current="true">Docs</a>
+    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <a class="gh lang" href="../../zh/docs/memory/" hreflang="zh-CN" lang="zh-CN" aria-label="中文" title="中文"><b>EN</b><i>/</i><span>中</span></a>
+  </nav>
+  <a class="tile go" href="../../#install">Run it</a>
+</header>
+
+<div class="docs">
+  <aside class="tile side" aria-label="Documentation">
+    <details class="side-nav" open>
+      <summary class="s3">Docs</summary>
+      <ul>
+        <li><a href="../">Overview</a></li>
+        <li><a href="../install/">Install operad</a></li>
+        <li><a href="../first-task/">Your first project and task</a></li>
+        <li><a href="../phone/">Your phone</a></li>
+        <li><a href="../bots/">Bots</a></li>
+        <li><a href="../accept/">Reviewing and accepting work</a></li>
+        <li><a href="../memory/" aria-current="page">Memory and the wiki</a></li>
+        <li><a href="../scheduled/">Work that repeats</a></li>
+        <li><a href="../telegram/">Telegram</a></li>
+        <li><a href="../machines/">Other machines</a></li>
+        <li><a href="../trouble/">When something goes wrong</a></li>
+      </ul>
+    </details>
+  </aside>
+  <script>if (matchMedia("(max-width: 860px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
+
+  <main class="tile paper doc" id="top">
+<h1 id="memory-and-the-wiki">Memory and the wiki</h1>
+<p>A bot's <strong>memory</strong> is what it knows about working with you. The <strong>wiki</strong> is a folder of notes for all your bots, and for you.</p>
+<h2 id="tell-it-to-remember">Tell it to remember<a class="anchor" href="#tell-it-to-remember" aria-label="Link to this section">#</a></h2>
+<blockquote><p>Remember that I want commit messages in English.</p></blockquote>
+<p>It is written down at once. &quot;Forget that&quot; and &quot;that changed, it is now…&quot; work the same way.</p>
+<h2 id="what-it-suggests-by-itself">What it suggests by itself<a class="anchor" href="#what-it-suggests-by-itself" aria-label="Link to this section">#</a></h2>
+<p>When a bot thinks something is worth keeping, it asks. You see the exact lines, and choose <strong>Apply</strong> or <strong>Do not apply</strong>. It will not bring up what you turned down again for 30 days.</p>
+<p>A bot can also look back over your recent chats and suggest what to keep. Press <strong>Reflect now</strong> in its settings, or turn on <strong>Reflect automatically</strong>. That is off until you want it, and happens at most four times a day.</p>
+<h2 id="see-and-correct-it">See and correct it<a class="anchor" href="#see-and-correct-it" aria-label="Link to this section">#</a></h2>
+<p>Memory is plain text, one folder for each bot, under <code>~/.operad/bots/</code>. Ask the bot &quot;what do you remember about me?&quot; and correct what is wrong.</p>
+<p>What every bot should know, such as your name and how you like to work, goes in <code>~/.operad/profile.md</code>. You write that file. Bots read it and never change it.</p>
+<p>Something got lost? Copies are kept before every change. Ask the bot to show them and bring one back.</p>
+<h2 id="the-wiki">The wiki<a class="anchor" href="#the-wiki" aria-label="Link to this section">#</a></h2>
+<p>Ask a bot to write down something worth keeping:</p>
+<blockquote><p>Put what we found about the login problem in the wiki.</p></blockquote>
+<p>You read the notes under <strong>Wiki</strong>, search them, and follow the links between them. On the phone, press the book button on the <strong>Bots</strong> page.</p>
+<p>Bots put new notes in one folder, the wiki's inbox. They never change your other notes. Move a note out of there when it is good.</p>
+<h2 id="use-the-notes-you-already-have">Use the notes you already have<a class="anchor" href="#use-the-notes-you-already-have" aria-label="Link to this section">#</a></h2>
+<p>If you keep notes in Obsidian or any folder of Markdown files, operad can use that folder as the wiki. Ask your bot how to point it there. You can also name folders in which bots may write freely; without that, they only add to the inbox.</p>
+    <nav class="pn" aria-label="Previous and next">
+      <a class="prev" href="../accept/"><small>Previous</small>Reviewing and accepting work</a>
+      <a class="next" href="../scheduled/"><small>Next</small>Work that repeats</a>
+    </nav>
+  </main>
+  <aside class="tile toc-wrap"><nav class="toc" aria-label="On this page"><p class="s3">On this page</p><ul><li class="l2"><a href="#tell-it-to-remember">Tell it to remember</a></li><li class="l2"><a href="#what-it-suggests-by-itself">What it suggests by itself</a></li><li class="l2"><a href="#see-and-correct-it">See and correct it</a></li><li class="l2"><a href="#the-wiki">The wiki</a></li><li class="l2"><a href="#use-the-notes-you-already-have">Use the notes you already have</a></li></ul></nav></aside>
+</div>
+
+<footer class="foot docs-foot">
+  <p class="fnote">operad.io · <a href="../../">Home</a> · <a href="https://github.com/operad-io/operad">GitHub</a></p>
+</footer>
+
+</body>
+</html>

@@ -29,6 +29,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/"/>
   </url>
   <url>
+    <loc>https://operad.io/docs/install/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/install/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/install/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/install/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/zh/docs/install/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/install/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/install/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/install/"/>
+  </url>
+  <url>
     <loc>https://operad.io/docs/first-task/</loc>
     <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/first-task/"/>
@@ -41,5 +55,117 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/first-task/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/first-task/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/first-task/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/docs/phone/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/phone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/phone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/phone/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/zh/docs/phone/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/phone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/phone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/phone/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/docs/bots/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/bots/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/bots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/bots/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/zh/docs/bots/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/bots/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/bots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/bots/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/docs/accept/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/accept/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/accept/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/accept/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/zh/docs/accept/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/accept/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/accept/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/accept/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/docs/memory/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/memory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/memory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/memory/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/zh/docs/memory/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/memory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/memory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/memory/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/docs/scheduled/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/scheduled/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/scheduled/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/scheduled/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/zh/docs/scheduled/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/scheduled/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/scheduled/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/scheduled/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/docs/telegram/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/telegram/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/telegram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/telegram/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/zh/docs/telegram/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/telegram/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/telegram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/telegram/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/docs/machines/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/machines/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/machines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/machines/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/zh/docs/machines/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/machines/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/machines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/machines/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/docs/trouble/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/trouble/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/trouble/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/trouble/"/>
+  </url>
+  <url>
+    <loc>https://operad.io/zh/docs/trouble/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operad.io/docs/trouble/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/trouble/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operad.io/docs/trouble/"/>
   </url>
 </urlset>

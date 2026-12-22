@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telegram · operad 文档</title>
+<meta name="description" content="在 Telegram 里和 Bot 聊，等你处理的事也会发过来。">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://operad.io/zh/docs/telegram/">
+<link rel="alternate" hreflang="en" href="https://operad.io/docs/telegram/">
+<link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/telegram/">
+<link rel="alternate" hreflang="x-default" href="https://operad.io/docs/telegram/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="operad">
+<meta property="og:title" content="Telegram · operad 文档">
+<meta property="og:description" content="在 Telegram 里和 Bot 聊，等你处理的事也会发过来。">
+<meta property="og:url" content="https://operad.io/zh/docs/telegram/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://operad.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Telegram · operad 文档">
+<meta name="twitter:description" content="在 Telegram 里和 Bot 聊，等你处理的事也会发过来。">
+<meta name="twitter:image" content="https://operad.io/og.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Telegram",
+ "description": "在 Telegram 里和 Bot 聊，等你处理的事也会发过来。",
+ "inLanguage": "zh-CN",
+ "url": "https://operad.io/zh/docs/telegram/",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "operad",
+  "url": "https://operad.io/"
+ }
+}
+</script>
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../docs.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+
+<header class="top board">
+  <a class="tile logo" href="../../../zh/" aria-label="operad，回到首页"><svg class="brand-mark" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><defs><clipPath id="mk-h"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-h)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g></svg></a>
+  <nav class="tile links" aria-label="章节">
+    <a href="../../../zh/">首页</a>
+    <a href="../" aria-current="true">文档</a>
+    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <a class="gh lang" href="../../../docs/telegram/" hreflang="en" lang="en" aria-label="English" title="English"><span>EN</span><i>/</i><b>中</b></a>
+  </nav>
+  <a class="tile go" href="../../../zh/#install">开始用</a>
+</header>
+
+<div class="docs">
+  <aside class="tile side" aria-label="文档">
+    <details class="side-nav" open>
+      <summary class="s3">文档</summary>
+      <ul>
+        <li><a href="../">概览</a></li>
+        <li><a href="../install/">安装 operad</a></li>
+        <li><a href="../first-task/">第一个项目和任务</a></li>
+        <li><a href="../phone/">手机</a></li>
+        <li><a href="../bots/">Bot</a></li>
+        <li><a href="../accept/">查看和验收</a></li>
+        <li><a href="../memory/">记忆和知识库</a></li>
+        <li><a href="../scheduled/">定时做的事</a></li>
+        <li><a href="../telegram/" aria-current="page">Telegram</a></li>
+        <li><a href="../machines/">别的机器</a></li>
+        <li><a href="../trouble/">出问题的时候</a></li>
+      </ul>
+    </details>
+  </aside>
+  <script>if (matchMedia("(max-width: 860px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
+
+  <main class="tile paper doc" id="top">
+<h1 id="telegram">Telegram</h1>
+<p>接上 Telegram 以后，你可以在那里给 Bot 发消息，和 App 里是同一段聊天。收件箱里等你处理的事也会发过来，当场就能回。</p>
+<p>不接也没关系。不接的话，什么都不会发到 Telegram。</p>
+<h2 id="set-it-up">怎么接<a class="anchor" href="#set-it-up" aria-label="链接到本节">#</a></h2>
+<p>在装了服务器的电脑上做一次就行。</p>
+<ol><li>在 Telegram 里找 <a href="https://t.me/BotFather">BotFather</a>，发 <code>/newbot</code>，照它说的做，最后会拿到一个 token。请用新的，一个 token 只能给一个程序用。</li><li>建一个只有你能读的文件来放 token：</li></ol>
+<pre data-ui><code class="lang-sh">mkdir -p ~/.operad/secrets &amp;&amp; chmod 700 ~/.operad/secrets
+touch ~/.operad/secrets/telegram.json &amp;&amp; chmod 600 ~/.operad/secrets/telegram.json</code></pre>
+<ol start="3"><li>用编辑器打开这个文件，写上：</li></ol>
+<pre data-ui><code class="lang-json">{ &quot;token&quot;: &quot;&lt;your token&gt;&quot; }</code></pre>
+<ol start="4"><li>在 <code>~/.operad/telegram.json</code> 里写清谁可以发消息、发给哪个 Bot。数字是你的 Telegram 用户 id，<code>ada</code> 是这个 Bot 在 <code>~/.operad/bots.json</code> 里的名字：</li></ol>
+<pre data-ui><code class="lang-json">{ &quot;users&quot;: [123456789], &quot;bot&quot;: &quot;ada&quot; }</code></pre>
+<ol start="5"><li>运行 <code>operad serve restart</code>，然后在 Telegram 里给 Bot 发一条消息。看到 👀 就说明它收到了。</li></ol>
+<blockquote><p><strong>不要把 token 发给聊天里的 Bot</strong>，让它帮你设置也不行。自己写进文件里。</p></blockquote>
+<h2 id="good-to-know">顺便说几点<a class="anchor" href="#good-to-know" aria-label="链接到本节">#</a></h2>
+<ul><li>只有你列出来的人能得到回复，群聊一律不理。</li><li>可以发文件，每个最大 20 MB。</li><li>有选项的问题会带按钮。想用自己的话回答，就回复那条消息。</li><li>如果你的 Telegram Bot 开了话题，它们在 App 里也是这个 Bot 的话题。</li></ul>
+<h2 id="turn-it-off">关掉<a class="anchor" href="#turn-it-off" aria-label="链接到本节">#</a></h2>
+<p>删掉 <code>~/.operad/secrets/telegram.json</code>，运行 <code>operad serve restart</code>。</p>
+    <nav class="pn" aria-label="上一页和下一页">
+      <a class="prev" href="../scheduled/"><small>上一页</small>定时做的事</a>
+      <a class="next" href="../machines/"><small>下一页</small>别的机器</a>
+    </nav>
+  </main>
+  <aside class="tile toc-wrap"><nav class="toc" aria-label="本页目录"><p class="s3">本页目录</p><ul><li class="l2"><a href="#set-it-up">怎么接</a></li><li class="l2"><a href="#good-to-know">顺便说几点</a></li><li class="l2"><a href="#turn-it-off">关掉</a></li></ul></nav></aside>
+</div>
+
+<footer class="foot docs-foot">
+  <p class="fnote">operad.io · <a href="../../../zh/">首页</a> · <a href="https://github.com/operad-io/operad">GitHub</a></p>
+</footer>
+
+</body>
+</html>
