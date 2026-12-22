@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>文档 — operad</title>
-<meta name="description" content="手册即将上线。">
+<title>operad 文档</title>
+<meta name="description" content="怎么用 operad：从安装，到你不在的时候让它自己干活。">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://operad.io/zh/docs/">
 <link rel="alternate" hreflang="en" href="https://operad.io/docs/">
@@ -13,26 +13,25 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="operad">
-<meta property="og:title" content="文档 — operad">
-<meta property="og:description" content="手册即将上线。">
+<meta property="og:title" content="operad 文档">
+<meta property="og:description" content="怎么用 operad：从安装，到你不在的时候让它自己干活。">
 <meta property="og:url" content="https://operad.io/zh/docs/">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:locale:alternate" content="en_US">
 <meta property="og:image" content="https://operad.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="文档 — operad">
-<meta name="twitter:description" content="手册即将上线。">
+<meta name="twitter:title" content="operad 文档">
+<meta name="twitter:description" content="怎么用 operad：从安装，到你不在的时候让它自己干活。">
 <meta name="twitter:image" content="https://operad.io/og.png">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "WebPage",
- "name": "文档 — operad",
- "description": "手册即将上线。",
+ "@type": "TechArticle",
+ "headline": "operad 手册",
+ "description": "怎么用 operad：从安装，到你不在的时候让它自己干活。",
  "inLanguage": "zh-CN",
  "url": "https://operad.io/zh/docs/",
  "isPartOf": {
@@ -44,74 +43,57 @@
 </script>
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../docs.css">
 <script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
 
-<div class="page-shell" id="top">
-
-<header class="topbar">
-  <a class="brand" href="../" aria-label="operad，回到首页">
-    <svg class="brand-mark" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><defs><clipPath id="mk-h"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-h)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g></svg>
-    <span>operad</span>
-  </a>
-
-  <nav class="topnav" aria-label="章节">
-    <a href="../#tasks">任务</a>
-    <a href="../#bots">Bot 与知识库</a>
-    <a href="../#agents">Agent</a>
-    <a href="../#clients">客户端与机器</a>
-    <a href="../#install">开始用</a>
-    <a href="./" aria-current="page" style="background:var(--hov);color:var(--ink)">文档</a>
+<header class="top board">
+  <a class="tile logo" href="../../zh/" aria-label="operad，回到首页"><svg class="brand-mark" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><defs><clipPath id="mk-h"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-h)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g></svg></a>
+  <nav class="tile links" aria-label="章节">
+    <a href="../../zh/">首页</a>
+    <a href="./" aria-current="true">文档</a>
+    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <a class="gh lang" href="../../docs/" hreflang="en" lang="en" aria-label="English" title="English"><span>EN</span><i>/</i><b>中</b></a>
   </nav>
-
-  <div class="topbar-right">
-    <div class="theme-swatches" role="group" aria-label="主题">
-      <button type="button" class="swatch" data-set-theme="light" aria-label="浅色" title="浅色" aria-pressed="false"></button>
-      <button type="button" class="swatch" data-set-theme="dark" aria-label="深色" title="深色" aria-pressed="false"></button>
-      <button type="button" class="swatch" data-set-theme="paper" aria-label="纸张" title="纸张" aria-pressed="false"></button>
-      <button type="button" class="swatch" data-set-theme="paper-dark" aria-label="纸张深色" title="纸张深色" aria-pressed="false"></button>
-    </div>
-    <a class="icon-link" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub">
-      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-    </a>
-    <a class="icon-link" href="https://x.com/zyinghai" aria-label="X" title="X">
-      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-    </a>
-    <a class="lang-link" href="../../docs/" hreflang="en" lang="en" aria-label="English" title="English"><span>EN</span><i>/</i><b>中</b></a>
-  </div>
+  <a class="tile go" href="../../zh/#install">开始用</a>
 </header>
 
-<main class="sheet">
-  <section class="band" aria-labelledby="docs-h" style="min-height:min(62svh, 520px);display:flex;flex-direction:column;justify-content:center">
-    <div style="max-width:640px">
-      <p class="eyebrow"><span>文档</span></p>
-      <h1 id="docs-h">手册即将上线。</h1>
-      <p class="lede">新版 operad 的用户手册正在编写中。在此之前，可以在 GitHub 查看项目说明和架构决定记录。</p>
-      <div class="actions">
-        <a class="btn btn-pri" href="https://github.com/operad-io/operad">在 GitHub 查看</a>
-        <a class="btn btn-lift" href="../">返回首页</a>
-      </div>
-    </div>
-  </section>
-</main>
+<div class="docs">
+  <aside class="tile side" aria-label="文档">
+    <details class="side-nav" open>
+      <summary class="s3">文档</summary>
+      <ul>
+        <li><a href="" aria-current="page">概览</a></li>
+        <li><a href="first-task/">第一个项目和任务</a></li>
+      </ul>
+    </details>
+  </aside>
+  <script>if (matchMedia("(max-width: 860px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
 
-<footer class="site-foot">
-  <div class="foot-left">
-    <svg class="brand-mark" viewBox="0 0 100 100" width="20" height="20" aria-hidden="true"><defs><clipPath id="mk-f"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-f)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g></svg>
-    <span>operad.io · MIT 许可</span>
-  </div>
-  <nav class="foot-links" aria-label="页脚">
-    <a href="../">首页</a>
-    <a href="./" aria-current="page">文档</a>
-    <a href="https://github.com/operad-io/operad">GitHub</a>
-    <a href="https://x.com/zyinghai">X</a>
-    <a href="../../docs/" hreflang="en" lang="en">English</a>
-  </nav>
-</footer>
-
+  <main class="tile paper doc" id="top">
+<h1 id="operad-手册">operad 手册</h1>
+<p>operad 让你的 Bot 和编码 Agent 都跑在你自己的电脑上。你说想要什么，它们去做，要不要收下由你决定。</p>
+<p>第一次用，按顺序看前三页就够了。其余的用到再看。</p>
+<h2 id="start">开始<a class="anchor" href="#start" aria-label="链接到本节">#</a></h2>
+<ul><li>安装 operad：把服务和桌面 App 跑起来。</li><li><a href="../../zh/docs/first-task/">第一个项目和任务</a>：交出去一件事，做完了收回来。</li><li>手机：配对 iPhone App，在家、在外面都能用。</li></ul>
+<h2 id="every-day">每天用<a class="anchor" href="#every-day" aria-label="链接到本节">#</a></h2>
+<ul><li>Bot：新建一个，选好 Agent，给它技能和工具。</li><li>查看和验收：该看什么，各种标记是什么意思，哪些可以不经过你就合并。</li><li>记忆和知识库：Bot 会记住什么，以及所有 Bot 共用的笔记。</li><li>定时做的事：每天早上、每周五，或者到某个时间做一次。</li></ul>
+<h2 id="further">更多<a class="anchor" href="#further" aria-label="链接到本节">#</a></h2>
+<ul><li>Telegram：在 Telegram 里和 Bot 聊。</li><li>别的机器：让另一台电脑跑测试和 Agent。</li><li>出问题的时候：常见的问题，和怎么解决。</li></ul>
+<p>大部分设置这里没有写，是故意的。每一项设置你的 Bot 都知道，直接问它「怎么让两个任务同时跑」，它会告诉你改哪一项、写在哪里。</p>
+    <nav class="pn" aria-label="上一页和下一页">
+      <span></span>
+      <a class="next" href="first-task/"><small>下一页</small>第一个项目和任务</a>
+    </nav>
+  </main>
+  <aside class="tile toc-wrap"><nav class="toc" aria-label="本页目录"><p class="s3">本页目录</p><ul><li class="l2"><a href="#start">开始</a></li><li class="l2"><a href="#every-day">每天用</a></li><li class="l2"><a href="#further">更多</a></li></ul></nav></aside>
 </div>
 
-<script src="../../board.js" defer></script>
+<footer class="foot docs-foot">
+  <p class="fnote">operad.io · <a href="../../zh/">首页</a> · <a href="https://github.com/operad-io/operad">GitHub</a></p>
+</footer>
+
 </body>
 </html>

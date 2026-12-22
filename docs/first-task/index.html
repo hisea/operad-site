@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your first project and task · operad docs</title>
+<meta name="description" content="Add a repository, hand a bot its first piece of work, and accept the result.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://operad.io/docs/first-task/">
+<link rel="alternate" hreflang="en" href="https://operad.io/docs/first-task/">
+<link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/first-task/">
+<link rel="alternate" hreflang="x-default" href="https://operad.io/docs/first-task/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="operad">
+<meta property="og:title" content="Your first project and task · operad docs">
+<meta property="og:description" content="Add a repository, hand a bot its first piece of work, and accept the result.">
+<meta property="og:url" content="https://operad.io/docs/first-task/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://operad.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your first project and task · operad docs">
+<meta name="twitter:description" content="Add a repository, hand a bot its first piece of work, and accept the result.">
+<meta name="twitter:image" content="https://operad.io/og.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Your first project and task",
+ "description": "Add a repository, hand a bot its first piece of work, and accept the result.",
+ "inLanguage": "en",
+ "url": "https://operad.io/docs/first-task/",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "operad",
+  "url": "https://operad.io/"
+ }
+}
+</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../docs.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+
+<header class="top board">
+  <a class="tile logo" href="../../" aria-label="operad, home"><svg class="brand-mark" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><defs><clipPath id="mk-h"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-h)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g></svg></a>
+  <nav class="tile links" aria-label="Sections">
+    <a href="../../">Home</a>
+    <a href="../" aria-current="true">Docs</a>
+    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    <a class="gh lang" href="../../zh/docs/first-task/" hreflang="zh-CN" lang="zh-CN" aria-label="中文" title="中文"><b>EN</b><i>/</i><span>中</span></a>
+  </nav>
+  <a class="tile go" href="../../#install">Run it</a>
+</header>
+
+<div class="docs">
+  <aside class="tile side" aria-label="Documentation">
+    <details class="side-nav" open>
+      <summary class="s3">Docs</summary>
+      <ul>
+        <li><a href="../">Overview</a></li>
+        <li><a href="../first-task/" aria-current="page">Your first project and task</a></li>
+      </ul>
+    </details>
+  </aside>
+  <script>if (matchMedia("(max-width: 860px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
+
+  <main class="tile paper doc" id="top">
+<h1 id="your-first-project-and-task">Your first project and task</h1>
+<p>This page takes one small change from &quot;I want this&quot; to merged. You need operad running, one coding agent signed in, and a git repository with at least one commit.</p>
+<h2 id="1-make-a-bot">1. Make a bot<a class="anchor" href="#1-make-a-bot" aria-label="Link to this section">#</a></h2>
+<p>A bot is who you talk to. It hands work out and tells you how it went.</p>
+<p>Press the plus beside <strong>Bots</strong> in the sidebar, give it a name, choose its agent, and press <strong>Create</strong>.</p>
+<h2 id="2-add-your-repository">2. Add your repository<a class="anchor" href="#2-add-your-repository" aria-label="Link to this section">#</a></h2>
+<p>Tell the bot where it is:</p>
+<blockquote><p>Add my repository in ~/Code/greeter</p></blockquote>
+<p>The bot looks around and shows you what it found: the folder, the command that runs your tests, and the agent that will write the code. Check the test command, since every piece of work has to pass it. Then choose <strong>Add</strong>. Until you do, nothing is written.</p>
+<h2 id="3-say-what-you-want">3. Say what you want<a class="anchor" href="#3-say-what-you-want" aria-label="Link to this section">#</a></h2>
+<p>Start with something small that you could check yourself:</p>
+<blockquote><p>In greeter, say &quot;Good evening&quot; after six. Add a test.</p></blockquote>
+<p>The bot opens a task and tells you its number. You can close the window now. The work goes on without it.</p>
+<blockquote><p><strong>Your own files are safe.</strong> The agent works in a copy of the repository. What you have open, and what you have not committed, is not touched.</p></blockquote>
+<h2 id="4-watch-or-dont">4. Watch, or don't<a class="anchor" href="#4-watch-or-dont" aria-label="Link to this section">#</a></h2>
+<p>The task goes through up to four steps:</p>
+<ol><li><strong>Code</strong>: the agent makes the change.</li><li><strong>Checks</strong>: your tests run. If they fail, the agent gets the errors and tries again.</li><li><strong>Review</strong>: if you have turned it on, a second agent reads the change with fresh eyes.</li><li><strong>Merge</strong>: the change goes into your main branch.</li></ol>
+<p>Changed your mind halfway? Write it in the task. The agent takes it in, and whatever was already checked is checked again.</p>
+<h2 id="5-accept-it">5. Accept it<a class="anchor" href="#5-accept-it" aria-label="Link to this section">#</a></h2>
+<p>When the task needs you, it is in the <strong>Inbox</strong>, &quot;waiting for you to accept the task&quot;. Open it and read what changed.</p>
+<ul><li><strong>It is right.</strong> Press <strong>Done</strong>, and it is merged.</li><li><strong>It is not right yet.</strong> Say what should be different, as you would to a colleague. It goes back to work.</li><li><strong>You don't want it after all.</strong> Choose <strong>Close</strong> in the <code>⋯</code> menu. Nothing is merged.</li></ul>
+<blockquote><p><strong>If the repository has a remote called <code>origin</code>,</strong> operad also pushes your main branch there after merging. To keep everything on your computer, ask the bot how to turn that off before your first <strong>Done</strong>.</p></blockquote>
+<h2 id="what-next">What next<a class="anchor" href="#what-next" aria-label="Link to this section">#</a></h2>
+<ul><li>Get tasks on your phone, and accept them from the sofa: Your phone.</li><li>Tired of accepting every small thing? See what may be merged without you.</li></ul>
+    <nav class="pn" aria-label="Previous and next">
+      <a class="prev" href="../"><small>Previous</small>Overview</a>
+      <span></span>
+    </nav>
+  </main>
+  <aside class="tile toc-wrap"><nav class="toc" aria-label="On this page"><p class="s3">On this page</p><ul><li class="l2"><a href="#1-make-a-bot">1. Make a bot</a></li><li class="l2"><a href="#2-add-your-repository">2. Add your repository</a></li><li class="l2"><a href="#3-say-what-you-want">3. Say what you want</a></li><li class="l2"><a href="#4-watch-or-dont">4. Watch, or don't</a></li><li class="l2"><a href="#5-accept-it">5. Accept it</a></li><li class="l2"><a href="#what-next">What next</a></li></ul></nav></aside>
+</div>
+
+<footer class="foot docs-foot">
+  <p class="fnote">operad.io · <a href="../../">Home</a> · <a href="https://github.com/operad-io/operad">GitHub</a></p>
+</footer>
+
+</body>
+</html>

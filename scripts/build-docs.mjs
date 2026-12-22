@@ -135,6 +135,8 @@ function inline(s, L, rootPrefix) {
   });
   s = esc(s);
   s = s.replace(/&lt;(https?:\/\/[^&\s]+)&gt;/g, (_, u) => `<a href="${u}">${u}</a>`);
+  // A page of the outline that is not written yet is shown as plain text.
+  s = s.replace(/\[([^\]]+)\]\(([\w-]+\.md)(#[^)\s]*)?\)/g, (all, t, u) => (PAGES.en[u] ? all : t));
   s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => `<a href="${esc(rewriteHref(u.replace(/&amp;/g, "&"), L, rootPrefix))}">${t}</a>`);
   s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
   s = s.replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?![\w*])/g, "$1<em>$2</em>");
@@ -190,6 +192,12 @@ function render(page, L, rootPrefix) {
       continue;
     }
     if (/^---+\s*$/.test(line)) { out.push("<hr>"); i++; continue; }
+    if (/^>\s?/.test(line)) {
+      const buf = [];
+      while (i < lines.length && /^>\s?/.test(lines[i])) buf.push(lines[i++].replace(/^>\s?/, ""));
+      out.push(`<blockquote><p>${inl(buf.join(" "))}</p></blockquote>`);
+      continue;
+    }
     if (/^\|/.test(line) && i + 1 < lines.length && /^\|?\s*:?-{2,}/.test(lines[i + 1])) {
       const head = splitRow(line);
       i += 2;
@@ -351,7 +359,6 @@ ${ld}
 
   <main class="tile paper doc" id="top">
 ${html}
-    <p class="src"><a href="${sourceHref}">${S.source}</a></p>
     <nav class="pn" aria-label="${esc(S.prevNext)}">
       ${prev ? `<a class="prev" href="${link(prev)}"><small>${S.prev}</small>${esc(label(prev))}</a>` : "<span></span>"}
       ${next ? `<a class="next" href="${link(next)}"><small>${S.next}</small>${esc(label(next))}</a>` : "<span></span>"}

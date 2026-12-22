@@ -4,13 +4,15 @@
 
 ## Pages
 
-- [operad.io (English)](https://operad.io/): bots and the wiki, tasks (Code, Checks, Review, Merge), coding agents (Claude Code, Codex, pi, Grok, agy), desktop and iPhone apps, Telegram, worker nodes, and running from source
+- [operad.io (English)](https://operad.io/): bots and the wiki, tasks (Code, Checks, Review, Merge), coding agents, desktop and iPhone apps, Telegram, worker nodes, and running from source
 - [operad.io/zh (中文)](https://operad.io/zh/): the same page in Simplified Chinese
 
 ## Documentation
 
-- [Docs (English)](https://operad.io/docs/): The manual is coming soon.
-- [文档 (中文)](https://operad.io/zh/docs/): 手册即将上线。
+- [Overview](https://operad.io/docs/): How to use operad, from installing it to letting it work while you are away.
+- [Your first project and task](https://operad.io/docs/first-task/): Add a repository, hand a bot its first piece of work, and accept the result.
+
+The same documentation in Chinese (中文文档): [https://operad.io/zh/docs/](https://operad.io/zh/docs/)
 
 ## Source
 
