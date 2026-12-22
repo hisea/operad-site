@@ -1,13 +1,15 @@
 # operad
 
-> operad runs coding agents through verified flows: plan, work, verify, review, merge. The kernel has three words (flow, pending, history); everything else is a plugin. operad is in development.
+> One server on your own computer keeps bots with layered Markdown memory and a shared wiki, and gets tasks in your projects coded, checked and reviewed before you accept them. Desktop app, iPhone app over Tailnet, Telegram, Claude Code over MCP, and your own worker nodes, with no cloud service in between. operad is in active development.
 
 ## Pages
 
-- [operad.io (English)](https://operad.io/): the loop, the kernel, the terminal, Claude Code and iPhone clients, how to run it
-- [operad.io/zh (中文)](https://operad.io/zh/): the same page in Chinese
+- [operad.io (English)](https://operad.io/): bots and the wiki, tasks (Code, Checks, Review, Merge), coding agents, desktop and iPhone apps, Telegram, worker nodes, and running from source
+- [operad.io/zh (中文)](https://operad.io/zh/): the same page in Simplified Chinese
 
 ## Documentation
+
+The manual below is currently from the previous generation while the new user manual is being written:
 
 - [Overview](https://operad.io/docs/): The operad user manual: what operad is and a page for each subject.
 - [Quickstart](https://operad.io/docs/quickstart/): Start operad: create the home, start serve, open the client.

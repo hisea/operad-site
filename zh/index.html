@@ -3,30 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>operad：编排是流程的编排，不是角色的任命</title>
-<meta name="description" content="operad 让编码 agent 走一条经过验证的流程：计划、开发、检查、评审、合并。内核只有三个词（flow、pending、history），代码过了检查和评审，等你验收合并。">
+<title>operad — 你的 Bot 和编码 Agent，在电脑和手机上用</title>
+<meta name="description" content="你自己电脑上的一个服务器：养着有记忆、共用知识库的 Bot，让项目里的任务写完代码、跑完测试、通过审查，等你验收合并。电脑、iPhone、Telegram 与你自己的 Worker 节点，中间没有云服务。">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://operad.io/zh/">
 <link rel="alternate" hreflang="en" href="https://operad.io/">
 <link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/">
 <link rel="alternate" hreflang="x-default" href="https://operad.io/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#fcfcfb" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d0d11" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="operad">
-<meta property="og:title" content="operad：编排是流程的编排，不是角色的任命">
-<meta property="og:description" content="operad 让编码 agent 走一条经过验证的流程：计划、开发、检查、评审、合并。内核只有三个词（flow、pending、history），代码过了检查和评审，等你验收合并。">
+<meta property="og:title" content="operad — 你的 Bot 和编码 Agent，在电脑和手机上用">
+<meta property="og:description" content="你自己电脑上的一个服务器：养着有记忆、共用知识库的 Bot，让项目里的任务写完代码、跑完测试、通过审查，等你验收合并。">
 <meta property="og:url" content="https://operad.io/zh/">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:image" content="https://operad.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="operad：编排是流程的编排，不是角色的任命">
+<meta property="og:image:alt" content="operad：你的 Bot 和编码 Agent，在你自己的机器上运行">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="operad：编排是流程的编排，不是角色的任命">
-<meta name="twitter:description" content="operad 让编码 agent 走一条经过验证的流程：计划、开发、检查、评审、合并。内核只有三个词（flow、pending、history），代码过了检查和评审，等你验收合并。">
+<meta name="twitter:title" content="operad — 你的 Bot 和编码 Agent，在电脑和手机上用">
+<meta name="twitter:description" content="有记忆、共用知识库的 Bot；任务写完代码、通过测试和审查再等你验收合并。电脑和手机直连，中间没有云服务。">
 <meta name="twitter:image" content="https://operad.io/og.png">
 <script type="application/ld+json">
 {
@@ -43,319 +43,556 @@
    "@id": "https://operad.io/#site",
    "url": "https://operad.io/",
    "name": "operad",
-   "inLanguage": [
-    "en",
-    "zh-CN"
-   ],
-   "publisher": {
-    "@id": "https://operad.io/#org"
-   }
+   "inLanguage": ["en", "zh-CN"],
+   "publisher": { "@id": "https://operad.io/#org" }
   },
   {
    "@type": "SoftwareApplication",
    "@id": "https://operad.io/#app",
    "name": "operad",
    "applicationCategory": "DeveloperApplication",
-   "description": "operad 让编码 agent 走一条经过验证的流程：计划、开发、检查、评审、合并。内核只有三个词（flow、pending、history），代码过了检查和评审，等你验收合并。",
+   "description": "你自己电脑上的一个服务器：养着有记忆、共用知识库的 Bot，让项目里的任务写完代码、跑完测试、通过审查，等你验收合并。",
    "url": "https://operad.io/zh/",
    "inLanguage": "zh-CN",
-   "publisher": {
-    "@id": "https://operad.io/#org"
-   }
+   "license": "https://opensource.org/licenses/MIT",
+   "publisher": { "@id": "https://operad.io/#org" }
   },
   {
    "@type": "WebPage",
    "@id": "https://operad.io/zh/#page",
    "url": "https://operad.io/zh/",
-   "name": "operad：编排是流程的编排，不是角色的任命",
+   "name": "operad — 你的 Bot 和编码 Agent，在电脑和手机上用",
    "inLanguage": "zh-CN",
-   "isPartOf": {
-    "@id": "https://operad.io/#site"
-   },
-   "about": {
-    "@id": "https://operad.io/#app"
-   }
+   "isPartOf": { "@id": "https://operad.io/#site" },
+   "about": { "@id": "https://operad.io/#app" }
   }
  ]
 }
 </script>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=hero4">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../style.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
 
-<header class="top board">
-  <a class="tile logo" href="#top" aria-label="operad，回到顶部">
-    <svg viewBox="5 2 38 42" width="30" height="33" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.15"><path d="M23.06 32.49L16.75 22.44M26.40 31.52L26.40 22.98M29.74 32.49L36.05 22.44M13.59 16.28L11.13 10.23M16.23 16.29L18.75 10.23"/><circle cx="26.4" cy="37.8" r="5.7"/><circle cx="14.9" cy="19.5" r="2.9"/><circle cx="26.4" cy="19.5" r="2.9"/><circle cx="37.9" cy="19.5" r="2.9"/><circle cx="9.9" cy="7.2" r="2.7"/><circle cx="20.0" cy="7.2" r="2.7"/></g></svg>
+<div class="page-shell" id="top">
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="operad，回到顶部">
+    <img src="../favicon.svg" width="26" height="26" alt="">
+    <span>operad</span>
   </a>
-  <nav class="tile links" aria-label="章节">
-    <a href="#loop">流程</a>
-    <a href="#kernel">内核</a>
-    <a href="#clients">客户端</a>
-    <a href="#install">安装</a>
+
+  <nav class="topnav" aria-label="章节">
+    <a href="#tasks">任务</a>
+    <a href="#bots">Bot 与知识库</a>
+    <a href="#agents">Agent</a>
+    <a href="#clients">客户端与机器</a>
+    <a href="#install">开始用</a>
     <a href="docs/">文档</a>
-    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
-    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-    <a class="gh lang" href="../" hreflang="en" lang="en" aria-label="English" title="English"><span>EN</span><i>/</i><b>中</b></a>
   </nav>
-  <a class="tile go" href="https://github.com/operad-io/operad/releases/download/v0.6.2/operad-0.6.2-arm64.dmg">下载</a>
+
+  <div class="topbar-right">
+    <div class="theme-swatches" role="group" aria-label="主题">
+      <button type="button" class="swatch" data-set-theme="light" aria-label="浅色" title="浅色" aria-pressed="false"></button>
+      <button type="button" class="swatch" data-set-theme="dark" aria-label="深色" title="深色" aria-pressed="false"></button>
+      <button type="button" class="swatch" data-set-theme="paper" aria-label="纸张" title="纸张" aria-pressed="false"></button>
+      <button type="button" class="swatch" data-set-theme="paper-dark" aria-label="纸张深色" title="纸张深色" aria-pressed="false"></button>
+    </div>
+    <a class="icon-link" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+    </a>
+    <a class="icon-link" href="https://x.com/zyinghai" aria-label="X" title="X">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    </a>
+    <a class="lang-link" href="../" hreflang="en" lang="en" aria-label="English" title="English"><span>EN</span><i>/</i><b>中</b></a>
+  </div>
 </header>
 
-<main id="top">
+<main class="sheet">
 
-<section class="hero hero-app board" aria-label="operad">
-  <div class="tile paper name">
-    <p class="state s3">编排是流程的编排，<br>不是角色的任命。</p>
-    <p class="lede"><b class="tenet">流程定下一个任务要经过哪些步骤、步骤之间做哪些检查；哪一步由哪个 agent 来做，只是一项可以改的设置。</b>名字来自数学：operad 是研究运算怎么组合的结构。在这里，运算是 agent 做出一份产出的过程：需求进去，一个结果出来，再接到下一步。flow 就是你把它们接起来的方式。</p>
-    <h1>operad</h1>
-    <p class="dl"><a class="btn-dl" href="https://github.com/operad-io/operad/releases/download/v0.6.2/operad-0.6.2-arm64.dmg">下载 macOS 版</a><a class="alt" href="#install">或安装命令行</a></p>
-  </div>
-
-  <div class="tile soft shot shutter" aria-label="operad 桌面应用：一个计划里的八个任务，有的已合并，有的在等待，有的在运行">
-    <div class="shutter-in"><img src="../media/desktop-plan.png?v=4" width="2000" height="1250" alt="operad 桌面应用：一个计划里的八个任务，有的已合并，有的在等待，有的在运行"></div>
-  </div>
-
-  <div class="pair">
-    <div class="tile dark"><p class="s3">事情交给 Bot，到点办完，等你过目。</p></div>
-    <div class="tile acc"><p class="s3">代码过了检查和评审，等你验收合并。</p></div>
-  </div>
-</section>
-
-<section id="developers" class="band" aria-labelledby="developers-h">
-  <h2 id="developers-h">同样的工作，也可以在终端和手机上做。</h2>
-  <p class="sub">编码 agent 的开放编排层。</p>
-  <div class="board dev-pair">
-  <div class="tile term" aria-label="operad pending 的输出">
-    <pre data-ui><code>$ operad pending
-4c1e9a02  dev  confirm
-  Rotate the http token
-  waiting: ready to merge
-  actions: dev:merge, dev:reject, dev:rework,
-           dev:reverify, dev:cancel
-
-$ operad dev:merge T-0022-token-rotate --yes
-
-$ operad history T-0022-token-rotate
-- 22:28:40  review  pass  58s
-- 22:30:02  you chose merge</code></pre>
-  </div>
-
-  <div class="tile soft phone-tile" aria-label="iPhone app 里的待办列表">
-    <div class="phone" data-ui>
-      <div class="ph-head"><b>待办</b><span>3</span></div>
-      <ul>
-        <li><i class="mk acc" aria-hidden="true"></i><div><b>轮换 http token</b><small>T-0022-token-rotate</small></div><em>待合并</em></li>
-        <li><i class="mk acc" aria-hidden="true"></i><div><b>让 serve 干净退出</b><small>T-0023-serve-stop</small></div><em>评审有意见</em></li>
-        <li><i class="mk acc" aria-hidden="true"></i><div><b>给 Claude Code 的 channel</b><small>T-0024-mcp-channel</small></div><em>开发没有产出</em></li>
-        <li><i class="mk run" aria-hidden="true"></i><div><b>TUI 的主题文件</b><small>T-0021-tui-themes</small></div><em>运行中</em></li>
-      </ul>
-    </div>
-  </div>
-  </div>
-</section>
-
-<section id="loop" class="band" aria-labelledby="loop-h">
-  <h2 id="loop-h">计划、开发、检查、评审、合并。</h2>
-  <div class="bar board" data-ui>
-    <div class="seg c1 reveal"><p class="s3">你提需求</p><p class="clause">用 <code>operad dev plan add</code> 写下需求，用 <code>operad dev task add</code> 拆成任务，再确认计划。</p></div>
-    <div class="seg c2 reveal"><p class="s3">agent 开发</p><p class="clause">每个任务有自己的 git worktree 和一份说明。worker 在里面提交。</p></div>
-    <div class="seg c3 reveal"><p class="s3">跑检查</p><p class="clause">你在 <code>.operad/dev.json</code> 里列的命令，会在这次提交上跑一遍。</p></div>
-    <div class="seg c4 reveal"><p class="s3">agent 评审</p><p class="clause">reviewer 读改动，写一份报告。有意见就退回返工，次数有上限。</p></div>
-    <div class="seg c5 reveal"><p class="s3">你来合并</p><p class="clause">任务停在 pending 里等你。merge 合进 main；reject 带上你的批注退回去。</p></div>
-  </div>
-
-  <div class="board workers">
-    <div class="tile paper reveal">
-      <p class="s3">谁都能开发，谁都能评审。</p>
-      <p>仓库里有插件的 worker 是 claude、pi 和 codex。每个都是要你自己启用的插件；按仓库来选，worker 用一个，reviewer 换另一个。</p>
-    </div>
-    <div class="tile dark reveal">
-<pre data-ui><code>// .operad/dev.json
-{
-  "workers":  { "claude": { "use": "claude/agent",
-                            "args": ["--model", "sonnet"] } },
-  "reviewer": { "use": "pi/agent",
-                "args": ["--thinking", "medium"] }
-}</code></pre>
-    </div>
-  </div>
-</section>
-
-<section id="kernel" class="band" aria-labelledby="kernel-h">
-  <div class="board mosaic">
-    <div class="tile paper m-head reveal"><h2 id="kernel-h">内核就三个词。</h2></div>
-    <div class="tile acc m-flow reveal">
-      <p class="s3">flow</p>
-      <p>一件事要走的路：若干步骤，等你，等时间，结束。<code>operad flows</code> 列出已加载的 flow。</p>
-    </div>
-    <div class="tile paper m-pending reveal">
-      <p class="s3">pending</p>
-      <p>所有在等你的事，放在一个列表里，每一项带着它能做的操作。</p>
-    </div>
-    <div class="tile dark m-history reveal">
-<pre data-ui><code>## dev run · started 21:38
-**2026-11-08**
-- 21:38:41  worktree  ready  1s
-- 21:38:44  work  done  41m
-- 22:20:01  review  fail  58s
-- 22:21:01  work  attempt 2  after fail
-- 22:22:02  confirm  reverify  8m
-- 22:30:02  you chose merge</code></pre>
-      <p class="s3">history</p>
-    </div>
-    <div class="tile soft m-fig reveal">
-      <p class="fig">3</p>
-      <p>个词要学。其余的词都归插件，用不到的你根本不会遇到。</p>
-    </div>
-    <div class="tile paper m-list reveal">
-      <ul class="plug">
-        <li><b>dev</b> 计划、任务、评审、合并</li>
-        <li><b>chat</b> 和 agent 的长对话</li>
-        <li><b>bot</b> 一个目录、一个 agent、一组 skill</li>
-        <li><b>pool</b> 每个 agent 共用的额度</li>
-      </ul>
-    </div>
-    <div class="tile dark m-write reveal">
-      <p class="s3">插件是 TypeScript 文件，不用构建就能加载，小到让 agent 当场就能写出来。</p>
-    </div>
-    <div class="tile acc m-check reveal">
-      <p class="s3">插件运行前先做类型检查。</p>
-      <p><code>operad plugin check</code></p>
-    </div>
-  </div>
-</section>
-
-<section id="board" class="band" aria-labelledby="board-h">
-  <h2 id="board-h">等你的事，就是一个列表。</h2>
-  <p class="sub">下面是示例任务。点一行展开；在等你的可以 merge 或 reject。</p>
-  <ul class="rows board" id="rows" data-ui>
-    <li class="row-wrap" data-state="merged">
-      <button class="row" aria-expanded="false"><span class="r-name">加上 http 接口</span><span class="r-f">T-0019-http-api</span><span class="r-f">claude</span><span class="r-st st-ok">已合并</span></button>
-      <div class="r-open"><p>已合进 main。任务的 worktree 和分支已清理。</p><pre><code>- 20:12:09  merge  done  4s
-- 20:12:14  cleanup  done  1s</code></pre></div>
-    </li>
-    <li class="row-wrap" data-state="checking">
-      <button class="row" aria-expanded="false"><span class="r-name">用二维码配对 app</span><span class="r-f">T-0020-pair-qr</span><span class="r-f">pi</span><span class="r-st st-run">检查中</span></button>
-      <div class="r-open"><p>检查正在 worker 的提交上运行。</p><pre><code>- 21:40:31  verify  running  2m</code></pre></div>
-    </li>
-    <li class="row-wrap" data-state="running">
-      <button class="row" aria-expanded="false"><span class="r-name">TUI 的主题文件</span><span class="r-f">T-0021-tui-themes</span><span class="r-f">claude</span><span class="r-st st-run">运行中</span></button>
-      <div class="r-open"><p>worker 正在任务的 worktree 里提交。</p><pre><code>- 21:38:44  work  running  11m</code></pre></div>
-    </li>
-    <li class="row-wrap is-open" data-state="ready" id="live">
-      <button class="row" aria-expanded="true"><span class="r-name">轮换 http token</span><span class="r-f">T-0022-token-rotate</span><span class="r-f">claude</span><span class="r-st st-acc" id="live-st">待合并</span></button>
-      <div class="r-open">
-        <p>检查通过，reviewer 也没发现要拦住的问题。现在等你。</p>
-        <pre><code id="live-log">- 22:20:01  verify  pass  8m
-- 22:28:40  review  pass  58s
-- 22:28:41  waiting: ready to merge</code></pre>
-        <div class="acts" id="live-acts"><button class="btn" data-do="merge">合并</button><button class="btn ghost" data-do="reject">退回</button></div>
+  <!-- Hero -->
+  <section class="band hero" aria-label="operad">
+    <div class="hero-top">
+      <p class="eyebrow"><span class="conn-dot" aria-hidden="true"></span><span>这台电脑 · 你自己电脑上的一个服务器</span></p>
+      <h1>你的 Bot 和编码 Agent，在电脑和手机上用。</h1>
+      <p class="lede">你自己电脑上的一个服务器：养着有记忆、共用知识库的 Bot，让项目里的任务写完代码、跑完测试、通过审查，等你验收合并。电脑和手机之间没有云服务。</p>
+      <div class="actions">
+        <a class="btn btn-pri" href="#install">从源码运行</a>
+        <a class="btn btn-lift" href="docs/">阅读手册</a>
+        <span class="status-note">公开安装包即将发布 · MIT 许可</span>
       </div>
-    </li>
-    <li class="row-wrap" data-state="findings">
-      <button class="row" aria-expanded="false"><span class="r-name">让 serve 干净退出</span><span class="r-f">T-0023-serve-stop</span><span class="r-f">pi</span><span class="r-st st-acc">评审有意见</span></button>
-      <div class="r-open"><p>reviewer 的意见等你定：返工、reject，或者照样 merge。</p><pre><code>- 22:01:12  review  fail  58s</code></pre></div>
-    </li>
-    <li class="row-wrap" data-state="nothing">
-      <button class="row" aria-expanded="false"><span class="r-name">给 Claude Code 的 channel</span><span class="r-f">T-0024-mcp-channel</span><span class="r-f">claude</span><span class="r-st st-acc">开发没有产出</span></button>
-      <div class="r-open"><p>worker 没有加任何提交。带上批注退回去，或者取消。</p><pre><code>- 22:03:50  work  done  3m</code></pre></div>
-    </li>
-    <li class="row-wrap" data-state="blocked">
-      <button class="row" aria-expanded="false"><span class="r-name">在 flow 之间共用 agent 额度</span><span class="r-f">T-0025-pool-caps</span><span class="r-f">pi</span><span class="r-st st-weak">被阻塞</span></button>
-      <div class="r-open"><p>等 T-0022-token-rotate 合并。</p></div>
-    </li>
-  </ul>
-</section>
-
-<section id="clients" class="band" aria-labelledby="clients-h">
-  <h2 id="clients-h">终端、Claude Code、iPhone。</h2>
-  <div class="board clients">
-    <div class="tile dark c-tui reveal">
-      <p class="s3">终端客户端。</p>
-      <p><code>operad tui</code> 会找到 <code>operad serve</code>，找不到就启动它，列出待办和运行中的东西，在列表旁边打开某一项。<code>a</code> 执行主操作，<code>:</code> 打开命令面板，<code>q</code> 退出。</p>
     </div>
-    <div class="tile paper c-mcp reveal">
-      <p class="s3">Claude Code，走 MCP。</p>
-      <p><code>operad mcp</code> 是一个走 stdio 的 MCP server。主 agent 可以读 pending、running 和 history，运行插件命令，做 <code>config.json</code> 允许的操作。它不会替你做决定：merge 始终归你。</p>
-      <p>它的工具有 <code>list</code>, <code>show</code>, <code>section</code>, <code>pending</code>, <code>answer</code>, <code>running</code>, <code>history</code>, <code>command</code> and <code>act</code>。</p>
-<pre data-ui><code>// .mcp.json
-{ "mcpServers": {
-    "operad": { "command": "operad",
-                "args": ["mcp"] } } }</code></pre>
+
+    <div class="shot-stage">
+      <div class="shot-bar">
+        <div class="well-tabs" role="tablist" aria-label="桌面应用视图">
+          <button type="button" class="well-tab" role="tab" aria-selected="true" data-shot-tab="inbox" data-caption="桌面应用：收件箱里有 3 件等你处理的事，内置浅色、深色、纸张与纸张深色四种主题。">收件箱</button>
+          <button type="button" class="well-tab" role="tab" aria-selected="false" data-shot-tab="wiki" data-caption="桌面应用：知识库，由你的 Bot 共同阅读的 Markdown 笔记目录。">知识库</button>
+        </div>
+        <p class="shot-caption" id="shot-caption">桌面应用：收件箱里有 3 件等你处理的事，内置浅色、深色、纸张与纸张深色四种主题。</p>
+      </div>
+
+      <div class="shot-frame">
+        <div class="shot-panel shot-pair" data-shot-panel="inbox">
+          <img class="shot-variant shot-light" src="../media/desktop-inbox-zh-light.png" width="1280" height="800" alt="operad 桌面应用浅色界面：收件箱与正在等待回答的问题卡片">
+          <img class="shot-variant shot-dark" src="../media/desktop-inbox-zh-dark.png" width="1280" height="800" alt="operad 桌面应用深色界面：收件箱与正在等待回答的问题卡片">
+        </div>
+        <div class="shot-panel shot-pair" data-shot-panel="wiki" hidden>
+          <img class="shot-variant shot-light" src="../media/desktop-wiki-zh-light.png" width="1280" height="800" alt="operad 桌面应用知识库浅色界面：笔记树、双向链接与链接到这里的笔记">
+          <img class="shot-variant shot-dark" src="../media/desktop-wiki-zh-dark.png" width="1280" height="800" alt="operad 桌面应用知识库深色界面：笔记树、双向链接与链接到这里的笔记">
+        </div>
+      </div>
     </div>
-    <div class="tile acc c-app reveal">
-      <p class="s3">iPhone app。</p>
-      <p>运行 <code>operad pair</code>，扫码。app 里能看到 pending、running、每个对象的各个部分和它的 history，merge 之前会再问你一次。server 默认只监听本机，除非你给它一个局域网或 Tailscale 地址。</p>
-<pre data-ui><code>$ operad pair
-url http://192.168.1.20:7480
-token &lt;你的 token&gt;
+  </section>
 
-在 operad app 里扫这个：</code></pre>
+  <!-- Four things -->
+  <section class="band" id="four" aria-labelledby="four-h">
+    <div class="band-head">
+      <h2 id="four-h">为一个人做四件事。</h2>
+      <p class="band-sub">一切都是和 Agent 在文件夹里的聊天。整个界面只围绕六个词：Bot、项目、聊天、任务、队列、收件箱。</p>
     </div>
-  </div>
-</section>
 
-<section id="install" class="band" aria-labelledby="install-h">
-  <h2 id="install-h">在你自己的机器上跑。</h2>
-  <div class="board cta">
-    <div class="tile soft edge reveal" aria-hidden="true"></div>
-    <div class="tile acc cta-main reveal">
-      <p class="s3">operad 还在开发中。下面是在你自己的某个仓库上跑第一遍的样子。</p>
-<pre data-ui><code>bun add -g @operad-io/cli
+    <div class="four-grid">
+      <article class="card">
+        <svg class="card-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="8" width="17" height="11.5" rx="2.5"/><path d="M12 3.5V8"/><path style="stroke:var(--mark,currentColor)" d="M9 13v1.5M15 13v1.5"/></svg>
+        <h3>Bot</h3>
+        <p>Bot 是一段不会结束的聊天。它有分层 Markdown 记忆，和其他 Bot 共用一个知识库，支持独立话题，还能按计划定时运行任务。</p>
+      </article>
 
-operad init
-operad plugin enable dev
-operad dev repo add .
-operad dev plan add --slug hello --title "Add a greeting" &lt; request.md
-operad dev task add --plan P-0001-hello --slug greet --title "Print the greeting" &lt; task.md
-operad dev:confirm P-0001-hello
-operad dev:auto P-0001-hello --level run
-operad serve
+      <article class="card">
+        <svg class="card-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5h16M4 17.5h6"/><path style="stroke:var(--mark,currentColor)" d="M4 12h11"/><path d="M14 17.5l2 2 4-4.5"/></svg>
+        <h3>项目里的任务</h3>
+        <p>在项目的聊天里说出想法，它的 Agent 把工作拆成任务、在独立 worktree 里编码并跑完测试和审查，等你验收合并。</p>
+      </article>
 
-operad pending
-operad dev:merge T-0001-greet --yes</code></pre>
-      <p>你需要 git、一个带 remote 的仓库和 Bun 运行时（先装好它，<code>operad</code> 命令跑在它上面）。<code>PATH</code> 里没有 <code>pi</code> 时，operad 会装一份自己的 pi；<code>operad doctor</code> 会给出让它登录模型的命令。不带任何命令直接敲 <code>operad</code>，会打开和你的 bot 的聊天。命令和 <code>config.json</code> 的各个 key 写在<a href="docs/">手册</a>里。</p>
-      <p><a class="src" href="docs/setup-prompt/">不确定 <code>.operad/dev.json</code> 怎么写？用这段 setup prompt。</a></p>
-      <p><a class="src" href="https://github.com/operad-io/operad">源码在 GitHub</a></p>
+      <article class="card">
+        <svg class="card-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="9" width="17" height="10.5" rx="2.5"/><path style="stroke:var(--mark,currentColor)" d="M6 5.5h12"/></svg>
+        <h3>任意编码 Agent</h3>
+        <p>支持 Claude Code、Codex、pi、Grok、Antigravity（agy）和 radian。直接用你本机装好并登录的 Agent，统一受同一套权限约束。</p>
+      </article>
+
+      <article class="card">
+        <svg class="card-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path style="stroke:var(--mark,currentColor)" d="M4.5 12.5H8a4 4 0 0 0 8 0h3.5"/><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/></svg>
+        <h3>电脑与 iPhone</h3>
+        <p>两个原生应用连向你电脑上的同一个服务器，同时支持 Telegram 和 MCP。在家用局域网，出门走你自己的 Tailnet，中间没有云服务。</p>
+      </article>
     </div>
-    <div class="tile dark edge reveal" aria-hidden="true"></div>
-  </div>
-</section>
+  </section>
+
+  <!-- Tasks pipeline + interactive Tasks well -->
+  <section class="band" id="tasks" aria-labelledby="tasks-h">
+    <div class="band-head">
+      <h2 id="tasks-h">代码、测试、审查、合并。</h2>
+      <p class="band-sub">任务是一段有终点的聊天。它在自己的 git worktree 里干活，队列满时自动排队，依次经过四个步骤后才算完成。</p>
+    </div>
+
+    <div class="pipeline">
+      <div class="pipe-step">
+        <div class="pipe-top">
+          <span class="pipe-name">代码</span>
+          <span class="steps" aria-hidden="true"><i class="now"></i><i></i><i></i><i></i></span>
+        </div>
+        <p>Agent 在任务独立的 git worktree 里修改并提交。你在聊天里回复，就能直接调整它要做的事。</p>
+      </div>
+
+      <div class="pipe-step">
+        <div class="pipe-top">
+          <span class="pipe-name">测试</span>
+          <span class="steps" aria-hidden="true"><i class="past"></i><i class="now"></i><i></i><i></i></span>
+        </div>
+        <p>项目的测试命令在本次提交上运行，可跑在这台电脑或 Worker 节点上。测试失败会自动退回继续做。</p>
+      </div>
+
+      <div class="pipe-step">
+        <div class="pipe-top">
+          <span class="pipe-name">审查</span>
+          <span class="steps" aria-hidden="true"><i class="past"></i><i class="past"></i><i class="now"></i><i></i></span>
+        </div>
+        <p>配置了审查的项目，会由另一位 Agent 通读全部改动并列出问题。出现重要问题会退回返工，直到达到上限。</p>
+      </div>
+
+      <div class="pipe-step">
+        <div class="pipe-top">
+          <span class="pipe-name">合并</span>
+          <span class="steps" aria-hidden="true"><i class="past"></i><i class="past"></i><i class="past"></i><i class="now"></i></span>
+        </div>
+        <p>点“完成”即合并。测试没过不会合并，除非你本人确认“仍然完成”；<code>acceptByPerson</code> 保护的文件始终等你亲自验收。</p>
+      </div>
+    </div>
+
+    <!-- Interactive Tasks well -->
+    <div class="tasks-demo" id="tasks-demo">
+      <div class="tasks-demo-head">
+        <div class="tasks-demo-title">
+          <h3>任务</h3>
+          <span class="num" id="tasks-count">4</span>
+        </div>
+        <div class="well-tabs" role="tablist" aria-label="任务筛选">
+          <button type="button" class="well-tab" role="tab" aria-selected="true" data-task-filter="active">进行中</button>
+          <button type="button" class="well-tab" role="tab" aria-selected="false" data-task-filter="done">完成</button>
+          <button type="button" class="well-tab" role="tab" aria-selected="false" data-task-filter="closed">已关闭</button>
+          <button type="button" class="well-tab" role="tab" aria-selected="false" data-task-filter="scheduled">定时</button>
+        </div>
+      </div>
+
+      <div class="task-well" role="list">
+        <!-- Pending, checks passed -->
+        <div class="task-item is-open" id="task-ready" data-filter="active" role="listitem">
+          <button type="button" class="task-row" aria-expanded="true">
+            <svg class="st-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="var(--now)"/><path d="M6.8 10.2 9 12.4l4.4-4.6" stroke="var(--sheet)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="task-main">
+              <span class="task-title">为登录接口添加限流</span>
+              <span class="task-sub">等你处理 · claude-sonnet-4-6</span>
+            </span>
+            <span class="steps" id="task-ready-steps" aria-hidden="true"><i class="past"></i><i class="past"></i><i class="past"></i><i></i></span>
+            <span class="id-pill">261221-a4f2</span>
+            <span class="task-state is-pending" id="task-ready-state">待处理</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">测试</span><span class="fact-v"><span class="ok">通过</span> <span class="weak">· 3 分 48 秒</span></span></div>
+              <div class="fact-row"><span class="fact-k">审查</span><span class="fact-v">没有发现问题</span></div>
+              <div class="fact-row"><span class="fact-k">之后</span><span class="fact-v">有 1 个任务在等它 <span class="id-pill">261221-d2a8</span></span></div>
+            </div>
+            <div class="task-acts" id="task-ready-acts">
+              <button type="button" class="btn btn-pri btn-sm" data-action="done">完成</button>
+              <button type="button" class="btn btn-lift btn-sm" data-action="recheck">重新测试</button>
+            </div>
+            <div class="task-notice" id="task-ready-notice" hidden></div>
+          </div>
+        </div>
+
+        <!-- Pending, checks failed -->
+        <div class="task-item" id="task-fail" data-filter="active" role="listitem">
+          <button type="button" class="task-row" aria-expanded="false">
+            <svg class="st-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="var(--err)"/><path d="M7.5 7.5l5 5M12.5 7.5l-5 5" stroke="var(--sheet)" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <span class="task-main">
+              <span class="task-title">校验 Webhook 签名后再分发事件</span>
+              <span class="task-sub">测试失败 · codex</span>
+            </span>
+            <span class="steps" id="task-fail-steps" aria-hidden="true"><i class="past"></i><i class="past"></i><i class="err"></i><i></i></span>
+            <span class="id-pill">261221-b8c1</span>
+            <span class="task-state is-err" id="task-fail-state">待处理</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">测试</span><span class="fact-v"><span class="err">失败</span> <span class="weak">· 失败 3 次</span></span></div>
+              <div class="fact-row"><span class="fact-k">队列</span><span class="fact-v">default</span></div>
+            </div>
+            <div class="task-acts" id="task-fail-acts">
+              <button type="button" class="btn btn-lift btn-sm" data-fail-action="ask-done">完成</button>
+              <button type="button" class="btn btn-lift btn-sm" data-fail-action="cancel">重新测试</button>
+            </div>
+            <div class="task-notice is-risk" id="task-fail-risk" hidden>
+              该任务在最新改动上尚未通过测试。
+              <div class="task-acts">
+                <button type="button" class="btn btn-lift btn-sm" style="background:var(--err);color:var(--onerr);box-shadow:none" data-fail-action="done-anyway">仍然完成</button>
+                <button type="button" class="btn btn-lift btn-sm" data-fail-action="cancel">取消</button>
+              </div>
+            </div>
+            <div class="task-notice" id="task-fail-notice" hidden></div>
+          </div>
+        </div>
+
+        <!-- Working, in review -->
+        <div class="task-item" data-filter="active" role="listitem">
+          <button type="button" class="task-row" aria-expanded="false">
+            <svg class="st-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="var(--step)" stroke-width="1.5"/><path d="M10 2.5A7.5 7.5 0 1 1 2.5 10H10V2.5Z" fill="var(--step)"/></svg>
+            <span class="task-main">
+              <span class="task-title">撤销设备 Token 时关闭活跃连接</span>
+              <span class="task-sub">工作中，审查中 · pi</span>
+            </span>
+            <span class="steps" aria-hidden="true"><i class="past"></i><i class="past"></i><i class="now pulse"></i><i></i></span>
+            <span class="id-pill">261221-c9e0</span>
+            <span class="task-state">工作中</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">测试</span><span class="fact-v"><span class="ok">通过</span> <span class="weak">· Worker 节点 linux</span></span></div>
+              <div class="fact-row"><span class="fact-k">审查</span><span class="fact-v">审查中</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Queued -->
+        <div class="task-item" data-filter="active" role="listitem">
+          <button type="button" class="task-row" aria-expanded="false">
+            <svg class="st-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="var(--weak)" stroke-width="1.5"/></svg>
+            <span class="task-main">
+              <span class="task-title">将重试退避参数移至项目配置</span>
+              <span class="task-sub">等待 261221-a4f2 · claude-sonnet-4-6</span>
+            </span>
+            <span class="steps" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="id-pill">261221-d2a8</span>
+            <span class="task-state">排队中</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">队列</span><span class="fact-v">default · 等待空位</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Done filter -->
+        <div class="task-item" data-filter="done" role="listitem" hidden>
+          <button type="button" class="task-row" aria-expanded="false">
+            <svg class="st-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="var(--ok)"/><path d="M6.8 10.2 9 12.4l4.4-4.6" stroke="var(--sheet)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="task-main">
+              <span class="task-title">从本地服务器发布桌面应用更新</span>
+              <span class="task-sub">你已批准 · claude-sonnet-4-6</span>
+            </span>
+            <span class="steps" aria-hidden="true"><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i></span>
+            <span class="id-pill">261220-7f1a</span>
+            <span class="task-state is-ok">完成</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">测试</span><span class="fact-v"><span class="ok">通过</span></span></div>
+              <div class="fact-row"><span class="fact-k">审查</span><span class="fact-v">没有发现问题</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Closed filter -->
+        <div class="task-item" data-filter="closed" role="listitem" hidden>
+          <button type="button" class="task-row" aria-expanded="false">
+            <svg class="st-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="var(--weak)" stroke-width="1.5"/><path d="M7.5 10h5" stroke="var(--weak)" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="task-main">
+              <span class="task-title">保留旧版 v0.6 插件加载器</span>
+              <span class="task-sub">关闭的任务不能再打开。</span>
+            </span>
+            <span class="steps" aria-hidden="true"><i class="past"></i><i></i><i></i><i></i></span>
+            <span class="id-pill">261218-2b9c</span>
+            <span class="task-state">已关闭</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">状态</span><span class="fact-v">已关闭 · 本地分支保留</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scheduled filter -->
+        <div class="task-item" data-filter="scheduled" role="listitem" hidden>
+          <button type="button" class="task-row" aria-expanded="false">
+            <svg class="st-ico" viewBox="0 0 24 24" fill="none" stroke="var(--weak)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+            <span class="task-main">
+              <span class="task-title">每日研究摘要</span>
+              <span class="task-sub">每天 09:00 · 下一次：明天 09:00</span>
+            </span>
+            <span class="id-pill">Scout</span>
+            <span class="task-state">定时</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">以前的运行</span><span class="fact-v">完成 · 今天 · 没有发现问题</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bots, Memory & Wiki -->
+  <section class="band" id="bots" aria-labelledby="bots-h">
+    <div class="band-head">
+      <h2 id="bots-h">有记忆的 Bot，和共用的知识库。</h2>
+      <p class="band-sub">Bot 是一段持续的聊天。它把记忆写在纯 Markdown 文件里，和其他 Bot 共用一个知识库，只有经过你的同意才会改写自己的记忆和技能。</p>
+    </div>
+
+    <div class="split">
+      <ul class="feature-list">
+        <li>
+          <h3>分层记忆</h3>
+          <p>个人档案、Bot 指令、主记忆与话题索引按层加载，全都是纯 Markdown 文件。你在聊天里明确交代要记住的事可直接写入；自动回顾或 <code>/review</code> 会提议改动等你确认，每次改写前自动备份。</p>
+        </li>
+        <li>
+          <h3>共用知识库（Wiki）</h3>
+          <p>所有 Bot 共同阅读和搜索同一个 Markdown 笔记目录，支持 <code>[[链接]]</code> 与“链接到这里的笔记”。Bot 只会往自己的收件目录写新笔记，不触碰你已有的页面。</p>
+        </li>
+        <li>
+          <h3>话题、技能与工具服务</h3>
+          <p>在 Bot 的主对话旁开“新话题”，多个独立对话共享同一份记忆和工具。可勾选本地技能，也可接入固定版本的本地工具服务；若工具列表发生变化，会先停用并在收件箱里请你确认。</p>
+        </li>
+        <li>
+          <h3>定时任务</h3>
+          <p>给 Bot 或项目设一条日历规则——每天 09:00、工作日 18:30 或每周一 08:00。每次运行都是一段独立对话，随时可以暂停、继续或立即运行。</p>
+        </li>
+      </ul>
+
+      <div class="shot-frame shot-pair">
+        <img class="shot-variant shot-light" src="../media/desktop-wiki-zh-light.png" width="1280" height="800" alt="operad 桌面应用知识库浅色界面">
+        <img class="shot-variant shot-dark" src="../media/desktop-wiki-zh-dark.png" width="1280" height="800" alt="operad 桌面应用知识库深色界面">
+      </div>
+    </div>
+  </section>
+
+  <!-- Any coding agent -->
+  <section class="band" id="agents" aria-labelledby="agents-h">
+    <div class="band-head">
+      <h2 id="agents-h">用你自己的 Agent 和账号。</h2>
+      <p class="band-sub">operad 不内置模型，也不代管密钥。每个 Bot、聊天和项目队列各自指定本机装好的 Agent 与模型——比如一个写代码，另一个做审查。</p>
+    </div>
+
+    <div class="agent-grid" aria-label="支持的编码 Agent">
+      <div class="agent-chip">
+        <svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg>
+        <span class="agent-mono">claude</span>
+        <small>Claude Code</small>
+      </div>
+      <div class="agent-chip">
+        <svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg>
+        <span class="agent-mono">codex</span>
+        <small>Codex</small>
+      </div>
+      <div class="agent-chip">
+        <svg viewBox="150 150 500 500" fill="currentColor" aria-hidden="true"><path d="M165.29 165.29H517.36V400H400V282.65H165.29Z"/><path d="M165.29 282.65H282.65V400H400V517.36H282.65V634.72H165.29Z"/><path d="M517.36 400H634.72V634.72H517.36Z"/></svg>
+        <span class="agent-mono">pi</span>
+        <small>pi</small>
+      </div>
+      <div class="agent-chip">
+        <svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M9.27 15.29l7.978-5.897c.391-.29.95-.177 1.137.272.98 2.369.542 5.215-1.41 7.169-1.951 1.954-4.667 2.382-7.149 1.406l-2.711 1.257c3.889 2.661 8.611 2.003 11.562-.953 2.341-2.344 3.066-5.539 2.388-8.42l.006.007c-.983-4.232.242-5.924 2.75-9.383.06-.082.12-.164.179-.248l-3.301 3.305v-.01L9.267 15.292M7.623 16.723c-2.792-2.67-2.31-6.801.071-9.184 1.761-1.763 4.647-2.483 7.166-1.425l2.705-1.25a7.808 7.808 0 00-1.829-1A8.975 8.975 0 005.984 5.83c-2.533 2.536-3.33 6.436-1.962 9.764 1.022 2.487-.653 4.246-2.34 6.022-.599.63-1.199 1.259-1.682 1.925l7.62-6.815"/></svg>
+        <span class="agent-mono">grok</span>
+        <small>Grok</small>
+      </div>
+      <div class="agent-chip">
+        <svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M21.751 22.607c1.34 1.005 3.35.335 1.508-1.508C17.73 15.74 18.904 1 12.037 1 5.17 1 6.342 15.74.815 21.1c-2.01 2.009.167 2.511 1.507 1.506 5.192-3.517 4.857-9.714 9.715-9.714 4.857 0 4.522 6.197 9.714 9.715z"/></svg>
+        <span class="agent-mono">agy</span>
+        <small>Antigravity</small>
+      </div>
+      <div class="agent-chip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 12l5.2-5.2M12 12h7.5"/></svg>
+        <span class="agent-mono">radian</span>
+        <small>radian</small>
+      </div>
+    </div>
+
+    <div class="config-split">
+      <div class="card">
+        <h3>队列、权限与项目配置</h3>
+        <p>每个项目在 <code>.operad/project.json</code> 里写明队列、测试命令、审查设置与 <code>acceptByPerson</code> 路径。Bot 提供三档权限：<strong>先问我</strong>、<strong>可改自己的文件夹</strong>、<strong>完全放开</strong>。</p>
+        <p>项目没有设置表单：直接在项目聊天里或找 Bot 提要求，它会列出精确的改动行等你同意；任何 Agent 都不能放宽测试、审查或 <code>acceptByPerson</code> 限制。</p>
+      </div>
+
+      <div class="code-card">
+        <span class="code-label">.operad/project.json</span>
+        <pre><code>{
+  <span class="syn-k">"queues"</span>: {
+    <span class="syn-k">"default"</span>: { <span class="syn-k">"agents"</span>: [<span class="syn-s">"pi"</span>], <span class="syn-k">"places"</span>: 2 },
+    <span class="syn-k">"review"</span>:  { <span class="syn-k">"agents"</span>: [<span class="syn-s">"claude"</span>], <span class="syn-k">"places"</span>: 2 },
+    <span class="syn-k">"linux"</span>:   { <span class="syn-k">"places"</span>: 2, <span class="syn-k">"workerNode"</span>: <span class="syn-s">"linux"</span> }
+  },
+  <span class="syn-k">"checks"</span>: [{ <span class="syn-k">"run"</span>: <span class="syn-s">"bash scripts/verify.sh server"</span>, <span class="syn-k">"queue"</span>: <span class="syn-s">"linux"</span> }],
+  <span class="syn-k">"review"</span>: { <span class="syn-k">"queue"</span>: <span class="syn-s">"review"</span>, <span class="syn-k">"rounds"</span>: 2 },
+  <span class="syn-k">"acceptByPerson"</span>: [<span class="syn-s">".operad/**"</span>, <span class="syn-s">"docs/adr/**"</span>]
+}</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients & Worker Nodes -->
+  <section class="band" id="clients" aria-labelledby="clients-h">
+    <div class="band-head">
+      <h2 id="clients-h">电脑、iPhone、Telegram，以及你自己的机器。</h2>
+      <p class="band-sub">你电脑上的一个服务器直接为所有客户端提供服务。手机、Worker 节点与电脑之间没有云端中转。</p>
+    </div>
+
+    <div class="clients-layout">
+      <figure class="phone-stage">
+        <div class="phone-bezel shot-pair">
+          <img class="shot-variant shot-light" src="../media/phone-inbox-zh-light.png" width="390" height="844" alt="operad iPhone 应用浅色界面：收件箱里的三件待处理事项">
+          <img class="shot-variant shot-dark" src="../media/phone-inbox-zh-dark.png" width="390" height="844" alt="operad iPhone 应用深色界面：收件箱里的三件待处理事项">
+        </div>
+        <figcaption class="phone-caption">iPhone 应用：收件箱、Bot、项目、任务与设置。</figcaption>
+      </figure>
+
+      <div class="surface-grid">
+        <article class="card">
+          <h3>桌面应用</h3>
+          <p>基于 Native Shell 的原生 macOS 应用：收件箱、任务、Bot、项目、知识库、终端、菜单栏面板，以及浅色、深色、纸张、纸张深色四种主题；从你的服务器自我更新。</p>
+        </article>
+
+        <article class="card">
+          <h3>iPhone 应用与 Tailnet</h3>
+          <p>扫描 <code>operad pair</code> 的二维码即可在局域网配对；打开内置的 Tailnet 节点（Tailscale），出门在外也能直接连回你电脑上的服务器，中间没有云服务。</p>
+        </article>
+
+        <article class="card">
+          <h3>Telegram</h3>
+          <p>在 Telegram 里和 Bot 聊天、使用分话题对话（标记为<strong>来自 Telegram</strong>），并直接处理收件箱里等你决定的事。</p>
+        </article>
+
+        <article class="card">
+          <h3>Claude Code 与 MCP</h3>
+          <p>给任意 Agent 会话颁发按项目限权的 Token，通过 HTTP MCP 或 <code>operad mcp</code> stdio 桥接，配合仓库里的 lead skill 拆解并跟进任务。</p>
+        </article>
+
+        <article class="card card-wide">
+          <h3>Worker 节点——用你自己的机器跑测试</h3>
+          <p>把项目的测试队列分给你的其他机器：例如服务端测试跑在 Linux 机器上，macOS 应用测试留在 Mac 上。配对加入一次后，守护进程经由 Tailnet 主动连回服务器并用 Ed25519 密钥验签，不需要 SSH，也不依赖云端构建机。</p>
+          <div class="card-meta">$ operad serve join-code --node linux   # 在服务器上生成加入码
+$ operad node join                      # 在 Worker 机器上运行一次</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Install / Status -->
+  <section class="band" id="install" aria-labelledby="install-h">
+    <div class="band-head">
+      <h2 id="install-h">在你自己的机器上运行。</h2>
+      <p class="band-sub">operad 仍在开发中，目前尚未发布公开安装包，桌面与 iPhone 版本即将推出。你现在就可以克隆仓库从源码构建和运行。</p>
+    </div>
+
+    <div class="install-grid">
+      <div class="install-box">
+        <pre><code>git clone https://github.com/operad-io/operad.git
+cd operad
+bun install
+bun link
+operad serve install</code></pre>
+        <div class="install-notes">
+          <p>需要 Bun、git 以及至少一个装好并登录的受支持编码 Agent。打包 macOS 桌面应用需要 macOS、Native Shell（<code>nsh</code>）与 Rust；iPhone 应用从 <code>ios/</code> 用 Xcode 构建。</p>
+          <p><a href="https://github.com/operad-io/operad">在 GitHub 查看源码与构建步骤</a> · <a href="docs/">用户手册</a></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>日常使用没有命令行</h3>
+        <p>日常操作都在桌面应用、iPhone 应用、Telegram 或 MCP 中完成。<code>operad</code> 命令只保留没有应用时必需的五项：</p>
+        <dl class="cmd-list">
+          <dt>serve</dt><dd>启动、停止或将服务器安装为系统服务</dd>
+          <dt>doctor</dt><dd>排查服务器启动不了或无响应的原因</dd>
+          <dt>pair</dt><dd>在终端打印 iPhone 配对二维码与链接</dd>
+          <dt>mcp</dt><dd>连接到服务器 MCP 接口的 stdio 桥接</dd>
+          <dt>node</dt><dd>加入并运行 Worker 节点守护进程</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
 
 </main>
 
-<footer class="foot">
-  <div class="mark" aria-hidden="true">
-    <span style="--h:100%;--c:var(--acc)">o</span>
-    <span style="--h:84%;--c:var(--dark)">p</span>
-    <span style="--h:92%;--c:var(--deep)">e</span>
-    <span style="--h:82%;--c:var(--light)">r</span>
-    <span style="--h:86%;--c:var(--acc)">a</span>
-    <span style="--h:100%;--c:var(--dark)">d</span>
+<footer class="site-foot">
+  <div class="foot-left">
+    <img src="../favicon.svg" width="20" height="20" alt="" style="border-radius:5px">
+    <span>operad.io · MIT 许可</span>
   </div>
-  <div class="board foot-cols">
-    <ul class="tile-less">
-      <li><a href="#loop">流程</a></li>
-      <li><a href="#kernel">内核</a></li>
-      <li><a href="#board">待办</a></li>
-      <li><a href="docs/">文档</a></li>
-    </ul>
-    <ul class="tile-less">
-      <li><a href="#clients">终端</a></li>
-      <li><a href="#clients">Claude Code</a></li>
-      <li><a href="#clients">iPhone</a></li>
-    </ul>
-    <ul class="tile-less">
-      <li><a href="https://github.com/operad-io/operad">GitHub</a></li>
-      <li><a href="https://x.com/zyinghai">X</a></li>
-      <li><a href="../" hreflang="en" lang="en">English</a></li>
-    </ul>
-    <p class="fnote">operad.io<br>编码 agent 的开放编排层。</p>
-  </div>
+  <nav class="foot-links" aria-label="页脚">
+    <a href="#tasks">任务</a>
+    <a href="#bots">Bot 与知识库</a>
+    <a href="#agents">Agent</a>
+    <a href="#clients">客户端与机器</a>
+    <a href="docs/">文档</a>
+    <a href="https://github.com/operad-io/operad">GitHub</a>
+    <a href="https://x.com/zyinghai">X</a>
+    <a href="../" hreflang="en" lang="en">English</a>
+  </nav>
 </footer>
 
+</div>
+
 <script src="../board.js" defer></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "31131e39474742c7a407a418f67082aa"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -3,30 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>operad: orchestrate the flow, not the roles</title>
-<meta name="description" content="operad runs coding agents through verified flows: plan, work, verify, review, merge. Three words in the kernel (flow, pending, history), everything else a plugin.">
+<title>operad — Your bots and your coding agents, from your desktop and your phone</title>
+<meta name="description" content="One server on your own computer keeps bots with memory and a shared wiki, and gets tasks in your projects coded, checked and reviewed before you accept them. Desktop, iPhone, Telegram, and your own worker nodes, with no cloud in between.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://operad.io/">
 <link rel="alternate" hreflang="en" href="https://operad.io/">
 <link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/">
 <link rel="alternate" hreflang="x-default" href="https://operad.io/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#fcfcfb" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d0d11" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="operad">
-<meta property="og:title" content="operad: orchestrate the flow, not the roles">
-<meta property="og:description" content="operad runs coding agents through verified flows: plan, work, verify, review, merge. Three words in the kernel (flow, pending, history), everything else a plugin.">
+<meta property="og:title" content="operad — Your bots and your coding agents, from your desktop and your phone">
+<meta property="og:description" content="One server on your own computer keeps bots with memory and a shared wiki, and gets tasks in your projects coded, checked and reviewed before you accept them.">
 <meta property="og:url" content="https://operad.io/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:image" content="https://operad.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="operad: orchestrate the flow, not the roles">
+<meta property="og:image:alt" content="operad: your bots and your coding agents, on your own machine">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="operad: orchestrate the flow, not the roles">
-<meta name="twitter:description" content="operad runs coding agents through verified flows: plan, work, verify, review, merge. Three words in the kernel (flow, pending, history), everything else a plugin.">
+<meta name="twitter:title" content="operad — Your bots and your coding agents, from your desktop and your phone">
+<meta name="twitter:description" content="Bots with memory and a wiki. Tasks checked and reviewed before you accept them. Desktop and iPhone, with no cloud in between.">
 <meta name="twitter:image" content="https://operad.io/og.png">
 <script type="application/ld+json">
 {
@@ -43,319 +43,560 @@
    "@id": "https://operad.io/#site",
    "url": "https://operad.io/",
    "name": "operad",
-   "inLanguage": [
-    "en",
-    "zh-CN"
-   ],
-   "publisher": {
-    "@id": "https://operad.io/#org"
-   }
+   "inLanguage": ["en", "zh-CN"],
+   "publisher": { "@id": "https://operad.io/#org" }
   },
   {
    "@type": "SoftwareApplication",
    "@id": "https://operad.io/#app",
    "name": "operad",
    "applicationCategory": "DeveloperApplication",
-   "description": "operad runs coding agents through verified flows: plan, work, verify, review, merge. Three words in the kernel (flow, pending, history), everything else a plugin.",
+   "description": "One server on your own computer keeps bots with memory and a shared wiki, and gets tasks in your projects coded, checked and reviewed before you accept them.",
    "url": "https://operad.io/",
    "inLanguage": "en",
-   "publisher": {
-    "@id": "https://operad.io/#org"
-   }
+   "license": "https://opensource.org/licenses/MIT",
+   "publisher": { "@id": "https://operad.io/#org" }
   },
   {
    "@type": "WebPage",
    "@id": "https://operad.io/#page",
    "url": "https://operad.io/",
-   "name": "operad: orchestrate the flow, not the roles",
+   "name": "operad — Your bots and your coding agents, from your desktop and your phone",
    "inLanguage": "en",
-   "isPartOf": {
-    "@id": "https://operad.io/#site"
-   },
-   "about": {
-    "@id": "https://operad.io/#app"
-   }
+   "isPartOf": { "@id": "https://operad.io/#site" },
+   "about": { "@id": "https://operad.io/#app" }
   }
  ]
 }
 </script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=hero4">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
 
-<header class="top board">
-  <a class="tile logo" href="#top" aria-label="operad, top of page">
-    <svg viewBox="5 2 38 42" width="30" height="33" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.15"><path d="M23.06 32.49L16.75 22.44M26.40 31.52L26.40 22.98M29.74 32.49L36.05 22.44M13.59 16.28L11.13 10.23M16.23 16.29L18.75 10.23"/><circle cx="26.4" cy="37.8" r="5.7"/><circle cx="14.9" cy="19.5" r="2.9"/><circle cx="26.4" cy="19.5" r="2.9"/><circle cx="37.9" cy="19.5" r="2.9"/><circle cx="9.9" cy="7.2" r="2.7"/><circle cx="20.0" cy="7.2" r="2.7"/></g></svg>
+<div class="page-shell" id="top">
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="operad, top of page">
+    <img src="favicon.svg" width="26" height="26" alt="">
+    <span>operad</span>
   </a>
-  <nav class="tile links" aria-label="Sections">
-    <a href="#loop">The loop</a>
-    <a href="#kernel">Kernel</a>
-    <a href="#clients">Clients</a>
-    <a href="#install">Install</a>
+
+  <nav class="topnav" aria-label="Sections">
+    <a href="#tasks">Tasks</a>
+    <a href="#bots">Bots &amp; Wiki</a>
+    <a href="#agents">Agents</a>
+    <a href="#clients">Apps &amp; Machines</a>
+    <a href="#install">Run it</a>
     <a href="docs/">Docs</a>
-    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
-    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-    <a class="gh lang" href="zh/" hreflang="zh" lang="zh" aria-label="中文" title="中文"><b>EN</b><i>/</i><span>中</span></a>
   </nav>
-  <a class="tile go" href="https://github.com/operad-io/operad/releases/download/v0.6.2/operad-0.6.2-arm64.dmg">Download</a>
+
+  <div class="topbar-right">
+    <div class="theme-swatches" role="group" aria-label="Theme">
+      <button type="button" class="swatch" data-set-theme="light" aria-label="Light" title="Light" aria-pressed="false"></button>
+      <button type="button" class="swatch" data-set-theme="dark" aria-label="Dark" title="Dark" aria-pressed="false"></button>
+      <button type="button" class="swatch" data-set-theme="paper" aria-label="Paper" title="Paper" aria-pressed="false"></button>
+      <button type="button" class="swatch" data-set-theme="paper-dark" aria-label="Paper dark" title="Paper dark" aria-pressed="false"></button>
+    </div>
+    <a class="icon-link" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+    </a>
+    <a class="icon-link" href="https://x.com/zyinghai" aria-label="X" title="X">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    </a>
+    <a class="lang-link" href="zh/" hreflang="zh-CN" lang="zh-CN" aria-label="中文" title="中文"><b>EN</b><i>/</i><span>中</span></a>
+  </div>
 </header>
 
-<main id="top">
+<main class="sheet">
 
-<section class="hero hero-app board" aria-label="operad">
-  <div class="tile paper name">
-    <p class="state s3">Orchestrate the flow,<br>not the roles.</p>
-    <p class="lede"><b class="tenet">A flow sets the steps a task goes through and the checks between them. Which agent does a step is a setting you can change.</b>The name is from mathematics: an operad describes how operations compose. Here an operation is a piece of work an agent turns out: a request goes in, one result comes out, and it feeds the next. A flow is how you compose them.</p>
-    <h1>operad</h1>
-    <p class="dl"><a class="btn-dl" href="https://github.com/operad-io/operad/releases/download/v0.6.2/operad-0.6.2-arm64.dmg">Download for macOS</a><a class="alt" href="#install">or install the CLI</a></p>
-  </div>
-
-  <div class="tile soft shot shutter" aria-label="The operad desktop app: a plan with eight tasks, some merged, some waiting, some running">
-    <div class="shutter-in"><img src="media/desktop-plan.png?v=4" width="2000" height="1250" alt="The operad desktop app: a plan with eight tasks, some merged, some waiting, some running"></div>
-  </div>
-
-  <div class="pair">
-    <div class="tile dark"><p class="s3">Your bot remembers, keeps its schedule, and comes back to you.</p></div>
-    <div class="tile acc"><p class="s3">Code waits for your merge, after checks and a review.</p></div>
-  </div>
-</section>
-
-<section id="developers" class="band" aria-labelledby="developers-h">
-  <h2 id="developers-h">The same work, from a terminal or a phone.</h2>
-  <p class="sub">An open orchestration layer for coding agents.</p>
-  <div class="board dev-pair">
-  <div class="tile term" aria-label="Output of operad pending">
-    <pre data-ui><code>$ operad pending
-4c1e9a02  dev  confirm
-  Rotate the http token
-  waiting: ready to merge
-  actions: dev:merge, dev:reject, dev:rework,
-           dev:reverify, dev:cancel
-
-$ operad dev:merge T-0022-token-rotate --yes
-
-$ operad history T-0022-token-rotate
-- 22:28:40  review  pass  58s
-- 22:30:02  you chose merge</code></pre>
-  </div>
-
-  <div class="tile soft phone-tile" aria-label="The pending list in the iPhone app">
-    <div class="phone" data-ui>
-      <div class="ph-head"><b>Pending</b><span>3</span></div>
-      <ul>
-        <li><i class="mk acc" aria-hidden="true"></i><div><b>Rotate the http token</b><small>T-0022-token-rotate</small></div><em>ready to merge</em></li>
-        <li><i class="mk acc" aria-hidden="true"></i><div><b>Stop serve cleanly</b><small>T-0023-serve-stop</small></div><em>review findings</em></li>
-        <li><i class="mk acc" aria-hidden="true"></i><div><b>Channel for Claude Code</b><small>T-0024-mcp-channel</small></div><em>work did nothing</em></li>
-        <li><i class="mk run" aria-hidden="true"></i><div><b>Theme files for the TUI</b><small>T-0021-tui-themes</small></div><em>running</em></li>
-      </ul>
-    </div>
-  </div>
-  </div>
-</section>
-
-<section id="loop" class="band" aria-labelledby="loop-h">
-  <h2 id="loop-h">Plan, work, verify, review, merge.</h2>
-  <div class="bar board" data-ui>
-    <div class="seg c1 reveal"><p class="s3">You ask</p><p class="clause">Describe a request with <code>operad dev plan add</code>, split it into tasks with <code>operad dev task add</code>, then confirm the plan.</p></div>
-    <div class="seg c2 reveal"><p class="s3">An agent works</p><p class="clause">Each task gets its own git worktree and a brief. The worker commits there.</p></div>
-    <div class="seg c3 reveal"><p class="s3">Checks run</p><p class="clause">The commands you list in <code>.operad/dev.json</code> run against the commit.</p></div>
-    <div class="seg c4 reveal"><p class="s3">An agent reviews</p><p class="clause">A reviewer reads the change and writes a report. Findings send the task back for rework, up to a limit.</p></div>
-    <div class="seg c5 reveal"><p class="s3">You merge</p><p class="clause">The task waits in pending. Merge lands it on main; reject sends it back with your note.</p></div>
-  </div>
-
-  <div class="board workers">
-    <div class="tile paper reveal">
-      <p class="s3">Any agent can work, and any agent can review.</p>
-      <p>claude, pi and codex are the workers the repository has plugins for. Each is a plugin you enable; pick them per repository, one for the worker and another for the reviewer.</p>
-    </div>
-    <div class="tile dark reveal">
-<pre data-ui><code>// .operad/dev.json
-{
-  "workers":  { "claude": { "use": "claude/agent",
-                            "args": ["--model", "sonnet"] } },
-  "reviewer": { "use": "pi/agent",
-                "args": ["--thinking", "medium"] }
-}</code></pre>
-    </div>
-  </div>
-</section>
-
-<section id="kernel" class="band" aria-labelledby="kernel-h">
-  <div class="board mosaic">
-    <div class="tile paper m-head reveal"><h2 id="kernel-h">The kernel is three words.</h2></div>
-    <div class="tile acc m-flow reveal">
-      <p class="s3">flow</p>
-      <p>The path a piece of work follows: steps, a wait for you, a wait for time, an end. <code>operad flows</code> lists the ones that are loaded.</p>
-    </div>
-    <div class="tile paper m-pending reveal">
-      <p class="s3">pending</p>
-      <p>Everything that waits for you, in one list, with the actions each item offers.</p>
-    </div>
-    <div class="tile dark m-history reveal">
-<pre data-ui><code>## dev run · started 21:38
-**2026-11-08**
-- 21:38:41  worktree  ready  1s
-- 21:38:44  work  done  41m
-- 22:20:01  review  fail  58s
-- 22:21:01  work  attempt 2  after fail
-- 22:22:02  confirm  reverify  8m
-- 22:30:02  you chose merge</code></pre>
-      <p class="s3">history</p>
-    </div>
-    <div class="tile soft m-fig reveal">
-      <p class="fig">3</p>
-      <p>words you learn. Every other word belongs to a plugin, so you never meet the ones you don't use.</p>
-    </div>
-    <div class="tile paper m-list reveal">
-      <ul class="plug">
-        <li><b>dev</b> plan, task, review, merge</li>
-        <li><b>chat</b> a long conversation with an agent</li>
-        <li><b>bot</b> a directory, an agent, skills</li>
-        <li><b>pool</b> shared limits for each agent</li>
-      </ul>
-    </div>
-    <div class="tile dark m-write reveal">
-      <p class="s3">Plugins are TypeScript files, loaded without a build step, small enough for an agent to write on the spot.</p>
-    </div>
-    <div class="tile acc m-check reveal">
-      <p class="s3">A plugin is type-checked before it runs.</p>
-      <p><code>operad plugin check</code></p>
-    </div>
-  </div>
-</section>
-
-<section id="board" class="band" aria-labelledby="board-h">
-  <h2 id="board-h">What waits for you is one list.</h2>
-  <p class="sub">Example tasks. Choose a row; merge or reject the ones waiting.</p>
-  <ul class="rows board" id="rows" data-ui>
-    <li class="row-wrap" data-state="merged">
-      <button class="row" aria-expanded="false"><span class="r-name">Add the http interface</span><span class="r-f">T-0019-http-api</span><span class="r-f">claude</span><span class="r-st st-ok">merged</span></button>
-      <div class="r-open"><p>Landed on main. The task's worktree and branch are cleaned up.</p><pre><code>- 20:12:09  merge  done  4s
-- 20:12:14  cleanup  done  1s</code></pre></div>
-    </li>
-    <li class="row-wrap" data-state="checking">
-      <button class="row" aria-expanded="false"><span class="r-name">Pair the app with a QR code</span><span class="r-f">T-0020-pair-qr</span><span class="r-f">pi</span><span class="r-st st-run">checking</span></button>
-      <div class="r-open"><p>The checks are running on the worker's commit.</p><pre><code>- 21:40:31  verify  running  2m</code></pre></div>
-    </li>
-    <li class="row-wrap" data-state="running">
-      <button class="row" aria-expanded="false"><span class="r-name">Theme files for the TUI</span><span class="r-f">T-0021-tui-themes</span><span class="r-f">claude</span><span class="r-st st-run">running</span></button>
-      <div class="r-open"><p>A worker is committing in the task's worktree.</p><pre><code>- 21:38:44  work  running  11m</code></pre></div>
-    </li>
-    <li class="row-wrap is-open" data-state="ready" id="live">
-      <button class="row" aria-expanded="true"><span class="r-name">Rotate the http token</span><span class="r-f">T-0022-token-rotate</span><span class="r-f">claude</span><span class="r-st st-acc" id="live-st">ready to merge</span></button>
-      <div class="r-open">
-        <p>Verify passed and the reviewer found nothing that blocks. It waits for you.</p>
-        <pre><code id="live-log">- 22:20:01  verify  pass  8m
-- 22:28:40  review  pass  58s
-- 22:28:41  waiting: ready to merge</code></pre>
-        <div class="acts" id="live-acts"><button class="btn" data-do="merge">Merge</button><button class="btn ghost" data-do="reject">Reject</button></div>
+  <!-- Hero -->
+  <section class="band hero" aria-label="operad">
+    <div class="hero-top">
+      <p class="eyebrow"><span class="conn-dot" aria-hidden="true"></span><span>This computer · One server on your own machine</span></p>
+      <h1>Your bots and your coding agents, from your desktop and your phone.</h1>
+      <p class="lede">A server on your own computer keeps bots that remember and share a wiki, and gets tasks in your projects coded, checked and reviewed before you accept them. No cloud service sits between your phone and your computer.</p>
+      <div class="actions">
+        <a class="btn btn-pri" href="#install">Run from source</a>
+        <a class="btn btn-lift" href="docs/">Read the manual</a>
+        <span class="status-note">Public downloads coming soon · MIT license</span>
       </div>
-    </li>
-    <li class="row-wrap" data-state="findings">
-      <button class="row" aria-expanded="false"><span class="r-name">Stop serve cleanly</span><span class="r-f">T-0023-serve-stop</span><span class="r-f">pi</span><span class="r-st st-acc">review findings</span></button>
-      <div class="r-open"><p>The reviewer's findings wait for your choice: rework, reject or merge anyway.</p><pre><code>- 22:01:12  review  fail  58s</code></pre></div>
-    </li>
-    <li class="row-wrap" data-state="nothing">
-      <button class="row" aria-expanded="false"><span class="r-name">Channel for Claude Code</span><span class="r-f">T-0024-mcp-channel</span><span class="r-f">claude</span><span class="r-st st-acc">work did nothing</span></button>
-      <div class="r-open"><p>The worker added no commit. Send it back with a note, or cancel.</p><pre><code>- 22:03:50  work  done  3m</code></pre></div>
-    </li>
-    <li class="row-wrap" data-state="blocked">
-      <button class="row" aria-expanded="false"><span class="r-name">Share agent limits between flows</span><span class="r-f">T-0025-pool-caps</span><span class="r-f">pi</span><span class="r-st st-weak">blocked</span></button>
-      <div class="r-open"><p>Waiting for T-0022-token-rotate to merge.</p></div>
-    </li>
-  </ul>
-</section>
-
-<section id="clients" class="band" aria-labelledby="clients-h">
-  <h2 id="clients-h">Terminal, Claude Code, iPhone.</h2>
-  <div class="board clients">
-    <div class="tile dark c-tui reveal">
-      <p class="s3">The terminal client.</p>
-      <p><code>operad tui</code> finds <code>operad serve</code> or starts it, lists what is pending and running, and opens an object beside the list. <code>a</code> runs the main action, <code>:</code> opens the palette, <code>q</code> quits.</p>
     </div>
-    <div class="tile paper c-mcp reveal">
-      <p class="s3">Claude Code, over MCP.</p>
-      <p><code>operad mcp</code> is an MCP server on stdio. A lead agent reads pending, running and history, runs plugin commands, and takes the actions <code>config.json</code> allows. It never takes your decision: merge stays with you.</p>
-      <p>Its tools are <code>list</code>, <code>show</code>, <code>section</code>, <code>pending</code>, <code>answer</code>, <code>running</code>, <code>history</code>, <code>command</code> and <code>act</code>.</p>
-<pre data-ui><code>// .mcp.json
-{ "mcpServers": {
-    "operad": { "command": "operad",
-                "args": ["mcp"] } } }</code></pre>
+
+    <div class="shot-stage">
+      <div class="shot-bar">
+        <div class="well-tabs" role="tablist" aria-label="Desktop views">
+          <button type="button" class="well-tab" role="tab" aria-selected="true" data-shot-tab="inbox" data-caption="The desktop app: Inbox with three items waiting for you, in four built-in themes.">Inbox</button>
+          <button type="button" class="well-tab" role="tab" aria-selected="false" data-shot-tab="wiki" data-caption="The desktop app: Wiki, the shared Markdown knowledge base your bots read and write to.">Wiki</button>
+        </div>
+        <p class="shot-caption" id="shot-caption">The desktop app: Inbox with three items waiting for you, in four built-in themes.</p>
+      </div>
+
+      <div class="shot-frame">
+        <div class="shot-panel" data-shot-panel="inbox">
+          <img class="shot-variant shot-light" src="media/desktop-inbox-light.png" width="1280" height="800" alt="The operad desktop app in Light theme showing Inbox with three items and an open question card">
+          <img class="shot-variant shot-dark" src="media/desktop-inbox-dark.png" width="1280" height="800" alt="The operad desktop app in Dark theme showing Inbox with three items and an open question card">
+          <img class="shot-variant shot-paper" src="media/desktop-inbox-paper.png" width="1280" height="800" alt="The operad desktop app in Paper theme showing Inbox with Newsreader titles and warm paper surfaces">
+          <img class="shot-variant shot-paper-dark" src="media/desktop-inbox-paper-dark.png" width="1280" height="800" alt="The operad desktop app in Paper dark theme showing Inbox with warm dark paper surfaces">
+        </div>
+        <div class="shot-panel shot-pair" data-shot-panel="wiki" hidden>
+          <img class="shot-variant shot-light" src="media/desktop-wiki-light.png" width="1280" height="800" alt="The operad desktop app Wiki view in Light theme showing notes, folders, links and Linked from">
+          <img class="shot-variant shot-dark" src="media/desktop-wiki-dark.png" width="1280" height="800" alt="The operad desktop app Wiki view in Dark theme showing notes, folders, links and Linked from">
+        </div>
+      </div>
     </div>
-    <div class="tile acc c-app reveal">
-      <p class="s3">The iPhone app.</p>
-      <p>Run <code>operad pair</code> and scan the code. The app shows pending, running, each object's sections and its history, and asks before it merges. The server listens on this machine unless you give it a LAN or Tailscale address.</p>
-<pre data-ui><code>$ operad pair
-url http://192.168.1.20:7480
-token &lt;the token&gt;
+  </section>
 
-Scan this in the operad app:</code></pre>
+  <!-- Four things -->
+  <section class="band" id="four" aria-labelledby="four-h">
+    <div class="band-head">
+      <h2 id="four-h">Four things for one person.</h2>
+      <p class="band-sub">Everything is a chat with an agent in a folder. Six nouns cover the whole interface: bot, project, chat, task, queue and inbox.</p>
     </div>
-  </div>
-</section>
 
-<section id="install" class="band" aria-labelledby="install-h">
-  <h2 id="install-h">Run it on your own machine.</h2>
-  <div class="board cta">
-    <div class="tile soft edge reveal" aria-hidden="true"></div>
-    <div class="tile acc cta-main reveal">
-      <p class="s3">operad is in development. This is a first run on one of your repositories.</p>
-<pre data-ui><code>bun add -g @operad-io/cli
+    <div class="four-grid">
+      <article class="card">
+        <svg class="card-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="8" width="17" height="11.5" rx="2.5"/><path d="M12 3.5V8"/><path style="stroke:var(--mark,currentColor)" d="M9 13v1.5M15 13v1.5"/></svg>
+        <h3>Bots</h3>
+        <p>A bot is a chat that does not end. It keeps layered Markdown memory, shares a wiki with your other bots, opens separate topics, and runs scheduled tasks.</p>
+      </article>
 
-operad init
-operad plugin enable dev
-operad dev repo add .
-operad dev plan add --slug hello --title "Add a greeting" &lt; request.md
-operad dev task add --plan P-0001-hello --slug greet --title "Print the greeting" &lt; task.md
-operad dev:confirm P-0001-hello
-operad dev:auto P-0001-hello --level run
-operad serve
+      <article class="card">
+        <svg class="card-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5h16M4 17.5h6"/><path style="stroke:var(--mark,currentColor)" d="M4 12h11"/><path d="M14 17.5l2 2 4-4.5"/></svg>
+        <h3>Tasks in a project</h3>
+        <p>Talk to a project's chat; its agent splits the work into tasks, runs checks and a review, and lands them on main once you accept.</p>
+      </article>
 
-operad pending
-operad dev:merge T-0001-greet --yes</code></pre>
-      <p>You need git, a repository with a remote, and the Bun runtime (install it first; the <code>operad</code> command runs on it). With no <code>pi</code> on your <code>PATH</code>, operad installs its own pi; <code>operad doctor</code> names the command that signs it in to a model. <code>operad</code> with no command opens a chat with your bot. The commands and <code>config.json</code> keys are in <a href="docs/">the manual</a>.</p>
-      <p><a class="src" href="docs/setup-prompt/">Not sure what goes in <code>.operad/dev.json</code>? Use the setup prompt.</a></p>
-      <p><a class="src" href="https://github.com/operad-io/operad">Source on GitHub</a></p>
+      <article class="card">
+        <svg class="card-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="9" width="17" height="10.5" rx="2.5"/><path style="stroke:var(--mark,currentColor)" d="M6 5.5h12"/></svg>
+        <h3>Any coding agent</h3>
+        <p>Claude Code, Codex, pi, Grok, Antigravity (agy) and radian. operad uses the agents and logins you already have, each under the same access rules.</p>
+      </article>
+
+      <article class="card">
+        <svg class="card-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path style="stroke:var(--mark,currentColor)" d="M4.5 12.5H8a4 4 0 0 0 8 0h3.5"/><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/></svg>
+        <h3>Desktop and iPhone</h3>
+        <p>Both are native apps for the one server on your computer, plus Telegram and MCP. Reach your server over your local network or your own Tailnet, with no cloud service in between.</p>
+      </article>
     </div>
-    <div class="tile dark edge reveal" aria-hidden="true"></div>
-  </div>
-</section>
+  </section>
+
+  <!-- Tasks pipeline + interactive Tasks well -->
+  <section class="band" id="tasks" aria-labelledby="tasks-h">
+    <div class="band-head">
+      <h2 id="tasks-h">Code, Checks, Review, Merge.</h2>
+      <p class="band-sub">A task is a chat with an end. It works in its own git worktree, waits in a queue when places are full, and moves through four steps before it becomes Done.</p>
+    </div>
+
+    <div class="pipeline">
+      <div class="pipe-step">
+        <div class="pipe-top">
+          <span class="pipe-name">Code</span>
+          <span class="steps" aria-hidden="true"><i class="now"></i><i></i><i></i><i></i></span>
+        </div>
+        <p>The agent works in the task's own git worktree and commits there. Replying in the chat changes what it does.</p>
+      </div>
+
+      <div class="pipe-step">
+        <div class="pipe-top">
+          <span class="pipe-name">Checks</span>
+          <span class="steps" aria-hidden="true"><i class="past"></i><i class="now"></i><i></i><i></i></span>
+        </div>
+        <p>The project's check commands run on the commit, on this computer or on a worker node. A failure sends the task back to work.</p>
+      </div>
+
+      <div class="pipe-step">
+        <div class="pipe-top">
+          <span class="pipe-name">Review</span>
+          <span class="steps" aria-hidden="true"><i class="past"></i><i class="past"></i><i class="now"></i><i></i></span>
+        </div>
+        <p>When configured, an agent reads the whole change against main and lists findings. Major findings send the task back, up to a limit.</p>
+      </div>
+
+      <div class="pipe-step">
+        <div class="pipe-top">
+          <span class="pipe-name">Merge</span>
+          <span class="steps" aria-hidden="true"><i class="past"></i><i class="past"></i><i class="past"></i><i class="now"></i></span>
+        </div>
+        <p>You press Done and it merges. Nothing merges with failing checks unless you confirm Done anyway yourself; files in <code>acceptByPerson</code> always wait for you.</p>
+      </div>
+    </div>
+
+    <!-- Interactive Tasks well -->
+    <div class="tasks-demo" id="tasks-demo">
+      <div class="tasks-demo-head">
+        <div class="tasks-demo-title">
+          <h3>Tasks</h3>
+          <span class="num" id="tasks-count">4</span>
+        </div>
+        <div class="well-tabs" role="tablist" aria-label="Task filters">
+          <button type="button" class="well-tab" role="tab" aria-selected="true" data-task-filter="active">Active</button>
+          <button type="button" class="well-tab" role="tab" aria-selected="false" data-task-filter="done">Done</button>
+          <button type="button" class="well-tab" role="tab" aria-selected="false" data-task-filter="closed">Closed</button>
+          <button type="button" class="well-tab" role="tab" aria-selected="false" data-task-filter="scheduled">Scheduled</button>
+        </div>
+      </div>
+
+      <div class="task-well" role="list">
+        <!-- Pending, checks passed -->
+        <div class="task-item is-open" id="task-ready" data-filter="active" role="listitem">
+          <button type="button" class="task-row" aria-expanded="true">
+            <svg class="st-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="var(--now)"/><path d="M6.8 10.2 9 12.4l4.4-4.6" stroke="var(--sheet)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="task-main">
+              <span class="task-title">Add rate limiting to the login endpoint</span>
+              <span class="task-sub">waiting for acceptance · claude-sonnet-4-6</span>
+            </span>
+            <span class="steps" id="task-ready-steps" aria-hidden="true"><i class="past"></i><i class="past"></i><i class="past"></i><i></i></span>
+            <span class="id-pill">261221-a4f2</span>
+            <span class="task-state is-pending" id="task-ready-state">Pending</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">Checks</span><span class="fact-v"><span class="ok">passed</span> <span class="weak">· 3m 48s</span></span></div>
+              <div class="fact-row"><span class="fact-k">Review</span><span class="fact-v">no findings</span></div>
+              <div class="fact-row"><span class="fact-k">After it</span><span class="fact-v">1 task waits for this <span class="id-pill">261221-d2a8</span></span></div>
+            </div>
+            <div class="task-acts" id="task-ready-acts">
+              <button type="button" class="btn btn-pri btn-sm" data-action="done">Done</button>
+              <button type="button" class="btn btn-lift btn-sm" data-action="recheck">Run checks again</button>
+            </div>
+            <div class="task-notice" id="task-ready-notice" hidden></div>
+          </div>
+        </div>
+
+        <!-- Pending, checks failed -->
+        <div class="task-item" id="task-fail" data-filter="active" role="listitem">
+          <button type="button" class="task-row" aria-expanded="false">
+            <svg class="st-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="var(--err)"/><path d="M7.5 7.5l5 5M12.5 7.5l-5 5" stroke="var(--sheet)" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <span class="task-main">
+              <span class="task-title">Verify webhook signature before dispatch</span>
+              <span class="task-sub">checks failed · codex</span>
+            </span>
+            <span class="steps" id="task-fail-steps" aria-hidden="true"><i class="past"></i><i class="past"></i><i class="err"></i><i></i></span>
+            <span class="id-pill">261221-b8c1</span>
+            <span class="task-state is-err" id="task-fail-state">Pending</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">Checks</span><span class="fact-v"><span class="err">failed</span> <span class="weak">· failed 3 times</span></span></div>
+              <div class="fact-row"><span class="fact-k">Queue</span><span class="fact-v">default</span></div>
+            </div>
+            <div class="task-acts" id="task-fail-acts">
+              <button type="button" class="btn btn-lift btn-sm" data-fail-action="ask-done">Done</button>
+              <button type="button" class="btn btn-lift btn-sm" data-fail-action="cancel">Run checks again</button>
+            </div>
+            <div class="task-notice is-risk" id="task-fail-risk" hidden>
+              This task has not passed its checks on the latest work.
+              <div class="task-acts">
+                <button type="button" class="btn btn-lift btn-sm" style="background:var(--err);color:var(--onerr);box-shadow:none" data-fail-action="done-anyway">Done anyway</button>
+                <button type="button" class="btn btn-lift btn-sm" data-fail-action="cancel">Cancel</button>
+              </div>
+            </div>
+            <div class="task-notice" id="task-fail-notice" hidden></div>
+          </div>
+        </div>
+
+        <!-- Working, in review -->
+        <div class="task-item" data-filter="active" role="listitem">
+          <button type="button" class="task-row" aria-expanded="false">
+            <svg class="st-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="var(--step)" stroke-width="1.5"/><path d="M10 2.5A7.5 7.5 0 1 1 2.5 10H10V2.5Z" fill="var(--step)"/></svg>
+            <span class="task-main">
+              <span class="task-title">Revoke device tokens and drop active streams</span>
+              <span class="task-sub">Working, in review · pi</span>
+            </span>
+            <span class="steps" aria-hidden="true"><i class="past"></i><i class="past"></i><i class="now pulse"></i><i></i></span>
+            <span class="id-pill">261221-c9e0</span>
+            <span class="task-state">Working</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">Checks</span><span class="fact-v"><span class="ok">passed</span> <span class="weak">· worker node linux</span></span></div>
+              <div class="fact-row"><span class="fact-k">Review</span><span class="fact-v">reading the change</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Queued -->
+        <div class="task-item" data-filter="active" role="listitem">
+          <button type="button" class="task-row" aria-expanded="false">
+            <svg class="st-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="var(--weak)" stroke-width="1.5"/></svg>
+            <span class="task-main">
+              <span class="task-title">Move retry backoff settings into project config</span>
+              <span class="task-sub">waiting for 261221-a4f2 · claude-sonnet-4-6</span>
+            </span>
+            <span class="steps" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="id-pill">261221-d2a8</span>
+            <span class="task-state">Queued</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">Queue</span><span class="fact-v">default · waiting for a place</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Done filter -->
+        <div class="task-item" data-filter="done" role="listitem" hidden>
+          <button type="button" class="task-row" aria-expanded="false">
+            <svg class="st-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="var(--ok)"/><path d="M6.8 10.2 9 12.4l4.4-4.6" stroke="var(--sheet)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="task-main">
+              <span class="task-title">Serve desktop updates from the local server</span>
+              <span class="task-sub">approved by you · claude-sonnet-4-6</span>
+            </span>
+            <span class="steps" aria-hidden="true"><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i></span>
+            <span class="id-pill">261220-7f1a</span>
+            <span class="task-state is-ok">Done</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">Checks</span><span class="fact-v"><span class="ok">passed</span></span></div>
+              <div class="fact-row"><span class="fact-k">Review</span><span class="fact-v">no findings</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Closed filter -->
+        <div class="task-item" data-filter="closed" role="listitem" hidden>
+          <button type="button" class="task-row" aria-expanded="false">
+            <svg class="st-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="var(--weak)" stroke-width="1.5"/><path d="M7.5 10h5" stroke="var(--weak)" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="task-main">
+              <span class="task-title">Keep legacy v0.6 plugin loader</span>
+              <span class="task-sub">A closed task cannot be opened again.</span>
+            </span>
+            <span class="steps" aria-hidden="true"><i class="past"></i><i></i><i></i><i></i></span>
+            <span class="id-pill">261218-2b9c</span>
+            <span class="task-state">Closed</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">State</span><span class="fact-v">Closed · branch kept on disk</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scheduled filter -->
+        <div class="task-item" data-filter="scheduled" role="listitem" hidden>
+          <button type="button" class="task-row" aria-expanded="false">
+            <svg class="st-ico" viewBox="0 0 24 24" fill="none" stroke="var(--weak)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+            <span class="task-main">
+              <span class="task-title">Morning research digest</span>
+              <span class="task-sub">Every day at 09:00 · Next: tomorrow at 09:00</span>
+            </span>
+            <span class="id-pill">Scout</span>
+            <span class="task-state">Scheduled</span>
+          </button>
+          <div class="task-detail">
+            <div class="facts-card">
+              <div class="fact-row"><span class="fact-k">Earlier runs</span><span class="fact-v">Done · today · no findings</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bots, Memory & Wiki -->
+  <section class="band" id="bots" aria-labelledby="bots-h">
+    <div class="band-head">
+      <h2 id="bots-h">Bots that remember, and one shared wiki.</h2>
+      <p class="band-sub">A bot is a chat that stays open. It remembers in plain Markdown, reads a shared knowledge base, and changes its own memory or skills only with your consent.</p>
+    </div>
+
+    <div class="split">
+      <ul class="feature-list">
+        <li>
+          <h3>Layered memory</h3>
+          <p>Your profile, the bot's instructions, its main memory and a topic index load in layers as plain Markdown files. Tell a bot to remember something in chat, or let automatic and <code>/review</code> reviews propose updates for you to accept — with automatic backups before every change.</p>
+        </li>
+        <li>
+          <h3>Shared Wiki</h3>
+          <p>Every bot searches and reads one folder of Markdown notes with <code>[[links]]</code> and Linked from backlinks. Bots add new notes only to their inbox folder; the rest of the wiki changes only when you change it.</p>
+        </li>
+        <li>
+          <h3>Topics, Skills and Tool servers</h3>
+          <p>Start a New topic beside a bot's Main chat while keeping the same memory and tools. Attach skills and local Tool servers with pinned versions; if a server's tools change on a later start, it stays off until you agree in the Inbox.</p>
+        </li>
+        <li>
+          <h3>Scheduled runs</h3>
+          <p>Give a bot or a project a calendar rule — Every day at 09:00, Weekdays at 18:30, or Every Monday at 08:00. Each run opens its own chat, and you can Pause, Resume or Run now at any time.</p>
+        </li>
+      </ul>
+
+      <div class="shot-frame shot-pair">
+        <img class="shot-variant shot-light" src="media/desktop-wiki-light.png" width="1280" height="800" alt="The operad desktop app Wiki view in Light theme">
+        <img class="shot-variant shot-dark" src="media/desktop-wiki-dark.png" width="1280" height="800" alt="The operad desktop app Wiki view in Dark theme">
+      </div>
+    </div>
+  </section>
+
+  <!-- Any coding agent -->
+  <section class="band" id="agents" aria-labelledby="agents-h">
+    <div class="band-head">
+      <h2 id="agents-h">Your own agents and logins.</h2>
+      <p class="band-sub">operad ships no agent and proxies no key. Pick which installed agent and model each bot, chat, or project queue uses — one for coding, another for review.</p>
+    </div>
+
+    <div class="agent-grid" aria-label="Supported coding agents">
+      <div class="agent-chip">
+        <svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg>
+        <span class="agent-mono">claude</span>
+        <small>Claude Code</small>
+      </div>
+      <div class="agent-chip">
+        <svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg>
+        <span class="agent-mono">codex</span>
+        <small>Codex</small>
+      </div>
+      <div class="agent-chip">
+        <svg viewBox="150 150 500 500" fill="currentColor" aria-hidden="true"><path d="M165.29 165.29H517.36V400H400V282.65H165.29Z"/><path d="M165.29 282.65H282.65V400H400V517.36H282.65V634.72H165.29Z"/><path d="M517.36 400H634.72V634.72H517.36Z"/></svg>
+        <span class="agent-mono">pi</span>
+        <small>pi</small>
+      </div>
+      <div class="agent-chip">
+        <svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M9.27 15.29l7.978-5.897c.391-.29.95-.177 1.137.272.98 2.369.542 5.215-1.41 7.169-1.951 1.954-4.667 2.382-7.149 1.406l-2.711 1.257c3.889 2.661 8.611 2.003 11.562-.953 2.341-2.344 3.066-5.539 2.388-8.42l.006.007c-.983-4.232.242-5.924 2.75-9.383.06-.082.12-.164.179-.248l-3.301 3.305v-.01L9.267 15.292M7.623 16.723c-2.792-2.67-2.31-6.801.071-9.184 1.761-1.763 4.647-2.483 7.166-1.425l2.705-1.25a7.808 7.808 0 00-1.829-1A8.975 8.975 0 005.984 5.83c-2.533 2.536-3.33 6.436-1.962 9.764 1.022 2.487-.653 4.246-2.34 6.022-.599.63-1.199 1.259-1.682 1.925l7.62-6.815"/></svg>
+        <span class="agent-mono">grok</span>
+        <small>Grok</small>
+      </div>
+      <div class="agent-chip">
+        <svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M21.751 22.607c1.34 1.005 3.35.335 1.508-1.508C17.73 15.74 18.904 1 12.037 1 5.17 1 6.342 15.74.815 21.1c-2.01 2.009.167 2.511 1.507 1.506 5.192-3.517 4.857-9.714 9.715-9.714 4.857 0 4.522 6.197 9.714 9.715z"/></svg>
+        <span class="agent-mono">agy</span>
+        <small>Antigravity</small>
+      </div>
+      <div class="agent-chip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 12l5.2-5.2M12 12h7.5"/></svg>
+        <span class="agent-mono">radian</span>
+        <small>radian</small>
+      </div>
+    </div>
+
+    <div class="config-split">
+      <div class="card">
+        <h3>Queues, access and project settings</h3>
+        <p>Each project declares its queues, check commands, review settings and <code>acceptByPerson</code> paths in <code>.operad/project.json</code>. Three access levels keep every bot bounded: <strong>Ask first</strong>, <strong>Edit its folder</strong> and <strong>Full access</strong>.</p>
+        <p>You do not edit settings in a form: ask the project's chat or a bot to change a queue or rule, and it proposes the exact line diff for you to accept. An agent can never loosen a check, review or <code>acceptByPerson</code> limit.</p>
+      </div>
+
+      <div class="code-card">
+        <span class="code-label">.operad/project.json</span>
+        <pre><code>{
+  <span class="syn-k">"queues"</span>: {
+    <span class="syn-k">"default"</span>: { <span class="syn-k">"agents"</span>: [<span class="syn-s">"pi"</span>], <span class="syn-k">"places"</span>: 2 },
+    <span class="syn-k">"review"</span>:  { <span class="syn-k">"agents"</span>: [<span class="syn-s">"claude"</span>], <span class="syn-k">"places"</span>: 2 },
+    <span class="syn-k">"linux"</span>:   { <span class="syn-k">"places"</span>: 2, <span class="syn-k">"workerNode"</span>: <span class="syn-s">"linux"</span> }
+  },
+  <span class="syn-k">"checks"</span>: [{ <span class="syn-k">"run"</span>: <span class="syn-s">"bash scripts/verify.sh server"</span>, <span class="syn-k">"queue"</span>: <span class="syn-s">"linux"</span> }],
+  <span class="syn-k">"review"</span>: { <span class="syn-k">"queue"</span>: <span class="syn-s">"review"</span>, <span class="syn-k">"rounds"</span>: 2 },
+  <span class="syn-k">"acceptByPerson"</span>: [<span class="syn-s">".operad/**"</span>, <span class="syn-s">"docs/adr/**"</span>]
+}</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients & Worker Nodes -->
+  <section class="band" id="clients" aria-labelledby="clients-h">
+    <div class="band-head">
+      <h2 id="clients-h">Desktop, iPhone, Telegram, and your own machines.</h2>
+      <p class="band-sub">One server on your computer serves every client directly. No cloud relay sits between your phone, your worker nodes, and your desktop.</p>
+    </div>
+
+    <div class="clients-layout">
+      <figure class="phone-stage">
+        <div class="phone-bezel">
+          <img class="shot-variant shot-light" src="media/phone-inbox-light.png" width="390" height="844" alt="The operad iPhone app in Light theme showing the Inbox tab with three pending items">
+          <img class="shot-variant shot-dark" src="media/phone-inbox-dark.png" width="390" height="844" alt="The operad iPhone app in Dark theme showing the Inbox tab with three pending items">
+          <img class="shot-variant shot-paper" src="media/phone-inbox-paper.png" width="390" height="844" alt="The operad iPhone app in Paper theme showing the Inbox tab">
+          <img class="shot-variant shot-paper-dark" src="media/phone-inbox-dark.png" width="390" height="844" alt="The operad iPhone app in Dark theme showing the Inbox tab">
+        </div>
+        <figcaption class="phone-caption">iPhone app: Inbox, Bots, Projects, Tasks and Settings.</figcaption>
+      </figure>
+
+      <div class="surface-grid">
+        <article class="card">
+          <h3>Desktop app</h3>
+          <p>Native macOS app built on Native Shell: Inbox, Tasks, Bots, Projects, Wiki, Terminal, menu bar panel, and four built-in themes (Light, Dark, Paper, Paper dark). Updates itself from your own server.</p>
+        </article>
+
+        <article class="card">
+          <h3>iPhone app over Tailnet</h3>
+          <p>Scan <code>operad pair</code>'s QR code to connect over your home network, or turn on the built-in Tailnet node (Tailscale) to reach your computer away from home — directly, with no cloud service in between.</p>
+        </article>
+
+        <article class="card">
+          <h3>Telegram</h3>
+          <p>Chat with a bot from Telegram, open threaded topics (marked <strong>From Telegram</strong>), and answer items waiting in your Inbox from anywhere.</p>
+        </article>
+
+        <article class="card">
+          <h3>Claude Code over MCP</h3>
+          <p>Give any agent session a scoped token to open and follow project tasks over HTTP MCP or the <code>operad mcp</code> stdio bridge, using the repository's lead skill.</p>
+        </article>
+
+        <article class="card card-wide">
+          <h3>Worker nodes — your own machines</h3>
+          <p>Run a project's check commands on your own other machines: for example, Linux server tests on a Linux box while macOS app checks stay on your Mac. Join a machine once; its daemon dials your server over Tailnet and authenticates with an Ed25519 key — no SSH and no cloud runner.</p>
+          <div class="card-meta">$ operad serve join-code --node linux   # on the server
+$ operad node join                      # once on the worker machine</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Install / Status -->
+  <section class="band" id="install" aria-labelledby="install-h">
+    <div class="band-head">
+      <h2 id="install-h">Run it on your own machine.</h2>
+      <p class="band-sub">operad is in active development. There is no public package or app download yet — builds are coming soon. Today you can clone the repository and run the server and apps from source.</p>
+    </div>
+
+    <div class="install-grid">
+      <div class="install-box">
+        <pre><code>git clone https://github.com/operad-io/operad.git
+cd operad
+bun install
+bun link
+operad serve install</code></pre>
+        <div class="install-notes">
+          <p>You need Bun, git, and at least one supported coding agent installed and signed in. Packaging the macOS desktop app needs macOS, Native Shell (<code>nsh</code>) and Rust; building the iPhone app uses Xcode from <code>ios/</code>.</p>
+          <p><a href="https://github.com/operad-io/operad">Source and build steps on GitHub</a> · <a href="docs/">User manual</a></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>No command line for daily work</h3>
+        <p>You work in the desktop app, the iPhone app, Telegram, or over MCP. The <code>operad</code> command keeps only what runs when no app is open:</p>
+        <dl class="cmd-list">
+          <dt>serve</dt><dd>start, stop, or install the server as a service</dd>
+          <dt>doctor</dt><dd>say why the server does not start or answer</dd>
+          <dt>pair</dt><dd>show a QR code and link for the iPhone app</dd>
+          <dt>mcp</dt><dd>stdio bridge to the server's MCP interface</dd>
+          <dt>node</dt><dd>join and run a worker node daemon</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
 
 </main>
 
-<footer class="foot">
-  <div class="mark" aria-hidden="true">
-    <span style="--h:100%;--c:var(--acc)">o</span>
-    <span style="--h:84%;--c:var(--dark)">p</span>
-    <span style="--h:92%;--c:var(--deep)">e</span>
-    <span style="--h:82%;--c:var(--light)">r</span>
-    <span style="--h:86%;--c:var(--acc)">a</span>
-    <span style="--h:100%;--c:var(--dark)">d</span>
+<footer class="site-foot">
+  <div class="foot-left">
+    <img src="favicon.svg" width="20" height="20" alt="" style="border-radius:5px">
+    <span>operad.io · MIT License</span>
   </div>
-  <div class="board foot-cols">
-    <ul class="tile-less">
-      <li><a href="#loop">The loop</a></li>
-      <li><a href="#kernel">Kernel</a></li>
-      <li><a href="#board">Pending</a></li>
-      <li><a href="docs/">Docs</a></li>
-    </ul>
-    <ul class="tile-less">
-      <li><a href="#clients">Terminal</a></li>
-      <li><a href="#clients">Claude Code</a></li>
-      <li><a href="#clients">iPhone</a></li>
-    </ul>
-    <ul class="tile-less">
-      <li><a href="https://github.com/operad-io/operad">GitHub</a></li>
-      <li><a href="https://x.com/zyinghai">X</a></li>
-      <li><a href="zh/" hreflang="zh" lang="zh">中文</a></li>
-    </ul>
-    <p class="fnote">operad.io<br>An open orchestration layer for coding agents.</p>
-  </div>
+  <nav class="foot-links" aria-label="Footer">
+    <a href="#tasks">Tasks</a>
+    <a href="#bots">Bots &amp; Wiki</a>
+    <a href="#agents">Agents</a>
+    <a href="#clients">Apps &amp; Machines</a>
+    <a href="docs/">Docs</a>
+    <a href="https://github.com/operad-io/operad">GitHub</a>
+    <a href="https://x.com/zyinghai">X</a>
+    <a href="zh/" hreflang="zh-CN" lang="zh-CN">中文</a>
+  </nav>
 </footer>
 
+</div>
+
 <script src="board.js" defer></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "31131e39474742c7a407a418f67082aa"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

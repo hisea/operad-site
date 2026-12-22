@@ -4,7 +4,8 @@
 // same inline code, same number of list items and paragraphs. It cannot judge the
 // translation itself; it catches a dropped row, a changed command or a broken link.
 //
-//   node scripts/check-docs-zh.mjs [path/to/operad/docs/user] [file.md ...]
+//   node scripts/check-docs-zh.mjs <path/to/operad/docs/user> [file.md ...]
+//   OPERAD_DOCS=/path/to/operad/docs/user node scripts/check-docs-zh.mjs [file.md ...]
 //
 // Exit 1 when any page differs. No dependencies.
 
@@ -14,7 +15,16 @@ import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
-const srcDir = resolve(args.find((a) => !a.endsWith(".md")) || process.env.OPERAD_DOCS || join(root, "../operad/docs/user"));
+const dirArg = args.find((a) => !a.endsWith(".md")) || process.env.OPERAD_DOCS;
+if (!dirArg) {
+  console.error("usage: node scripts/check-docs-zh.mjs <path/to/operad/docs/user> [file.md ...] (or set OPERAD_DOCS)");
+  process.exit(1);
+}
+const srcDir = resolve(dirArg);
+if (!existsSync(srcDir)) {
+  console.error(`no such folder: ${srcDir}`);
+  process.exit(1);
+}
 const only = args.filter((a) => a.endsWith(".md")).map((a) => a.replace(/^.*\//, ""));
 const zhDir = join(root, "docs-zh");
 

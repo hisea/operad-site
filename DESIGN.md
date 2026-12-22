@@ -1,0 +1,49 @@
+# Design notes
+
+## Idea
+
+The site brings operad's desktop and iPhone design system straight to the web: **one calm sheet of paper (`sheet`, 20px radius, 1px `edge`) resting on a quiet `ground`**, with depth drawn by hairline rings and small tone steps instead of loud colour blocks or shadows. Colour appears only for what is happening now (`now` / `step` / `ok` / `err`).
+
+- **Typography.** Self-hosted OFL `Newsreader` for editorial titles (and reading prose in the paper themes), `Geist` for interface and body text, and `JetBrains Mono` for task IDs (`261221-a4f2`), commands, and config — with PingFang SC / Songti SC / Noto fallbacks for Chinese and zero external requests.
+- **Four built-in themes.** Follows system `prefers-color-scheme` automatically (`Light` and `Dark`) and offers a four-swatch theme switcher (`Light`, `Dark`, `Paper`, `Paper dark`) matching `Settings > Theme`, paired with theme-matched real native screenshots of the new macOS and iPhone apps.
+- **Real product, exact words.** Every app label, state (`Queued`, `Working`, `Pending`, `Done`, `Closed`), step (`Code`, `Checks`, `Review`, `Merge`), filter (`Active`, `Done`, `Closed`, `Scheduled`), and action (`Done`, `Run checks again`, `Done anyway`) follows ADR 0002 D2 in both English and Simplified Chinese. The interactive Tasks well demonstrates both normal acceptance and the confirmation guard when checks fail.
+- **Zero tracking, no build step.** Plain HTML, CSS, and one small progressive-enhancement script (`board.js`). Old 0.6.x DMG links and analytics beacons are removed.
+
+## Preview
+
+```sh
+bunx serve .
+```
+
+Then open the local URL printed by `serve` (e.g. `/` for English, `/zh/` for Chinese, `/docs/` for the restyled manual).
+
+## Verification screenshots
+
+Captured in headless Chrome at desktop (1440px) and phone (390px) widths (in `screenshots/`, gitignored):
+
+- `screenshots/en-desktop-light.png` — English desktop, Light theme
+- `screenshots/en-desktop-dark.png` — English desktop, Dark theme
+- `screenshots/en-desktop-paper.png` — English desktop, Paper theme
+- `screenshots/en-phone-light.png` — English phone (390px), Light theme
+- `screenshots/en-phone-dark.png` — English phone (390px), Dark theme
+- `screenshots/zh-desktop-light.png` — Chinese desktop, Light theme
+- `screenshots/zh-desktop-dark.png` — Chinese desktop, Dark theme
+- `screenshots/zh-phone-light.png` — Chinese phone (390px), Light theme
+- `screenshots/docs-desktop-light.png` — Restyled manual, Light theme
+- `screenshots/docs-desktop-dark.png` — Restyled manual, Dark theme
+
+Real native app screenshots (committed in `media/`, captured from the new macOS and iOS Native Shell apps against a fake server):
+
+- `media/desktop-inbox-light.png`, `media/desktop-inbox-dark.png`, `media/desktop-inbox-paper.png`, `media/desktop-inbox-paper-dark.png`
+- `media/desktop-inbox-zh-light.png`, `media/desktop-inbox-zh-dark.png`
+- `media/desktop-wiki-light.png`, `media/desktop-wiki-dark.png`, `media/desktop-wiki-zh-light.png`, `media/desktop-wiki-zh-dark.png`
+- `media/phone-inbox-light.png`, `media/phone-inbox-dark.png`, `media/phone-inbox-paper.png`, `media/phone-inbox-zh-light.png`, `media/phone-inbox-zh-dark.png`
+
+## Rebuilding the manual
+
+Once the new `docs/user/` exists in the operad repository, check translations and rebuild the static manual pages by passing the source folder (or setting `OPERAD_DOCS`):
+
+```sh
+node scripts/check-docs-zh.mjs /path/to/operad/docs/user
+node scripts/build-docs.mjs /path/to/operad/docs/user
+```

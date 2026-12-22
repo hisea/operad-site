@@ -2,10 +2,11 @@
 // Compiles operad's user docs into static pages in the site's own style
 // (style.css + docs.css). No dependencies: needs only Node 18+ or Bun.
 //
-//   node scripts/build-docs.mjs [path/to/operad/docs/user]
+//   node scripts/build-docs.mjs <path/to/operad/docs/user>
+//   OPERAD_DOCS=/path/to/operad/docs/user node scripts/build-docs.mjs
 //
-// English: the source directory is the first argument, or $OPERAD_DOCS, or
-//   ../operad/docs/user (operad's docs/user/*.md). Output: docs/.
+// English: the source directory must be passed as the first argument or via
+//   $OPERAD_DOCS (operad's docs/user/*.md). Output: docs/.
 // Chinese: docs-zh/*.md in this repository, one file per English page, same
 //   file names. Output: zh/docs/. A page with no Chinese file is skipped there.
 //   A heading carries the English heading's id as `## 标题 {#english-id}` so that
@@ -20,11 +21,16 @@ const SITE = "https://operad.io";
 const REPO = "https://github.com/operad-io/operad";
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, "..");
-const srcDir = resolve(process.argv[2] || process.env.OPERAD_DOCS || join(root, "../operad/docs/user"));
+const srcArg = process.argv[2] || process.env.OPERAD_DOCS;
+if (!srcArg) {
+  console.error("usage: node scripts/build-docs.mjs <path/to/operad/docs/user> (or set OPERAD_DOCS)");
+  process.exit(1);
+}
+const srcDir = resolve(srcArg);
 const zhDir = join(root, "docs-zh");
 const repoDir = resolve(srcDir, "../..");
 if (!existsSync(join(srcDir, "index.md"))) {
-  console.error(`no index.md in ${srcDir}; pass the path to operad's docs/user`);
+  console.error(`no index.md in ${srcDir}; pass the folder that holds the manual's Markdown files`);
   process.exit(1);
 }
 
@@ -296,8 +302,8 @@ function pageHtml(L, page) {
 <link rel="canonical" href="${url}">
 ${alternates.join("\n")}
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#fcfcfb" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d0d11" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="operad">
 <meta property="og:title" content="${esc(title)}">
@@ -317,11 +323,12 @@ ${ld}
 <link rel="icon" href="${rootPrefix}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${rootPrefix}style.css">
 <link rel="stylesheet" href="${rootPrefix}docs.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
 
 <header class="top board">
-  <a class="tile logo" href="${rootPrefix}${L.home}" aria-label="${esc(S.homeAria)}">${LOGO_SVG}</a>
+  <a class="tile logo" href="${rootPrefix}${L.home}" aria-label="${esc(S.homeAria)}"><img src="${rootPrefix}favicon.svg" width="24" height="24" alt="" style="border-radius:5px;display:block"></a>
   <nav class="tile links" aria-label="${esc(S.sections)}">
     <a href="${rootPrefix}${L.home}">${S.homeLink}</a>
     <a href="${docsPrefix || "./"}" aria-current="true">${S.docs}</a>
@@ -340,7 +347,7 @@ ${ld}
       </ul>
     </details>
   </aside>
-  <script>if (matchMedia("(max-width: 900px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
+  <script>if (matchMedia("(max-width: 860px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
 
   <main class="tile paper doc" id="top">
 ${html}
@@ -357,7 +364,6 @@ ${html}
   <p class="fnote">operad.io · <a href="${rootPrefix}${L.home}">${S.footHome}</a> · <a href="${REPO}">GitHub</a></p>
 </footer>
 
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "31131e39474742c7a407a418f67082aa"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 `;
@@ -407,12 +413,12 @@ writeFileSync(
   join(root, "llms.txt"),
   `# operad
 
-> operad runs coding agents through verified flows: plan, work, verify, review, merge. The kernel has three words (flow, pending, history); everything else is a plugin. operad is in development.
+> One server on your own computer keeps bots with layered Markdown memory and a shared wiki, and gets tasks in your projects coded, checked and reviewed before you accept them. Desktop app, iPhone app over Tailnet, Telegram, Claude Code over MCP, and your own worker nodes, with no cloud service in between. operad is in active development.
 
 ## Pages
 
-- [operad.io (English)](${SITE}/): the loop, the kernel, the terminal, Claude Code and iPhone clients, how to run it
-- [operad.io/zh (中文)](${SITE}/zh/): the same page in Chinese
+- [operad.io (English)](${SITE}/): bots and the wiki, tasks (Code, Checks, Review, Merge), coding agents, desktop and iPhone apps, Telegram, worker nodes, and running from source
+- [operad.io/zh (中文)](${SITE}/zh/): the same page in Simplified Chinese
 
 ## Documentation
 
