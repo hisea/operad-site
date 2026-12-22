@@ -770,18 +770,15 @@ h3 {
   color: var(--weak);
 }
 
+/* The picture is a whole app window with its own ground: one outline, no frame around it. */
 .shot-frame {
-  border-radius: var(--r-16);
-  background: var(--ground);
-  padding: clamp(6px, 1vw, 10px);
+  border-radius: var(--r-12);
   box-shadow: var(--sh-card);
   overflow: hidden;
 }
 .shot-frame img {
   width: 100%;
   height: auto;
-  border-radius: var(--r-12);
-  box-shadow: var(--sh-card);
 }
 
 /* Theme-matched real screenshots: pure CSS fallback when JS is off */
