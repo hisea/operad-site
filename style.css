@@ -345,7 +345,6 @@ pre code {
   flex-shrink: 0;
 }
 .brand-mark .m-bg { fill: #1A1A1E; }
-.brand-mark .m-rim { stroke: #2B2B32; }
 .brand-mark .m-r1 { fill: #222228; }
 .brand-mark .m-r2 { fill: #282830; }
 .brand-mark .m-us { stroke: #9D9DA7; }
@@ -359,7 +358,6 @@ pre code {
   :root:not([data-theme]) .brand-mark .m-un,
   :root:not([data-theme]) .brand-mark .m-mn,
   :root:not([data-theme]) .brand-mark .m-rr { fill: #212126; }
-  :root:not([data-theme]) .brand-mark .m-rim { stroke: #42424C; }
   :root:not([data-theme]) .brand-mark .m-r1 { fill: #282830; }
   :root:not([data-theme]) .brand-mark .m-r2 { fill: #32323C; }
   :root:not([data-theme]) .brand-mark .m-ms,
@@ -370,7 +368,6 @@ pre code {
 :root[data-theme="dark"] .brand-mark .m-un,
 :root[data-theme="dark"] .brand-mark .m-mn,
 :root[data-theme="dark"] .brand-mark .m-rr { fill: #212126; }
-:root[data-theme="dark"] .brand-mark .m-rim { stroke: #42424C; }
 :root[data-theme="dark"] .brand-mark .m-r1 { fill: #282830; }
 :root[data-theme="dark"] .brand-mark .m-r2 { fill: #32323C; }
 :root[data-theme="dark"] .brand-mark .m-ms,
@@ -381,7 +378,6 @@ pre code {
 :root[data-theme="paper"] .brand-mark .m-un,
 :root[data-theme="paper"] .brand-mark .m-mn,
 :root[data-theme="paper"] .brand-mark .m-rr { fill: #2B2722; }
-:root[data-theme="paper"] .brand-mark .m-rim { stroke: #3A3229; }
 :root[data-theme="paper"] .brand-mark .m-r1 { fill: #342E27; }
 :root[data-theme="paper"] .brand-mark .m-r2 { fill: #3E362E; }
 :root[data-theme="paper"] .brand-mark .m-us,
@@ -395,7 +391,6 @@ pre code {
 :root[data-theme="paper-dark"] .brand-mark .m-un,
 :root[data-theme="paper-dark"] .brand-mark .m-mn,
 :root[data-theme="paper-dark"] .brand-mark .m-rr { fill: #28231D; }
-:root[data-theme="paper-dark"] .brand-mark .m-rim { stroke: #54473A; }
 :root[data-theme="paper-dark"] .brand-mark .m-r1 { fill: #302921; }
 :root[data-theme="paper-dark"] .brand-mark .m-r2 { fill: #3A3229; }
 :root[data-theme="paper-dark"] .brand-mark .m-us,

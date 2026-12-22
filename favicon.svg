@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
   <style>
     .bg { fill: #1A1A1E; }
-    .rim { stroke: #2B2B32; }
     .ring1 { fill: #222228; }
     .ring2 { fill: #282830; }
     .upper-s { stroke: #9D9DA7; }
@@ -12,7 +11,6 @@
     .root-c { fill: #8FAEF0; }
     @media (prefers-color-scheme: dark) {
       .bg { fill: #212126; }
-      .rim { stroke: #42424C; }
       .ring1 { fill: #282830; }
       .ring2 { fill: #32323C; }
       .upper-s { stroke: #9D9DA7; }
@@ -42,5 +40,4 @@
     <circle class="root-r" cx="55" cy="74" r="11.2" stroke-width="4.6"/>
     <circle class="root-c" cx="55" cy="74" r="5"/>
   </g>
-  <rect class="rim" x="0.6" y="0.6" width="98.8" height="98.8" rx="22" fill="none" stroke-width="1.2"/>
 </svg>
