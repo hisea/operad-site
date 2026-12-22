@@ -29,6 +29,7 @@ switcher for all four operad themes (`Light`, `Dark`, `Paper`, `Paper dark`).
 - `favicon.svg` — vector icon derived from the new operad app icon
 - `og.png` — social preview image (1200×630)
 - `scripts/build-docs.mjs` — compiles a `docs/user/` folder (and optional `docs-zh/`) into `docs/` and `zh/docs/`, and rewrites `sitemap.xml` and `llms.txt`
+- `schemas/` — operad's JSON Schemas at the addresses they name (`https://operad.io/schemas/…`), written by `node scripts/copy-schemas.mjs /path/to/operad`; run it again when a schema changes
 - `scripts/check-docs-zh.mjs` — checks that `docs-zh/*.md` matches the structure of the English `docs/user/` pages once Chinese translations exist
 - `robots.txt`, `sitemap.xml`, `llms.txt` — crawler and agent metadata for `https://operad.io`
 

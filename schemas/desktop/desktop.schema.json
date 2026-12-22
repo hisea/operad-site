@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://operad.io/schemas/desktop/desktop.schema.json",
+  "title": "operad desktop settings",
+  "description": "desktop.json in the operad-desktop settings folder: the server the app uses and the themes it shows. Other keys are kept as they are.",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "address": { "type": "string", "description": "The paired server's address; without it, this computer's server." },
+    "askedService": { "type": "boolean", "description": "The app asked once whether to keep the server running on this computer." },
+    "sidebarClosed": { "type": "boolean", "default": false, "description": "Whether the sidebar is closed to the 72px icon rail." },
+    "sidebarGroups": {
+      "type": "object",
+      "description": "Whether the sidebar's Bots and Projects groups are open. Both are open at first; a missing or unknown value is open. Other keys are kept as they are.",
+      "properties": {
+        "bots": { "type": "boolean", "default": true, "description": "Whether the Bots group is open." },
+        "projects": { "type": "boolean", "default": true, "description": "Whether the Projects group is open." }
+      }
+    },
+    "language": { "enum": ["system", "en", "zh-Hans"], "default": "system", "description": "The language of the app: the system's (Simplified Chinese gives zh-Hans, anything else English), English, or Simplified Chinese. A missing or unknown value is system." },
+    "listWidth": { "type": "integer", "minimum": 260, "maximum": 420, "default": 316, "description": "The width in points of the list beside the sheet (the Inbox, a project's or a bot's tasks), one for every page with a list. A value out of range is brought into it; a missing or broken one is 316." },
+    "fonts": {
+      "type": "object",
+      "description": "The person's fonts for the three parts of the app. A part left out follows the theme's fonts. A field that is missing, broken or unknown is left out; a size out of its range is brought into it. Where the system lacks a family, the theme's font is used.",
+      "properties": {
+        "interface": {
+          "type": "object",
+          "description": "Lists, buttons and menus.",
+          "properties": {
+            "family": { "type": "string", "minLength": 1, "maxLength": 80, "description": "The name of a font family on this computer." },
+            "size": { "type": "integer", "minimum": 12, "maximum": 16, "description": "In points; 13 when not given." }
+          }
+        },
+        "reading": {
+          "type": "object",
+          "description": "Titles, questions and chat text. The size is the chat text's; titles and questions grow with it.",
+          "properties": {
+            "family": { "type": "string", "minLength": 1, "maxLength": 80, "description": "The name of a font family on this computer." },
+            "size": { "type": "integer", "minimum": 13, "maximum": 20, "description": "In points; the theme's reading size when not given." },
+            "weight": { "enum": [300, 400, 500, 600], "description": "Light, Regular, Medium or Semibold; only a weight the family has is used." }
+          }
+        },
+        "code": {
+          "type": "object",
+          "description": "Code, commands and the terminal.",
+          "properties": {
+            "family": { "type": "string", "minLength": 1, "maxLength": 80, "description": "The name of a font family on this computer." },
+            "size": { "type": "integer", "minimum": 12, "maximum": 16, "description": "In points; 13 when not given." },
+            "weight": { "enum": [300, 400, 500, 600], "description": "Light, Regular, Medium or Semibold; only a weight the family has is used." }
+          }
+        }
+      }
+    },
+    "notifications": { "type": "boolean", "default": false, "description": "Whether the app shows a macOS notification when something waits in the inbox, and the count on its Dock icon. A missing or unknown value is false." },
+    "transparency": { "type": "integer", "minimum": 0, "maximum": 100, "default": 50, "description": "How much of what is behind the window shows through the sidebar, from 0 (the ground opaque) to 100 (glass). 50 is the look before the setting. A missing or unknown value is 50." },
+    "appIcon": { "enum": ["light", "dark", "paper", "paper-dark"], "default": "dark", "description": "The look of the app's icon in the Dock and the app switcher while the app runs, on macOS. The app's own icon, shown while it does not run, is dark. A missing or unknown value is dark." },
+    "scale": { "enum": [90, 100, 110, 125], "default": 100, "description": "The interface scale in percent: text, and the sizes of controls, steps, rows, radii and spaces. The title bar, the sidebar, the toolbar and the columns keep their size. A missing or unknown value is 100." },
+    "theme": {
+      "type": "object",
+      "description": "The theme for each appearance of the system: a built-in theme (light, dark, paper, paper-dark) or the id of a <id>.tokens file in the themes folder beside this file. A missing or refused theme falls back to the built-in light or dark.",
+      "additionalProperties": false,
+      "properties": {
+        "light": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "default": "light", "description": "The theme while the system is light." },
+        "dark": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "default": "dark", "description": "The theme while the system is dark." }
+      }
+    }
+  }
+}

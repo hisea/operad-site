@@ -1,0 +1,1963 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://operad.io/schemas/desktop/theme.schema.json",
+  "title": "operad desktop theme",
+  "description": "A theme of the operad desktop app in the W3C Design Tokens format (DTCG): `<id>.tokens` in the `themes` folder of the app's settings folder, or one of the four built-in themes in desktop/themes/. Only the tokens below exist; a theme that names a built-in theme in $extensions.io.operad.desktop.extends (or has a built-in theme's id) gives only the tokens it changes, any other gives them all, except menu (the surface and the color) and card (the shadow), which it may leave out: they are then its lift surface, its lift color and its lift shadow. Each color is #rgb, #rgba, #rrggbb, #rrggbbaa, oklch() or an alias such as {color.now}.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "$description": {
+      "type": "string"
+    },
+    "$extensions": {
+      "type": "object",
+      "properties": {
+        "io.operad.desktop": {
+          "type": "object",
+          "description": "What the operad desktop app reads of the theme besides its tokens.",
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The theme's name for a person."
+            },
+            "extends": {
+              "enum": [
+                "light",
+                "dark",
+                "paper",
+                "paper-dark"
+              ],
+              "description": "The built-in theme whose tokens this one starts from."
+            }
+          }
+        }
+      }
+    },
+    "color": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "$type": {
+          "const": "color"
+        },
+        "$description": {
+          "type": "string"
+        },
+        "$extensions": {
+          "type": "object"
+        },
+        "ground": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The window: sidebar and lists sit directly on it. Hosts ink, mid, weak and now text."
+        },
+        "sheet": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The one open thing (the paper), the selected list row, menus and dialogs. Hosts ink, mid, weak, now, err, ok and warn text."
+        },
+        "fill": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Inputs, secondary buttons, code blocks, the person's own messages, id chips. Hosts ink, mid, weak, err and ok text."
+        },
+        "hov": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Hover on ground, the current page in the sidebar, the quiet send button. Hosts ink, mid and weak text."
+        },
+        "edge": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The 1px edge of the sheet and the row lines of a table. About 1.2:1: a divider only, never the only outline of a control."
+        },
+        "faint": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The steps a task has not reached, and the track of a usage bar. Not a text color."
+        },
+        "ink": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Titles and body text. Reads on ground, sheet, fill, hov, tint and errbg."
+        },
+        "mid": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Secondary sentences and quiet button labels. Reads on ground, sheet, fill, hov and tint."
+        },
+        "weak": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Times, ids, labels, placeholders. Reads on ground, sheet, fill and hov."
+        },
+        "pri": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Fill of the one primary button in a view. Near-black in light, near-white in dark, russet in both paper themes. Pair with onpri."
+        },
+        "onpri": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Text and icons on pri."
+        },
+        "now": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "What is selected or focused: the chosen option, the focus ring, links, code keywords. Reads on ground, sheet, fill and tint."
+        },
+        "past": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Finished steps. A bar color, 3:1 or better on the surfaces their bars stand on, not a text color. In both paper themes it is ink."
+        },
+        "step": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The step a task is on now. A bar color, 3:1 or better on ground and sheet, not a text color. In both paper themes it is ochre, because the russet now is too close to err."
+        },
+        "tint": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Fill of the chosen option and of a notice that something was done. Hosts ink, mid and now text."
+        },
+        "err": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "A failed step, a failure in words, the destructive fill. Reads on ground, sheet and fill; pair a fill with onerr."
+        },
+        "onerr": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Text on an err fill."
+        },
+        "errbg": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "An invalid field and the confirmation of a risky action. Hosts ink text."
+        },
+        "warn": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Usage that is nearly spent. Reads as text on ground and sheet."
+        },
+        "ok": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Connected, a passed check mark, strings in code. Reads as text on sheet and fill."
+        },
+        "lift": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "A raised surface, one opaque ground for controls and cards: a secondary button, a choice, the selected row or pill, a card of details, the message field, the question card. A control has lift-shadow, a card has card-shadow. Hosts ink, mid, weak, err and ok text."
+        },
+        "well": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "A well that holds raised things: a group of task rows, the filter, a chain's link pills, the answer field, the send button while the field is empty. Hosts ink, mid and weak text."
+        },
+        "menu": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The ground of menus, popovers and dialogs, always with pop. Hosts ink, mid, weak, err and ok text."
+        },
+        "scrim": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Behind a dialog."
+        },
+        "addbg": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Background of added diff lines. ink reads on it."
+        },
+        "delbg": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Background of removed diff lines. ink reads on it."
+        },
+        "syn-k": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Syntax: keywords, on fill."
+        },
+        "syn-s": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Syntax: strings, on fill."
+        },
+        "syn-c": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Syntax: comments, on fill."
+        },
+        "syn-n": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Syntax: everything else, on fill."
+        },
+        "tl-close": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "macOS window control (close) in window mocks only; not an app color."
+        },
+        "tl-min": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "macOS window control (minimize) in window mocks only; not an app color."
+        },
+        "tl-max": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "macOS window control (zoom) in window mocks only; not an app color."
+        }
+      },
+      "description": "The 33 semantic colors. A standalone theme may leave out menu (its color is then its lift color)."
+    },
+    "font": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "$type": {
+          "const": "fontFamily"
+        },
+        "$description": {
+          "type": "string"
+        },
+        "$extensions": {
+          "type": "object"
+        },
+        "sans": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/fontFamily"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The interface: sidebar, lists, tables, buttons."
+        },
+        "read": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/fontFamily"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Titles, questions and chat text."
+        },
+        "mono": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/fontFamily"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Ids, commands, code and the terminal."
+        }
+      },
+      "description": "Font families."
+    },
+    "size": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "$type": {
+          "const": "dimension"
+        },
+        "$description": {
+          "type": "string"
+        },
+        "$extensions": {
+          "type": "object"
+        },
+        "title": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The title of the open thing. One per view."
+        },
+        "question": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "A question a task asks the person. Line height 1.45."
+        },
+        "reading": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Messages in a chat."
+        },
+        "reading-line": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The line height of reading."
+        },
+        "control": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Buttons, icon buttons and sidebar items."
+        },
+        "control-sm": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Buttons inside a table row."
+        },
+        "control-input": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Form fields."
+        },
+        "toolbar": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The header inside the sheet."
+        },
+        "sidebar": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Sidebar width."
+        },
+        "sidebar-icon": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Sidebar width in a narrow window."
+        },
+        "list-column": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "List column width."
+        },
+        "chat-column": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Text width when the sheet has no list beside it."
+        },
+        "table-row": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Row height in the Tasks table."
+        },
+        "step-w": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Width of one step bar."
+        },
+        "step-h": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Height of one step bar."
+        }
+      },
+      "description": "Sizes of type and layout."
+    },
+    "radius": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "2": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Step bars and usage bars."
+        },
+        "6": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Id chips."
+        },
+        "8": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Buttons, sidebar items, menu items."
+        },
+        "10": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "List rows, options, form fields."
+        },
+        "12": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Menus, notices, code blocks."
+        },
+        "14": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Kept for older theme files; the app draws 12, 16 and 20."
+        },
+        "16": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Blocks: a well, a card, a notice, a popover, the person's messages."
+        },
+        "20": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The sheet, the message field, the question card."
+        },
+        "pill": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Buttons, the filter and its pills, the answer field."
+        },
+        "$type": {
+          "const": "dimension"
+        },
+        "$description": {
+          "type": "string"
+        },
+        "$extensions": {
+          "type": "object"
+        }
+      },
+      "description": "Corner radii."
+    },
+    "space": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "2": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Between rows in a list and between options."
+        },
+        "4": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Between buttons in a header."
+        },
+        "6": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Between quiet controls."
+        },
+        "8": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The sheet's distance from the window edge; between a label and its field."
+        },
+        "10": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Between paragraphs of one message; icon to label in the sidebar."
+        },
+        "14": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Inside a list row, left and right."
+        },
+        "16": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Inside fields, options and code blocks, left and right."
+        },
+        "26": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Between the blocks of a chat: message, question, details."
+        },
+        "32": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/dimension"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "From the sheet's edge to its text column, at least."
+        },
+        "$type": {
+          "const": "dimension"
+        },
+        "$description": {
+          "type": "string"
+        },
+        "$extensions": {
+          "type": "object"
+        }
+      },
+      "description": "Spacing."
+    },
+    "surface": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "$type": {
+          "const": "color"
+        },
+        "$description": {
+          "type": "string"
+        },
+        "$extensions": {
+          "type": "object"
+        },
+        "lift": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "A raised surface, one opaque ground for controls and cards: a secondary button, a choice, the selected row or pill, a card of details, the message field, the question card. A control has lift-shadow, a card has card-shadow. Hosts ink, mid, weak, err and ok text."
+        },
+        "well": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "A well that holds raised things: a group of task rows, the filter, a chain's link pills, the answer field, the send button while the field is empty. Hosts ink, mid and weak text."
+        },
+        "menu": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/color"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The ground of menus, popovers and dialogs, always with pop. Hosts ink, mid, weak, err and ok text. A standalone theme may leave it out: it is then the lift surface."
+        }
+      },
+      "description": "The raised look's surfaces."
+    },
+    "shadow": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "$type": {
+          "const": "shadow"
+        },
+        "$description": {
+          "type": "string"
+        },
+        "$extensions": {
+          "type": "object"
+        },
+        "lift": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/shadow"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The shadow of a control: a button, a choice, an icon button, the chosen part of a segmented control and the selected row. In the dark themes it is a hairline ring and nothing else."
+        },
+        "pri": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/shadow"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The highlight and shadow of the primary button and the send button."
+        },
+        "soft": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/shadow"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The shadow of the message field and the question card, and nowhere else."
+        },
+        "pop": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/shadow"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Menus, popovers and dialogs only."
+        },
+        "card": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/shadow"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "The shadow of a card and of a raised block that holds other things. A standalone theme may leave it out: it is then the lift shadow."
+        }
+      },
+      "description": "The raised look's shadows."
+    },
+    "opacity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "$type": {
+          "const": "number"
+        },
+        "$description": {
+          "type": "string"
+        },
+        "$extensions": {
+          "type": "object"
+        },
+        "disabled": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "$value"
+          ],
+          "properties": {
+            "$value": {
+              "$ref": "#/$defs/number"
+            },
+            "$type": {
+              "type": "string"
+            },
+            "$description": {
+              "type": "string"
+            },
+            "$extensions": {
+              "type": "object"
+            }
+          },
+          "description": "Disabled buttons. Say near the button why it is off."
+        }
+      },
+      "description": "Opacities."
+    }
+  },
+  "$defs": {
+    "color": {
+      "description": "`#rgb`, `#rgba`, `#rrggbb` or `#rrggbbaa` in hexadecimal digits; `oklch(0.62 0.12 250)`, with an opacity as `oklch(62% 0.12 250 / 0.5)`; or another token of the same group, such as `{color.now}`.",
+      "type": "string",
+      "pattern": "^(#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{4}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})|oklch\\(\\s*[0-9]*\\.?[0-9]+%?\\s+[0-9]*\\.?[0-9]+%?\\s+[0-9]*\\.?[0-9]+(deg)?\\s*(/\\s*[0-9]*\\.?[0-9]+%?\\s*)?\\)|\\{[a-z][a-z0-9-]*(\\.[a-z0-9][a-z0-9-]*)+\\})$"
+    },
+    "fontFamily": {
+      "description": "The name of a font, such as `\"Inter\"`; a list of names in the order they are tried, such as `[\"Inter\", \"sans-serif\"]`; or another token of the same group, such as `{font.sans}`.",
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        {
+          "type": "string",
+          "pattern": "^\\{[a-z][a-z0-9-]*(\\.[a-z0-9][a-z0-9-]*)+\\}$"
+        }
+      ]
+    },
+    "dimension": {
+      "description": "0 or more pixels: `{ \"value\": 12, \"unit\": \"px\" }`, the text `12px`, or another token of the same group, such as `{size.control}`.",
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "unit"
+          ],
+          "properties": {
+            "value": {
+              "type": "number",
+              "minimum": 0,
+              "description": "The number of the size."
+            },
+            "unit": {
+              "enum": [
+                "px"
+              ],
+              "description": "The unit of the size: always px."
+            }
+          }
+        },
+        {
+          "type": "string",
+          "pattern": "^([0-9]*\\.?[0-9]+px|\\{[a-z][a-z0-9-]*(\\.[a-z0-9][a-z0-9-]*)+\\})$"
+        }
+      ]
+    },
+    "number": {
+      "description": "A number from 0 to 1. The format also takes another token of the same group, but opacity has no other one.",
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "string",
+          "pattern": "^\\{[a-z][a-z0-9-]*(\\.[a-z0-9][a-z0-9-]*)+\\}$"
+        }
+      ]
+    },
+    "shadow": {
+      "description": "One or more layers with commas between them, as CSS box-shadow has them: `inset` for an inner one, then x, y, blur and spread in pixels (the last two may be left out) and a color as `#rrggbb` (or its other hexadecimal forms), `rgb()` or `rgba()`, such as `0 1px 2px rgba(0,0,0,.2)`; or another token of the same group, such as `{shadow.lift}`.",
+      "type": "string",
+      "pattern": "^(\\{[a-z][a-z0-9-]*(\\.[a-z0-9][a-z0-9-]*)+\\}|(inset\\s+)?-?[0-9]*\\.?[0-9]+(px)?\\s+-?[0-9]*\\.?[0-9]+(px)?(\\s+[0-9]*\\.?[0-9]+(px)?){0,2}\\s+(#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{4}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})|rgba?\\(\\s*[0-9.%]+(\\s*,\\s*[0-9.%]+){2,3}\\s*\\))(\\s*,\\s*(inset\\s+)?-?[0-9]*\\.?[0-9]+(px)?\\s+-?[0-9]*\\.?[0-9]+(px)?(\\s+[0-9]*\\.?[0-9]+(px)?){0,2}\\s+(#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{4}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})|rgba?\\(\\s*[0-9.%]+(\\s*,\\s*[0-9.%]+){2,3}\\s*\\)))*)$"
+    }
+  }
+}

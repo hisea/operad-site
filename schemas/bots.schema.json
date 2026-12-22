@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://operad.io/schemas/bots.schema.json",
+  "title": "operad bots of a home",
+  "description": "The bots in $OPERAD_HOME/bots.json: each names its folder, the agent it runs on, and optionally its model, effort and skills.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "memoryCaps": {
+      "type": "object",
+      "additionalProperties": false,
+      "default": {},
+      "description": "The size caps of every bot's memory, in UTF-8 bytes. A layer over its cap is cut, and the cut text says so in one line.",
+      "properties": {
+        "profile": { "type": "integer", "minimum": 256, "maximum": 1048576, "default": 8192, "description": "The person's profile (profile.md in the home), shared by every bot, read at the start of a session." },
+        "botText": { "type": "integer", "minimum": 256, "maximum": 1048576, "default": 32768, "description": "The bot's own text (memory/instructions.md), read at the start of a session." },
+        "mainMemory": { "type": "integer", "minimum": 256, "maximum": 1048576, "default": 16384, "description": "The bot's main memory (memory/index.md), read at the start of a session." },
+        "topicIndex": { "type": "integer", "minimum": 256, "maximum": 1048576, "default": 2048, "description": "The index of the bot's topics, one line each, at most 32, the newest first, given at the start of a session." },
+        "topic": { "type": "integer", "minimum": 256, "maximum": 1048576, "default": 16384, "description": "One topic's whole text, read only when a message names it or the agent asks for it." }
+      }
+    },
+    "knowledgeBase": {
+      "type": "object",
+      "additionalProperties": false,
+      "default": {},
+      "description": "The knowledge base (the wiki), shared by every bot. Bots read and search it and add new notes to its inbox, and write in the folders listed in writable; the rest only the person changes. operad never initialises or commits it.",
+      "properties": {
+        "directory": { "type": "string", "minLength": 1, "default": "wiki", "description": "The folder of the notes: absolute, relative to the home, or starting with ~. Without it: <home>/wiki." },
+        "inbox": { "type": "string", "minLength": 1, "default": "Inbox", "description": "The folder inside the knowledge base that bots add new notes to, made when missing. No part of it may start with a dot." },
+        "writable": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "default": [],
+          "description": "Folders inside the knowledge base, with / between their parts, in which bots may create, change and delete files with their own file tools. A bot with the access plan still asks first. A folder that does not exist yet is allowed. No part may start with a dot, and no part may be a symbolic link."
+        }
+      }
+    },
+    "bots": {
+      "type": "object",
+      "default": {},
+      "description": "The bots by id. The id is made of small letters, digits, - and _, and never changes.",
+      "propertyNames": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$" },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "anyOf": [
+          { "required": ["agent"] },
+          { "required": ["harness"] }
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "^\\s*[^\\s\\u0000-\\u001f\\u007f-\\u009f\\u2028\\u2029](?:[^\\u0000-\\u001f\\u007f-\\u009f\\u2028\\u2029]{0,58}[^\\s\\u0000-\\u001f\\u007f-\\u009f\\u2028\\u2029])?\\s*$",
+            "description": "What a person sees: free text in any language, 1 to 60 characters on one line with no control characters, read without the spaces around it. No two bots are made or renamed to the same name. Without it the bot's key is its name. The key is the bot's id and does not change with the name."
+          },
+          "access": {
+            "enum": ["plan", "edits", "full"],
+            "description": "How far the bot may act without asking: plan reads files and runs read-only commands, and asks before a write or another command; edits reads and writes files in its own folder, and asks before a command; full asks for nothing. Without it: edits."
+          },
+          "folder": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The folder the bot works in and keeps its memory and skills in; absolute, relative to the home, or starting with ~ (the server writes a folder under the home relative to it). Without it, or naming the shared folder <home>/bots: the bot works in <home>/bots, which every such bot shares, and keeps its memory and skills in <home>/bots/<name>."
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The bot's folder, another name of folder."
+          },
+          "cwd": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The bot's folder, the older name of folder."
+          },
+          "agent": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The agent the bot runs on."
+          },
+          "harness": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The agent the bot runs on, the older name of agent."
+          },
+          "model": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The model the bot starts with; unset uses the agent's own default."
+          },
+          "effort": {
+            "type": "string",
+            "minLength": 1,
+            "description": "How hard the agent thinks, as one of the words the agent takes, such as low or high; unset uses the agent's own default."
+          },
+          "skillPaths": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 },
+            "description": "Extra skill directories given to the bot, besides its own skills folder. $OPERAD_HOME/ at the start of one means under the home."
+          },
+          "skills": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 },
+            "description": "Extra skill directories, the older name of skillPaths."
+          },
+          "keepRunsDays": {
+            "type": "integer",
+            "minimum": 7,
+            "maximum": 14,
+            "default": 14,
+            "description": "How many days the ended runs of the bot's repeating tasks are kept; then each is removed with its chat and logs. The last run is always kept."
+          },
+          "autoReview": {
+            "type": "boolean",
+            "default": false,
+            "description": "True when the bot reflects on its recent chats by itself and proposes what to remember: at most every 6 hours and 4 times a day, once 10 new messages came (4 of them the person's) or a message of the person has waited 3 days, never while its chat writes a reply."
+          },
+          "dreaming": {
+            "type": "boolean",
+            "default": false,
+            "description": "True when the bot looks at its own memory once a night, at 03:30 in the computer's time zone, and proposes how to tidy it (Dreaming): only when the memory changed since the last time or a file is near its cap, never while a chat of it writes a reply or it reflects, nor while a proposal of an earlier Dreaming waits. A missed night is made up once. It never writes memory itself."
+          },
+          "mcpServers": {
+            "type": "object",
+            "description": "Servers of other makers given to the bot, by name. Each is a program that runs on this computer; a package runner needs the exact version of the package. The values of the secrets are not here: they are kept in mcp-secrets.json.",
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["command"],
+              "properties": {
+                "command": { "type": "string", "minLength": 1, "description": "The program, such as npx. $OPERAD_HOME/ at the start of it, or of an argument, means under the home." },
+                "args": { "type": "array", "items": { "type": "string" }, "description": "Its arguments, such as [\"-y\", \"some-server@1.2.3\"]." },
+                "envNames": { "type": "array", "items": { "type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9_]*$" }, "description": "The names of the environment values the server is given; their values are kept apart." },
+                "off": { "type": "boolean", "description": "True when the person turned the server off: no session is given it, and it keeps its secrets and the tools it first listed." }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
