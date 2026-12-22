@@ -17,6 +17,8 @@ When a bot thinks something is worth keeping, it asks. You see the exact lines, 
 
 A bot can also look back over your recent chats and suggest what to keep. Press **Reflect now** in its settings, or turn on **Reflect automatically**. That is off until you want it, and happens at most four times a day.
 
+Over time a memory collects lines that repeat each other or are out of date. Turn on **Dreaming** in the settings, and the bot looks through its memory at 03:30 each night and suggests how to tidy it, five changes at most. You still decide on each one. **Dream now** does it at once. Dreaming is off until you want it, too.
+
 ## See and correct it
 
 Memory is plain text, one folder for each bot, under `~/.operad/bots/`, or in the bot's own folder if you gave it one. Ask the bot "what do you remember about me?" and correct what is wrong.

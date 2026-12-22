@@ -87,7 +87,7 @@
 <p>一开始有一个就够了。等有了另一类事情再加第二个，比如一个管代码，一个管你读的东西。</p>
 <h2 id="make-one">新建一个<a class="anchor" href="#make-one" aria-label="链接到本节">#</a></h2>
 <p>点 <strong>Bot</strong> 旁边的加号，起个名字、选个 Agent 就行。其余的以后都能在它的<strong>设置</strong>里改。</p>
-<p>换 Agent 会开始新的对话，Bot 的记忆会留着。</p>
+<p>换 Agent 后对话会接着聊，Bot 的记忆会留着，新的 Agent 也看得到最近的消息。</p>
 <h2 id="how-far-it-may-go">它能自己做到哪一步<a class="anchor" href="#how-far-it-may-go" aria-label="链接到本节">#</a></h2>
 <p><strong>权限</strong>决定哪些事它不用问你：</p>
 <ul><li><strong>先问我</strong>：可以读文件，要写之前先问你。</li><li><strong>可改自己的文件夹</strong>：自己文件夹里的随便写，运行命令前先问你。</li><li><strong>完全放开</strong>：没有明确禁止的都直接做，不问。</li></ul>
@@ -97,10 +97,10 @@
 <p>话题把不同的事分开聊。每个话题里 Bot 的记忆是同一份，但说过的话不会混在一起。</p>
 <p>点开着的 Bot 旁边的加号，或者输入 <code>/new</code>。聊完了点<strong>关闭话题</strong>收起来，要用再点<strong>重新打开</strong>。</p>
 <h2 id="teach-it-something">教它本事<a class="anchor" href="#teach-it-something" aria-label="链接到本节">#</a></h2>
-<ul><li><strong>技能</strong>是一个文件夹，里面写着某一类事该怎么做，比如你的发布说明怎么写。在 Bot 的设置里加。目前 Claude Code 和 pi 上的 Bot 能用。</li><li><strong>工具服务</strong>通过 MCP 把 Bot 接到别的程序上。可以让 Bot 帮你加，也可以自己在设置里加，同样是 Claude Code 和 pi 上的 Bot 能用。以后它的工具要是变了，会先停用，等你同意了再开。</li></ul>
+<ul><li><strong>技能</strong>是一个文件夹，里面写着某一类事该怎么做，比如你的发布说明怎么写。在 Bot 的设置里加，聊天时输入 <code>/</code> 和技能的名字就能用。目前 Claude Code 和 pi 上的 Bot 能用。</li><li><strong>工具服务</strong>通过 MCP 把 Bot 接到别的程序上。可以让 Bot 帮你加，也可以自己在设置里加，同样是 Claude Code 和 pi 上的 Bot 能用。以后它的工具要是变了，会先停用，等你同意了再开。</li></ul>
 <h2 id="while-it-is-replying">它正在回复的时候<a class="anchor" href="#while-it-is-replying" aria-label="链接到本节">#</a></h2>
 <p>你可以接着打字。消息会等它回复完再发，在那之前可以<strong>编辑</strong>、<strong>撤回</strong>，也可以点<strong>发送</strong>马上发出去。点<strong>停止</strong>会打断这次回复。</p>
-<p>只想在这段聊天里换个模型，点输入框里的模型名。</p>
+<p>只想在这段聊天里换个模型或 Agent，点输入框里的模型名。Bot 的其他聊天和任务不受影响。</p>
     <nav class="pn" aria-label="上一页和下一页">
       <a class="prev" href="../phone/"><small>上一页</small>手机</a>
       <a class="next" href="../accept/"><small>下一页</small>查看和验收</a>

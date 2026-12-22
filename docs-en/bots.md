@@ -11,7 +11,7 @@ One bot is enough to start. A second one makes sense when it has a different job
 
 Press the plus beside **Bots**. A name and an agent are all it needs. The rest can be changed later in the bot's **Settings**.
 
-Changing the agent starts a new chat. The bot keeps its memory.
+Changing the agent keeps the chat going. The bot keeps its memory, and the new agent sees the recent messages.
 
 ## How far it may go
 
@@ -33,11 +33,11 @@ Press the plus beside the open bot, or type `/new`. **Close topic** puts one awa
 
 ## Teach it something
 
-- **Skills** are folders with instructions for one kind of work, such as how you write release notes. Add them in the bot's settings. Bots on Claude Code and pi can use them.
+- **Skills** are folders with instructions for one kind of work, such as how you write release notes. Add them in the bot's settings, then type `/` and a skill's name in the chat to use it. Bots on Claude Code and pi can use them.
 - **Tool servers** connect a bot to other programs through MCP. Ask the bot to add one, or do it in its settings. Bots on Claude Code and pi can use these, too. If a server's tools change later, it is switched off until you agree to the change.
 
 ## While it is replying
 
 You can keep typing. Your message waits until the reply is finished, and until then you can **Edit** or **Withdraw** it, or **Send** it at once. **Stop** ends the reply.
 
-To try another model for this chat only, press the model's name in the message field.
+To try another model or agent for this chat only, press the model's name in the message field. The bot's other chats and its tasks stay as they are.
