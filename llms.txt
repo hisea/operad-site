@@ -4,36 +4,13 @@
 
 ## Pages
 
-- [operad.io (English)](https://operad.io/): bots and the wiki, tasks (Code, Checks, Review, Merge), coding agents, desktop and iPhone apps, Telegram, worker nodes, and running from source
+- [operad.io (English)](https://operad.io/): bots and the wiki, tasks (Code, Checks, Review, Merge), coding agents (Claude Code, Codex, pi, Grok, agy), desktop and iPhone apps, Telegram, worker nodes, and running from source
 - [operad.io/zh (中文)](https://operad.io/zh/): the same page in Simplified Chinese
 
 ## Documentation
 
-The manual below is currently from the previous generation while the new user manual is being written:
-
-- [Overview](https://operad.io/docs/): The operad user manual: what operad is and a page for each subject.
-- [Quickstart](https://operad.io/docs/quickstart/): Start operad: create the home, start serve, open the client.
-- [Setup Dev](https://operad.io/docs/setup-prompt/): Setup Dev: have your bot read a repository and propose the settings that turn dev on for it.
-- [config.json](https://operad.io/docs/config/): The config.json file: where the home is, every section and key, and every plugin's settings.
-- [dev.json and the dev plugin](https://operad.io/docs/dev/): dev.json and the dev plugin: its commands, the reviewer, workers and pools, usage and end results.
-- [Flows in the home](https://operad.io/docs/home-flows/): Your own flows in the home, written as one file each, without a plugin.
-- [Access](https://operad.io/docs/access/): Access profiles, the default profile, access-user.json, always allow, target grants, MCP tools and background runs.
-- [The command line](https://operad.io/docs/cli/): Every operad command and option, its arguments, output and exit code.
-- [The terminal client](https://operad.io/docs/tui/): The terminal client: themes, live updates, states and leaving.
-- [The phone app](https://operad.io/docs/app/): The phone app: pairing, tabs, notifications, chats, attachments, model and effort, and always allow.
-- [The HTTP interface](https://operad.io/docs/http/): The /v1 HTTP interface: the http section, the token, endpoints, events and errors.
-- [Tailscale](https://operad.io/docs/tailscale/): Reaching operad over a Tailscale network: the HTTPS name, pairing the phone app, and what does not work.
-- [MCP server](https://operad.io/docs/mcp/): The MCP server for a lead agent: setup, transport, the Claude Code channel, tools and errors.
-- [Chats and bots](https://operad.io/docs/chats-and-bots/): Chats with an agent, bots, their commands, settings, MCP servers and proposals.
-- [Terminals](https://operad.io/docs/terminal/): Terminals that operad serve keeps: any command or a shell in any folder, from this Mac only.
-- [Memory and the wiki](https://operad.io/docs/memory/): The memory plugin: the shared wiki, a bot's memory and the git history of what a bot wrote.
-- [Telegram](https://operad.io/docs/telegram/): The Telegram plugin: talk to a bot chat from Telegram and answer what waits for you there.
-- [Notifications](https://operad.io/docs/notifications/): The notify command: when it runs, what it gets, and an example script.
-- [Checks](https://operad.io/docs/checks/): Checking a change and reproducing a flaky test.
-- [Environment variables](https://operad.io/docs/environment/): Every OPERAD_ environment variable and the other variables operad reads, with defaults and when each applies.
-- [Troubleshooting](https://operad.io/docs/troubleshooting/): When something does not work: each message operad prints that you can act on, and what to do.
-
-The same documentation in Chinese (中文文档): [https://operad.io/zh/docs/](https://operad.io/zh/docs/)
+- [Docs (English)](https://operad.io/docs/): The manual is coming soon.
+- [文档 (中文)](https://operad.io/zh/docs/): 手册即将上线。
 
 ## Source
 

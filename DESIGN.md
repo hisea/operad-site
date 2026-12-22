@@ -8,6 +8,7 @@ The site brings operad's desktop and iPhone design system straight to the web: *
 - **Four built-in themes.** Follows system `prefers-color-scheme` automatically (`Light` and `Dark`) and offers a four-swatch theme switcher (`Light`, `Dark`, `Paper`, `Paper dark`) matching `Settings > Theme`, paired with theme-matched real native screenshots of the new macOS and iPhone apps.
 - **Focused hero.** Short `Newsreader` title, one short line below it, two buttons (`Run from source`, `Read the manual`), and one theme-matched desktop Inbox screenshot directly beneath — nothing else crowding the fold.
 - **Real product, exact words.** Every app label, state (`Queued`, `Working`, `Pending`, `Done`, `Closed`), step (`Code`, `Checks`, `Review`, `Merge`), filter (`Active`, `Done`, `Closed`, `Scheduled`), and action (`Done`, `Run checks again`, `Done anyway`) follows ADR 0002 D2 in both English and Simplified Chinese. Supported agents listed are Claude Code, Codex, pi, Grok and agy (Antigravity). The interactive Tasks well demonstrates both normal acceptance and the confirmation guard when checks fail.
+- **Coming-soon manual pages.** Old v0.6 generated manual pages (`docs/*`, `zh/docs/*`) and `docs-zh/` sources are removed until the new manual exists. Every Docs link points to `docs/index.html` ("The manual is coming soon.") or `zh/docs/index.html` ("手册即将上线。"), rendered in the same sheet-on-ground design with theme switching.
 - **Zero tracking, no build step.** Plain HTML, CSS, and one small progressive-enhancement script (`board.js`). Old 0.6.x DMG links and analytics beacons are removed.
 
 ## Preview
@@ -16,7 +17,7 @@ The site brings operad's desktop and iPhone design system straight to the web: *
 bunx serve .
 ```
 
-Then open the local URL printed by `serve` (e.g. `/` for English, `/zh/` for Chinese, `/docs/` for the restyled manual).
+Then open the local URL printed by `serve` (e.g. `/` for English, `/zh/` for Chinese, `/docs/` or `/zh/docs/` for Docs).
 
 ## Verification screenshots
 
@@ -35,8 +36,10 @@ Captured in headless Chrome at desktop (1440px) and phone (390px) widths (in `sc
 - `screenshots/zh-desktop-light.png` — Chinese desktop full page, Light theme
 - `screenshots/zh-desktop-dark.png` — Chinese desktop full page, Dark theme
 - `screenshots/zh-phone-light.png` — Chinese phone (390px) full page, Light theme
-- `screenshots/docs-desktop-light.png` — Restyled manual, Light theme
-- `screenshots/docs-desktop-dark.png` — Restyled manual, Dark theme
+- `screenshots/docs-desktop-light.png` — English Docs coming-soon page, Light theme
+- `screenshots/docs-desktop-dark.png` — English Docs coming-soon page, Dark theme
+- `screenshots/docs-zh-desktop-light.png` — Chinese Docs coming-soon page, Light theme
+- `screenshots/docs-phone-light.png` — English Docs coming-soon page (390px), Light theme
 
 Real native app screenshots (committed in `media/`, captured from the new macOS and iOS Native Shell apps against a fake server):
 

@@ -3,35 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>operad 文档</title>
-<meta name="description" content="operad 用户手册：operad 是什么，以及每个主题对应的页面。">
+<title>文档 — operad</title>
+<meta name="description" content="手册即将上线。">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://operad.io/zh/docs/">
 <link rel="alternate" hreflang="en" href="https://operad.io/docs/">
 <link rel="alternate" hreflang="zh-CN" href="https://operad.io/zh/docs/">
 <link rel="alternate" hreflang="x-default" href="https://operad.io/docs/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#fcfcfb" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d0d11" media="(prefers-color-scheme: dark)">
-<meta property="og:type" content="article">
+<meta name="theme-color" content="#E7E7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="operad">
-<meta property="og:title" content="operad 文档">
-<meta property="og:description" content="operad 用户手册：operad 是什么，以及每个主题对应的页面。">
+<meta property="og:title" content="文档 — operad">
+<meta property="og:description" content="手册即将上线。">
 <meta property="og:url" content="https://operad.io/zh/docs/">
 <meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:image" content="https://operad.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="operad 文档">
-<meta name="twitter:description" content="operad 用户手册：operad 是什么，以及每个主题对应的页面。">
+<meta name="twitter:title" content="文档 — operad">
+<meta name="twitter:description" content="手册即将上线。">
 <meta name="twitter:image" content="https://operad.io/og.png">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "TechArticle",
- "headline": "operad",
- "description": "operad 用户手册：operad 是什么，以及每个主题对应的页面。",
+ "@type": "WebPage",
+ "name": "文档 — operad",
+ "description": "手册即将上线。",
  "inLanguage": "zh-CN",
  "url": "https://operad.io/zh/docs/",
  "isPartOf": {
@@ -43,73 +44,74 @@
 </script>
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../style.css">
-<link rel="stylesheet" href="../../docs.css">
+<script>try{var t=localStorage.getItem("operad-theme");if(t==="light"||t==="dark"||t==="paper"||t==="paper-dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
 
-<header class="top board">
-  <a class="tile logo" href="../../zh/" aria-label="operad，回到首页"><svg viewBox="5 2 38 42" width="30" height="33" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.15"><path d="M23.06 32.49L16.75 22.44M26.40 31.52L26.40 22.98M29.74 32.49L36.05 22.44M13.59 16.28L11.13 10.23M16.23 16.29L18.75 10.23"/><circle cx="26.4" cy="37.8" r="5.7"/><circle cx="14.9" cy="19.5" r="2.9"/><circle cx="26.4" cy="19.5" r="2.9"/><circle cx="37.9" cy="19.5" r="2.9"/><circle cx="9.9" cy="7.2" r="2.7"/><circle cx="20.0" cy="7.2" r="2.7"/></g></svg></a>
-  <nav class="tile links" aria-label="章节">
-    <a href="../../zh/">首页</a>
-    <a href="./" aria-current="true">文档</a>
-    <a class="gh end" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
-    <a class="gh" href="https://x.com/zyinghai" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-    <a class="gh lang" href="../../docs/" hreflang="en" lang="en" aria-label="English" title="English"><span>EN</span><i>/</i><b>中</b></a>
+<div class="page-shell" id="top">
+
+<header class="topbar">
+  <a class="brand" href="../" aria-label="operad，回到首页">
+    <img src="../../favicon.svg" width="26" height="26" alt="">
+    <span>operad</span>
+  </a>
+
+  <nav class="topnav" aria-label="章节">
+    <a href="../#tasks">任务</a>
+    <a href="../#bots">Bot 与知识库</a>
+    <a href="../#agents">Agent</a>
+    <a href="../#clients">客户端与机器</a>
+    <a href="../#install">开始用</a>
+    <a href="./" aria-current="page" style="background:var(--hov);color:var(--ink)">文档</a>
   </nav>
-  <a class="tile go" href="../../zh/#install">开始用</a>
+
+  <div class="topbar-right">
+    <div class="theme-swatches" role="group" aria-label="主题">
+      <button type="button" class="swatch" data-set-theme="light" aria-label="浅色" title="浅色" aria-pressed="false"></button>
+      <button type="button" class="swatch" data-set-theme="dark" aria-label="深色" title="深色" aria-pressed="false"></button>
+      <button type="button" class="swatch" data-set-theme="paper" aria-label="纸张" title="纸张" aria-pressed="false"></button>
+      <button type="button" class="swatch" data-set-theme="paper-dark" aria-label="纸张深色" title="纸张深色" aria-pressed="false"></button>
+    </div>
+    <a class="icon-link" href="https://github.com/operad-io/operad" aria-label="GitHub" title="GitHub">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+    </a>
+    <a class="icon-link" href="https://x.com/zyinghai" aria-label="X" title="X">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    </a>
+    <a class="lang-link" href="../../docs/" hreflang="en" lang="en" aria-label="English" title="English"><span>EN</span><i>/</i><b>中</b></a>
+  </div>
 </header>
 
-<div class="docs">
-  <aside class="tile side" aria-label="文档">
-    <details class="side-nav" open>
-      <summary class="s3">文档</summary>
-      <ul>
-        <li><a href="" aria-current="page">概览</a></li>
-        <li><a href="quickstart/">快速上手</a></li>
-        <li><a href="setup-prompt/">Setup Dev</a></li>
-        <li><a href="config/">config.json</a></li>
-        <li><a href="dev/">dev.json 和 dev 插件</a></li>
-        <li><a href="home-flows/">home 中的 flow</a></li>
-        <li><a href="access/">访问</a></li>
-        <li><a href="cli/">命令行</a></li>
-        <li><a href="tui/">终端客户端</a></li>
-        <li><a href="app/">手机 app</a></li>
-        <li><a href="http/">HTTP 接口</a></li>
-        <li><a href="tailscale/">Tailscale</a></li>
-        <li><a href="mcp/">MCP server</a></li>
-        <li><a href="chats-and-bots/">chat 和 bot</a></li>
-        <li><a href="terminal/">终端</a></li>
-        <li><a href="memory/">memory 和 wiki</a></li>
-        <li><a href="telegram/">Telegram</a></li>
-        <li><a href="notifications/">通知</a></li>
-        <li><a href="checks/">检查</a></li>
-        <li><a href="environment/">环境变量</a></li>
-        <li><a href="troubleshooting/">故障排查</a></li>
-      </ul>
-    </details>
-  </aside>
-  <script>if (matchMedia("(max-width: 900px)").matches) document.querySelector(".side-nav").removeAttribute("open")</script>
+<main class="sheet">
+  <section class="band" aria-labelledby="docs-h" style="min-height:min(62svh, 520px);display:flex;flex-direction:column;justify-content:center">
+    <div style="max-width:640px">
+      <p class="eyebrow"><span>文档</span></p>
+      <h1 id="docs-h">手册即将上线。</h1>
+      <p class="lede">新版 operad 的用户手册正在编写中。在此之前，可以在 GitHub 查看项目说明和架构决定记录。</p>
+      <div class="actions">
+        <a class="btn btn-pri" href="https://github.com/operad-io/operad">在 GitHub 查看</a>
+        <a class="btn btn-lift" href="../">返回首页</a>
+      </div>
+    </div>
+  </section>
+</main>
 
-  <main class="tile paper doc" id="top">
-<h1 id="operad">operad</h1>
-<p>operad 是面向编码 agent 的开放编排层。它让 agent（Claude Code、Codex、pi 等）按经过验证的 flow 运行，把发生过的事保留为 history，并在工作需要人的地方联系到人：终端客户端、手机 app、通知、chat。你会看到三类内容：flow、等待人处理的事项（pending）、以及每个 step 做了什么和原因（history）。其余功能由插件提供，例如 <code>dev</code> 插件的计划和任务。</p>
-<p>在 operad 里，编排多个 agent 就是编排任务要走的 flow，而不是给 agent 分派角色。flow 定下一个任务要经过哪些 step、step 之间做哪些检查；哪个 step 由哪个 agent 来做，只是一项可以改的设置。</p>
-<h2 id="pages">页面<a class="anchor" href="#pages" aria-label="链接到本节">#</a></h2>
-<ul><li><a href="../../zh/docs/quickstart/">quickstart</a>：创建 home，启动 <code>serve</code>，打开客户端。</li><li><a href="../../zh/docs/setup-prompt/">setup-prompt</a>：Setup Dev，它让你的 bot 提议 <code>.operad/dev.json</code> 并打开 <code>dev</code>。</li><li><a href="../../zh/docs/config/">config</a>：home 以及 <code>config.json</code> 的每个部分。</li><li><a href="../../zh/docs/dev/">dev</a>：<code>dev.json</code> 和 <code>dev</code> 插件的命令、reviewer、worker 与 pool。</li><li><a href="../../zh/docs/home-flows/">home-flows</a>：以文件形式放在 home 中的你自己的 flow。</li><li><a href="../../zh/docs/access/">access</a>：访问 profile、<code>access-user.json</code> 和 always allow。</li><li><a href="../../zh/docs/cli/">cli</a>：每个命令和选项。</li><li><a href="../../zh/docs/tui/">tui</a>：终端客户端、它的主题和按键。</li><li><a href="../../zh/docs/app/">app</a>：配对与手机 app。</li><li><a href="../../zh/docs/http/">http</a>：<code>/v1</code> 端点、事件和错误。</li><li><a href="../../zh/docs/tailscale/">tailscale</a>：通过 Tailscale 网络访问 <code>serve</code>，以及手机 app 需要的 HTTPS 名称。</li><li><a href="../../zh/docs/mcp/">mcp</a>：供 lead agent 使用的 MCP server。</li><li><a href="../../zh/docs/chats-and-bots/">chats-and-bots</a>：与 agent 的 chat，以及 bot。</li><li><a href="../../zh/docs/terminal/">terminal</a>：由 <code>serve</code> 保留的终端，可以在任何文件夹中。</li><li><a href="../../zh/docs/memory/">memory</a>：bot 的 memory、共享的 wiki，以及 bot 所写内容的 git 历史。</li><li><a href="../../zh/docs/telegram/">telegram</a>：从 Telegram 给 bot 写消息，并回答等待你的事项。</li><li><a href="../../zh/docs/notifications/">notifications</a>：notify 命令。</li><li><a href="../../zh/docs/checks/">checks</a>：检查一项变更，以及复现不稳定的测试。</li><li><a href="../../zh/docs/environment/">environment</a>：每个环境变量。</li><li><a href="../../zh/docs/troubleshooting/">troubleshooting</a>：出问题时怎么办。</li></ul>
-<p>插件作者从 <a href="https://github.com/operad-io/operad/blob/main/docs/plugins/index.md">Writing a plugin</a> 开始。</p>
-    <p class="src"><a href="https://github.com/operad-io/operad/blob/main/docs/user/index.md">查看英文原文</a></p>
-    <nav class="pn" aria-label="上一页和下一页">
-      <span></span>
-      <a class="next" href="quickstart/"><small>下一页</small>快速上手</a>
-    </nav>
-  </main>
-  
-</div>
-
-<footer class="foot docs-foot">
-  <p class="fnote">operad.io · <a href="../../zh/">首页</a> · <a href="https://github.com/operad-io/operad">GitHub</a></p>
+<footer class="site-foot">
+  <div class="foot-left">
+    <img src="../../favicon.svg" width="20" height="20" alt="" style="border-radius:5px">
+    <span>operad.io · MIT 许可</span>
+  </div>
+  <nav class="foot-links" aria-label="页脚">
+    <a href="../">首页</a>
+    <a href="./" aria-current="page">文档</a>
+    <a href="https://github.com/operad-io/operad">GitHub</a>
+    <a href="https://x.com/zyinghai">X</a>
+    <a href="../../docs/" hreflang="en" lang="en">English</a>
+  </nav>
 </footer>
 
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "31131e39474742c7a407a418f67082aa"}'></script><!-- End Cloudflare Web Analytics -->
+</div>
+
+<script src="../../board.js" defer></script>
 </body>
 </html>
