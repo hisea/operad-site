@@ -44,6 +44,23 @@ Built from the `paper` and `paper-dark` tokens (`#2B2722` espresso / `#28231D` d
 ![New operad mark in Paper dark theme at 512, 32, and 16 px](screenshots/mark-specimen-paper-dark.png)
 ![New operad mark in Paper russet at 512, 32, and 16 px](screenshots/mark-specimen-paper-russet.png)
 
+## App icons in four looks (`app-icons/`)
+
+Four selectable app icons matching the desktop and iPhone themes (`light`, `dark`, `paper`, `paper-dark`). Each folder contains the full-bleed vector source (`icon.svg`), the iPhone icon (`AppIcon-1024.png`: 1024×1024, full square, opaque RGB, no transparency), and the macOS icon (`AppIcon-macos-1024.png`: 1024×1024, Apple's continuous rounded square with 824×824 body, 100 px margin, and Apple drop shadow, generated with the same algorithm as `desktop/scripts/macos-icon.ts`):
+
+| Look | Palette (`tokens.json`) | Source SVG | iPhone (1024 px opaque) | macOS (1024 px shaped) | 512 px preview |
+|---|---|---|---|---|---|
+| `light` | `#E7E7EC` stone · `#1A1A1E` ink · `#35569E` now | `app-icons/light/icon.svg` | `app-icons/light/AppIcon-1024.png` | `app-icons/light/AppIcon-macos-1024.png` | `screenshots/app-icon-light-512.png` |
+| `dark` | `#1A1A1E` charcoal · `#EDEDF0` ink · `#8FAEF0` now | `app-icons/dark/icon.svg` | `app-icons/dark/AppIcon-1024.png` | `app-icons/dark/AppIcon-macos-1024.png` | `screenshots/app-icon-dark-512.png` |
+| `paper` | `#E7DFD2` paper · `#2B2722` ink · `#9A4A2B` now | `app-icons/paper/icon.svg` | `app-icons/paper/AppIcon-1024.png` | `app-icons/paper/AppIcon-macos-1024.png` | `screenshots/app-icon-paper-512.png` |
+| `paper-dark` | `#231E19` espresso · `#E8E0D4` ink · `#D08A63` now | `app-icons/paper-dark/icon.svg` | `app-icons/paper-dark/AppIcon-1024.png` | `app-icons/paper-dark/AppIcon-macos-1024.png` | `screenshots/app-icon-paper-dark-512.png` |
+
+![All four operad app icons at 512 px: light, dark, paper, and paper-dark](screenshots/app-icons-four-512.png)
+
+| Light (512 px) | Dark (512 px) | Paper (512 px) | Paper dark (512 px) |
+|---|---|---|---|
+| ![Light 512 px](screenshots/app-icon-light-512.png) | ![Dark 512 px](screenshots/app-icon-dark-512.png) | ![Paper 512 px](screenshots/app-icon-paper-512.png) | ![Paper dark 512 px](screenshots/app-icon-paper-dark-512.png) |
+
 ## Preview
 
 ```sh
