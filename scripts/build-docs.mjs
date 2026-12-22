@@ -236,7 +236,7 @@ const GH_SVG =
 const X_SVG =
   '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>';
 const LOGO_SVG =
-  '<svg viewBox="5 2 38 42" width="30" height="33" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.15"><path d="M23.06 32.49L16.75 22.44M26.40 31.52L26.40 22.98M29.74 32.49L36.05 22.44M13.59 16.28L11.13 10.23M16.23 16.29L18.75 10.23"/><circle cx="26.4" cy="37.8" r="5.7"/><circle cx="14.9" cy="19.5" r="2.9"/><circle cx="26.4" cy="19.5" r="2.9"/><circle cx="37.9" cy="19.5" r="2.9"/><circle cx="9.9" cy="7.2" r="2.7"/><circle cx="20.0" cy="7.2" r="2.7"/></g></svg>';
+  '<svg class="brand-mark" viewBox="0 0 100 100" width="26" height="26" aria-hidden="true"><defs><clipPath id="mk-h"><rect width="100" height="100" rx="22.5"/></clipPath></defs><g clip-path="url(#mk-h)"><rect class="m-bg" width="100" height="100"/><circle class="m-r1" cx="55" cy="74" r="46"/><circle class="m-r2" cx="55" cy="74" r="27"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="m-us" d="M34 45 24 22M34 45 45 22" stroke-width="3.6"/><path class="m-ms" d="M55 74 34 45M55 74V45M55 74 76 45" stroke-width="4.4"/></g><circle class="m-un" cx="24" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-un" cx="45" cy="22" r="5.2" stroke-width="3.4"/><circle class="m-mn" cx="34" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="55" cy="45" r="6.4" stroke-width="4"/><circle class="m-mn" cx="76" cy="45" r="6.4" stroke-width="4"/><circle class="m-rr" cx="55" cy="74" r="11.2" stroke-width="4.6"/><circle class="m-rc" cx="55" cy="74" r="5"/></g><rect class="m-rim" x="0.6" y="0.6" width="98.8" height="98.8" rx="22" fill="none" stroke-width="1.2"/></svg>';
 
 function pageHtml(L, page) {
   const pages = PAGES[L.code];
@@ -328,7 +328,7 @@ ${ld}
 <body>
 
 <header class="top board">
-  <a class="tile logo" href="${rootPrefix}${L.home}" aria-label="${esc(S.homeAria)}"><img src="${rootPrefix}favicon.svg" width="24" height="24" alt="" style="border-radius:5px;display:block"></a>
+  <a class="tile logo" href="${rootPrefix}${L.home}" aria-label="${esc(S.homeAria)}">${LOGO_SVG}</a>
   <nav class="tile links" aria-label="${esc(S.sections)}">
     <a href="${rootPrefix}${L.home}">${S.homeLink}</a>
     <a href="${docsPrefix || "./"}" aria-current="true">${S.docs}</a>

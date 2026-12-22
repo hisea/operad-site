@@ -8,8 +8,26 @@ The site brings operad's desktop and iPhone design system straight to the web: *
 - **Four built-in themes.** Follows system `prefers-color-scheme` automatically (`Light` and `Dark`) and offers a four-swatch theme switcher (`Light`, `Dark`, `Paper`, `Paper dark`) matching `Settings > Theme`, paired with theme-matched real native screenshots of the new macOS and iPhone apps.
 - **Focused hero.** Short `Newsreader` title, one short line below it, two buttons (`Run from source`, `Read the manual`), and one theme-matched desktop Inbox screenshot directly beneath — nothing else crowding the fold.
 - **Real product, exact words.** Every app label, state (`Queued`, `Working`, `Pending`, `Done`, `Closed`), step (`Code`, `Checks`, `Review`, `Merge`), filter (`Active`, `Done`, `Closed`, `Scheduled`), and action (`Done`, `Run checks again`, `Done anyway`) follows ADR 0002 D2 in both English and Simplified Chinese. Supported agents listed are Claude Code, Codex, pi, Grok and agy (Antigravity). The interactive Tasks well demonstrates both normal acceptance and the confirmation guard when checks fail.
+- **New mark in the app palette.** Redesigned from the rooted 6-node operad composition tree (kept from the app icon and wordmark) with every old blue-violet colour (`#5672b3`, `#292d65`) removed. Built exclusively from `desktop/design/system/tokens.json`:
+  - **Light**: `sheet` (`#FFFFFF`), `faint` hairline border (`#DCDCE2`), `fill`/`ground` concentric ripples (`#F4F4F6` / `#E7E7EC`), `past` upper leaves (`#7E7E88`), `ink` primary tree and root ring (`#1A1A1E`), and a single `now` root core (`#35569E`).
+  - **Dark**: `sheet` (`#1C1C21`), `edge` hairline border (`#2B2B32`), `hov`/`fill` concentric ripples (`#222228` / `#282830`), `past` upper leaves (`#85858F`), `ink` primary tree and root ring (`#EDEDF0`), and a single `now` root core (`#8FAEF0`).
+  - **Live site themes**: `favicon.svg` switches Light/Dark via `prefers-color-scheme`, and the inline header/footer mark reads the page's CSS variables so it also adapts to Paper (`#FBF8F2` / `#2B2722` / `#9A4A2B`) and Paper dark (`#231E19` / `#E8E0D4` / `#D08A63`).
 - **Coming-soon manual pages.** Old v0.6 generated manual pages (`docs/*`, `zh/docs/*`) and `docs-zh/` sources are removed until the new manual exists. Every Docs link points to `docs/index.html` ("The manual is coming soon.") or `zh/docs/index.html` ("手册即将上线。"), rendered in the same sheet-on-ground design with theme switching.
 - **Zero tracking, no build step.** Plain HTML, CSS, and one small progressive-enhancement script (`board.js`). Old 0.6.x DMG links and analytics beacons are removed.
+
+## New mark at 16, 32, and 512 px
+
+Light and dark renders of `favicon.svg` at 16×16, 32×32, and 512×512 px (in `screenshots/`, gitignored):
+
+| Size | Light | Dark |
+|---|---|---|
+| 16 × 16 px | `screenshots/mark-light-16.png` | `screenshots/mark-dark-16.png` |
+| 32 × 32 px | `screenshots/mark-light-32.png` | `screenshots/mark-dark-32.png` |
+| 512 × 512 px | `screenshots/mark-light-512.png` | `screenshots/mark-dark-512.png` |
+| Side-by-side specimen | `screenshots/mark-specimen-light.png` | `screenshots/mark-specimen-dark.png` |
+
+![New operad mark in Light theme at 512, 32, and 16 px](screenshots/mark-specimen-light.png)
+![New operad mark in Dark theme at 512, 32, and 16 px](screenshots/mark-specimen-dark.png)
 
 ## Preview
 

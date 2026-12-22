@@ -329,12 +329,42 @@ pre code {
 .brand:hover {
   background: var(--hov);
 }
-.brand img {
+.brand img,
+.brand .brand-mark {
   width: 26px;
   height: 26px;
   border-radius: 6px;
   display: block;
+  flex-shrink: 0;
 }
+.foot-left .brand-mark {
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  display: block;
+  flex-shrink: 0;
+}
+.brand-mark .m-bg { fill: var(--sheet); }
+.brand-mark .m-rim { stroke: var(--faint); }
+.brand-mark .m-r1 { fill: var(--fill); }
+.brand-mark .m-r2 { fill: var(--ground); }
+.brand-mark .m-us { stroke: var(--past); }
+.brand-mark .m-un { fill: var(--sheet); stroke: var(--past); }
+.brand-mark .m-ms { stroke: var(--ink); }
+.brand-mark .m-mn { fill: var(--sheet); stroke: var(--ink); }
+.brand-mark .m-rr { fill: var(--sheet); stroke: var(--ink); }
+.brand-mark .m-rc { fill: var(--now); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .brand-mark .m-rim { stroke: var(--edge); }
+  :root:not([data-theme]) .brand-mark .m-r1 { fill: var(--hov); }
+  :root:not([data-theme]) .brand-mark .m-r2 { fill: var(--fill); }
+}
+:root[data-theme="dark"] .brand-mark .m-rim,
+:root[data-theme="paper-dark"] .brand-mark .m-rim { stroke: var(--edge); }
+:root[data-theme="dark"] .brand-mark .m-r1,
+:root[data-theme="paper-dark"] .brand-mark .m-r1 { fill: var(--hov); }
+:root[data-theme="dark"] .brand-mark .m-r2,
+:root[data-theme="paper-dark"] .brand-mark .m-r2 { fill: var(--fill); }
 
 .topnav {
   display: flex;
