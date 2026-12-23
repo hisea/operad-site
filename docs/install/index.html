@@ -83,38 +83,42 @@
 
   <main class="tile paper doc" id="top">
 <h1 id="install-operad">Install operad</h1>
-<p>operad has two parts: a server that does the work, and apps that show it. Both run on your computer. For now you build them from the source, which takes a handful of commands.</p>
+<p>operad has two parts: a server that does the work, and apps that show it. Both run on your computer. The Mac app brings the server with it, so there is one thing to install.</p>
 <h2 id="what-you-need">What you need<a class="anchor" href="#what-you-need" aria-label="Link to this section">#</a></h2>
-<ul><li><a href="https://bun.com">Bun</a> and git.</li><li>At least one coding agent, installed and signed in: Claude Code, Codex, pi, Grok or Antigravity (agy). operad uses your own accounts.</li><li>For the desktop app: a Mac with <a href="https://nsh.dev">Native Shell</a> (<code>nsh</code>) and Rust.</li></ul>
-<h2 id="1-start-the-server">1. Start the server<a class="anchor" href="#1-start-the-server" aria-label="Link to this section">#</a></h2>
+<ul><li>A Mac with Apple Silicon and macOS 14 or later. Without one, <a href="#from-the-source">run the server from the source</a>.</li><li>git. macOS offers to install it the first time something asks for it.</li><li>At least one coding agent: Claude Code, Codex, pi, Grok or Antigravity (agy). operad uses your own accounts, and the app helps you install the agent and log in.</li></ul>
+<h2 id="1-install-the-app">1. Install the app<a class="anchor" href="#1-install-the-app" aria-label="Link to this section">#</a></h2>
+<p>Download the disk image from <a href="https://github.com/hisea/operad/releases/latest">the latest release</a>, open it and move operad to Applications. Or use Homebrew:</p>
+<pre data-ui><code class="lang-sh">brew install --cask hisea/tap/operad</code></pre>
+<p>The app is signed and notarized by Apple.</p>
+<h2 id="2-open-it">2. Open it<a class="anchor" href="#2-open-it" aria-label="Link to this section">#</a></h2>
+<p>operad asks whether to keep running on this computer. Say <strong>Yes</strong>: tasks and bots then go on when the window is closed, and start again when you log in.</p>
+<p>The page <strong>Get started</strong> shows your agents. Install one or log in where it says so, then make your first bot.</p>
+<h2 id="3-check-that-it-works">3. Check that it works<a class="anchor" href="#3-check-that-it-works" aria-label="Link to this section">#</a></h2>
+<p>At the foot of the app's sidebar it says <strong>This computer</strong> with a green dot. If it does not, run:</p>
+<pre data-ui><code class="lang-sh">operad doctor</code></pre>
+<p>Homebrew puts this command in place. With the disk image, run <code>/Applications/operad.app/Contents/Resources/bin/operad doctor</code>.</p>
+<p>It goes through everything operad needs and prints <code>FAIL</code> beside what is wrong. <a href="../../docs/trouble/">When something goes wrong</a> says what to do about it.</p>
+<h2 id="where-your-things-are">Where your things are<a class="anchor" href="#where-your-things-are" aria-label="Link to this section">#</a></h2>
+<p>Everything is in one folder, <code>~/.operad</code>: your chats, tasks, bots and settings. To make a backup, run <code>operad serve stop</code>, copy the folder, and start again with <code>operad serve restart</code>.</p>
+<h2 id="take-a-new-version">Take a new version<a class="anchor" href="#take-a-new-version" aria-label="Link to this section">#</a></h2>
+<p>The app looks for new versions itself. When one is ready, <strong>Restart to update</strong> shows in the sidebar; the server is updated with it.</p>
+<h2 id="from-the-source">From the source<a class="anchor" href="#from-the-source" aria-label="Link to this section">#</a></h2>
+<p>For Linux, or to change operad itself. You need <a href="https://bun.com">Bun</a>, git and a coding agent.</p>
 <pre data-ui><code class="lang-sh">git clone https://github.com/hisea/operad
 cd operad
 bun install
 bun link
 operad serve install</code></pre>
-<p>The server now runs in the background. It starts again when you log in, and tasks go on when no app is open.</p>
-<h2 id="2-build-the-desktop-app">2. Build the desktop app<a class="anchor" href="#2-build-the-desktop-app" aria-label="Link to this section">#</a></h2>
-<p>In the same folder:</p>
+<p>The server now runs in the background. To take a new version, run <code>git pull</code>, <code>bun install</code> and <code>operad serve restart</code>.</p>
+<p>To build the desktop app too, you need a Mac with <a href="https://nsh.dev">Native Shell</a> (<code>nsh</code>) and Rust. Run this in the same folder and move <code>operad.app</code> from <code>dist/desktop/</code> to Applications:</p>
 <pre data-ui><code class="lang-sh">bun scripts/desktop-package.ts --sign -</code></pre>
-<p>Move <code>operad.app</code> from <code>dist/desktop/</code> to your Applications folder and open it.</p>
-<blockquote><p><code>--sign -</code> makes an app for this computer only. If you have an Apple Developer ID, put its name there instead. Updates need one more step: once you have a bot, ask it how to set them up, and build the app again.</p></blockquote>
-<h2 id="3-check-that-it-works">3. Check that it works<a class="anchor" href="#3-check-that-it-works" aria-label="Link to this section">#</a></h2>
-<p>At the foot of the app's sidebar it says <strong>This computer</strong> with a green dot. If it does not, run:</p>
-<pre data-ui><code class="lang-sh">operad doctor</code></pre>
-<p>It goes through everything operad needs and prints <code>FAIL</code> beside what is wrong. <a href="../../docs/trouble/">When something goes wrong</a> says what to do about it.</p>
-<h2 id="where-your-things-are">Where your things are<a class="anchor" href="#where-your-things-are" aria-label="Link to this section">#</a></h2>
-<p>Everything is in one folder, <code>~/.operad</code>: your chats, tasks, bots and settings. To make a backup, run <code>operad serve stop</code>, copy the folder, and start again with <code>operad serve restart</code>.</p>
-<h2 id="take-a-new-version">Take a new version<a class="anchor" href="#take-a-new-version" aria-label="Link to this section">#</a></h2>
-<pre data-ui><code class="lang-sh">git pull
-bun install
-operad serve restart</code></pre>
 <p>Then go on with <a href="../../docs/first-task/">your first project and task</a>.</p>
     <nav class="pn" aria-label="Previous and next">
       <a class="prev" href="../"><small>Previous</small>Overview</a>
       <a class="next" href="../first-task/"><small>Next</small>Your first project and task</a>
     </nav>
   </main>
-  <aside class="tile toc-wrap"><nav class="toc" aria-label="On this page"><p class="s3">On this page</p><ul><li class="l2"><a href="#what-you-need">What you need</a></li><li class="l2"><a href="#1-start-the-server">1. Start the server</a></li><li class="l2"><a href="#2-build-the-desktop-app">2. Build the desktop app</a></li><li class="l2"><a href="#3-check-that-it-works">3. Check that it works</a></li><li class="l2"><a href="#where-your-things-are">Where your things are</a></li><li class="l2"><a href="#take-a-new-version">Take a new version</a></li></ul></nav></aside>
+  <aside class="tile toc-wrap"><nav class="toc" aria-label="On this page"><p class="s3">On this page</p><ul><li class="l2"><a href="#what-you-need">What you need</a></li><li class="l2"><a href="#1-install-the-app">1. Install the app</a></li><li class="l2"><a href="#2-open-it">2. Open it</a></li><li class="l2"><a href="#3-check-that-it-works">3. Check that it works</a></li><li class="l2"><a href="#where-your-things-are">Where your things are</a></li><li class="l2"><a href="#take-a-new-version">Take a new version</a></li><li class="l2"><a href="#from-the-source">From the source</a></li></ul></nav></aside>
 </div>
 
 <footer class="foot docs-foot">

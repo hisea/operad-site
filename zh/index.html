@@ -117,7 +117,7 @@
       <h1>让 Bot <span class="nb">按你的流程开发。</span></h1>
       <p class="lede">Bot 记得你说过的事，替你开任务；编码 Agent 按你给项目定的步骤做：写代码、跑检查、做审查，也能加你自己的。全都跑在你自己的电脑上，用你已有的 Agent。</p>
       <div class="actions">
-        <a class="btn btn-pri" href="#install">从源码运行</a>
+        <a class="btn btn-pri" href="#install">安装 operad</a>
         <a class="btn btn-lift" href="docs/">阅读手册</a>
       </div>
     </div>
@@ -521,19 +521,16 @@ $ operad node join                      # 在 Worker 机器上运行一次</div>
   <section class="band" id="install" aria-labelledby="install-h">
     <div class="band-head">
       <h2 id="install-h">在你自己的机器上运行。</h2>
-      <p class="band-sub">operad 仍在开发中，目前尚未发布公开安装包，桌面与 iPhone 版本即将推出。你现在就可以克隆仓库从源码构建和运行。</p>
+      <p class="band-sub">Mac App 自带服务器，只要装一样东西。已签名并通过 Apple 公证，之后会自己更新。需要 Apple 芯片的 Mac，macOS 14 或更新。</p>
     </div>
 
     <div class="install-grid">
       <div class="install-box">
-        <pre><code>git clone https://github.com/hisea/operad.git
-cd operad
-bun install
-bun link
-operad serve install</code></pre>
+        <pre><code>brew install --cask hisea/tap/operad</code></pre>
         <div class="install-notes">
-          <p>需要 Bun、git 以及至少一个装好并登录的受支持编码 Agent。打包 macOS 桌面应用需要 macOS、Native Shell（<code>nsh</code>）与 Rust；iPhone 应用从 <code>ios/</code> 用 Xcode 构建。</p>
-          <p><a href="https://github.com/hisea/operad">在 GitHub 查看源码与构建步骤</a> · <a href="docs/">用户手册</a></p>
+          <p>也可以<a href="https://github.com/hisea/operad/releases/latest">下载安装镜像</a>，把 operad 拖进「应用程序」。需要 git 和至少一个编码 Agent，App 会带着你安装和登录。</p>
+          <p>在 Linux 上可以<a href="docs/install/#from-the-source">从源码运行服务器</a>。iPhone App 还没上 App Store，目前要从源码构建。</p>
+          <p><a href="https://github.com/hisea/operad">在 GitHub 查看源码</a> · <a href="docs/">用户手册</a></p>
         </div>
       </div>
 

@@ -83,38 +83,42 @@
 
   <main class="tile paper doc" id="top">
 <h1 id="install-operad">安装 operad</h1>
-<p>operad 分两部分：干活的服务器，和让你看到进展的 App。两样都跑在你自己的电脑上。目前要从源码装，几条命令的事。</p>
+<p>operad 分两部分：干活的服务器，和让你看到进展的 App。两样都跑在你自己的电脑上。Mac App 里带着服务器，所以只要装一样东西。</p>
 <h2 id="what-you-need">需要准备什么<a class="anchor" href="#what-you-need" aria-label="链接到本节">#</a></h2>
-<ul><li><a href="https://bun.com">Bun</a> 和 git。</li><li>至少一个编码 Agent，装好并登录：Claude Code、Codex、pi、Grok 或 Antigravity（agy）。operad 用的是你自己的账号。</li><li>要用桌面 App 的话：一台 Mac，装好 <a href="https://nsh.dev">Native Shell</a>（<code>nsh</code>）和 Rust。</li></ul>
-<h2 id="1-start-the-server">1. 启动服务器<a class="anchor" href="#1-start-the-server" aria-label="链接到本节">#</a></h2>
+<ul><li>一台 Apple 芯片的 Mac，macOS 14 或更新。没有的话，可以<a href="#from-the-source">从源码运行服务器</a>。</li><li>git。macOS 在第一次用到它的时候会提示你安装。</li><li>至少一个编码 Agent：Claude Code、Codex、pi、Grok 或 Antigravity（agy）。operad 用的是你自己的账号，App 会带着你安装和登录。</li></ul>
+<h2 id="1-install-the-app">1. 安装 App<a class="anchor" href="#1-install-the-app" aria-label="链接到本节">#</a></h2>
+<p>从<a href="https://github.com/hisea/operad/releases/latest">最新版本</a>下载安装镜像，打开它，把 operad 拖进「应用程序」。也可以用 Homebrew：</p>
+<pre data-ui><code class="lang-sh">brew install --cask hisea/tap/operad</code></pre>
+<p>App 已签名，并通过了 Apple 公证。</p>
+<h2 id="2-open-it">2. 打开它<a class="anchor" href="#2-open-it" aria-label="链接到本节">#</a></h2>
+<p>operad 会问要不要在这台电脑上一直运行。点<strong>是</strong>：窗口关了，任务和 Bot 照样走，下次登录电脑也会自己启动。</p>
+<p><strong>开始使用</strong>这一页列出你的 Agent。按提示装一个或者登录，然后新建第一个 Bot。</p>
+<h2 id="3-check-that-it-works">3. 确认装好了<a class="anchor" href="#3-check-that-it-works" aria-label="链接到本节">#</a></h2>
+<p>App 侧栏最下面写着<strong>这台电脑</strong>，旁边是绿点，就说明好了。不是的话，运行：</p>
+<pre data-ui><code class="lang-sh">operad doctor</code></pre>
+<p>用 Homebrew 装的，这个命令已经有了。用安装镜像装的，运行 <code>/Applications/operad.app/Contents/Resources/bin/operad doctor</code>。</p>
+<p>它会把 operad 需要的东西查一遍，哪里不对就在哪里标 <code>FAIL</code>。怎么处理见<a href="../../../zh/docs/trouble/">出问题的时候</a>。</p>
+<h2 id="where-your-things-are">东西都放在哪<a class="anchor" href="#where-your-things-are" aria-label="链接到本节">#</a></h2>
+<p>都在 <code>~/.operad</code> 这一个文件夹里：聊天、任务、Bot 和设置。要备份的话，先运行 <code>operad serve stop</code>，复制这个文件夹，再用 <code>operad serve restart</code> 启动。</p>
+<h2 id="take-a-new-version">更新到新版本<a class="anchor" href="#take-a-new-version" aria-label="链接到本节">#</a></h2>
+<p>App 会自己检查新版本。准备好以后，侧栏里会出现<strong>重启以更新</strong>，服务器也跟着一起更新。</p>
+<h2 id="from-the-source">从源码运行<a class="anchor" href="#from-the-source" aria-label="链接到本节">#</a></h2>
+<p>适合 Linux，或者想改 operad 本身的人。需要 <a href="https://bun.com">Bun</a>、git 和一个编码 Agent。</p>
 <pre data-ui><code class="lang-sh">git clone https://github.com/hisea/operad
 cd operad
 bun install
 bun link
 operad serve install</code></pre>
-<p>服务器这就在后台跑起来了。以后每次登录电脑它会自己启动，App 关着的时候任务也照样走。</p>
-<h2 id="2-build-the-desktop-app">2. 打包桌面 App<a class="anchor" href="#2-build-the-desktop-app" aria-label="链接到本节">#</a></h2>
-<p>还在这个文件夹里：</p>
+<p>服务器这就在后台跑起来了。要更新的话，运行 <code>git pull</code>、<code>bun install</code> 和 <code>operad serve restart</code>。</p>
+<p>想自己打包桌面 App，还需要一台装好 <a href="https://nsh.dev">Native Shell</a>（<code>nsh</code>）和 Rust 的 Mac。在同一个文件夹里运行下面这条，再把 <code>dist/desktop/</code> 里的 <code>operad.app</code> 拖进「应用程序」：</p>
 <pre data-ui><code class="lang-sh">bun scripts/desktop-package.ts --sign -</code></pre>
-<p>把 <code>dist/desktop/</code> 里的 <code>operad.app</code> 拖进「应用程序」文件夹，打开它。</p>
-<blockquote><p><code>--sign -</code> 打出来的 App 只能在这台电脑上用。有 Apple 开发者证书的话，换成你的证书名。想让 App 自己更新还要多做一步：等有了 Bot，问它怎么设置，再重新打包一次。</p></blockquote>
-<h2 id="3-check-that-it-works">3. 确认装好了<a class="anchor" href="#3-check-that-it-works" aria-label="链接到本节">#</a></h2>
-<p>App 侧栏最下面写着<strong>这台电脑</strong>，旁边是绿点，就说明好了。不是的话，运行：</p>
-<pre data-ui><code class="lang-sh">operad doctor</code></pre>
-<p>它会把 operad 需要的东西查一遍，哪里不对就在哪里标 <code>FAIL</code>。怎么处理见<a href="../../../zh/docs/trouble/">出问题的时候</a>。</p>
-<h2 id="where-your-things-are">东西都放在哪<a class="anchor" href="#where-your-things-are" aria-label="链接到本节">#</a></h2>
-<p>都在 <code>~/.operad</code> 这一个文件夹里：聊天、任务、Bot 和设置。要备份的话，先运行 <code>operad serve stop</code>，复制这个文件夹，再用 <code>operad serve restart</code> 启动。</p>
-<h2 id="take-a-new-version">更新到新版本<a class="anchor" href="#take-a-new-version" aria-label="链接到本节">#</a></h2>
-<pre data-ui><code class="lang-sh">git pull
-bun install
-operad serve restart</code></pre>
 <p>装好了，接着做<a href="../../../zh/docs/first-task/">第一个项目和任务</a>。</p>
     <nav class="pn" aria-label="上一页和下一页">
       <a class="prev" href="../"><small>上一页</small>概览</a>
       <a class="next" href="../first-task/"><small>下一页</small>第一个项目和任务</a>
     </nav>
   </main>
-  <aside class="tile toc-wrap"><nav class="toc" aria-label="本页目录"><p class="s3">本页目录</p><ul><li class="l2"><a href="#what-you-need">需要准备什么</a></li><li class="l2"><a href="#1-start-the-server">1. 启动服务器</a></li><li class="l2"><a href="#2-build-the-desktop-app">2. 打包桌面 App</a></li><li class="l2"><a href="#3-check-that-it-works">3. 确认装好了</a></li><li class="l2"><a href="#where-your-things-are">东西都放在哪</a></li><li class="l2"><a href="#take-a-new-version">更新到新版本</a></li></ul></nav></aside>
+  <aside class="tile toc-wrap"><nav class="toc" aria-label="本页目录"><p class="s3">本页目录</p><ul><li class="l2"><a href="#what-you-need">需要准备什么</a></li><li class="l2"><a href="#1-install-the-app">1. 安装 App</a></li><li class="l2"><a href="#2-open-it">2. 打开它</a></li><li class="l2"><a href="#3-check-that-it-works">3. 确认装好了</a></li><li class="l2"><a href="#where-your-things-are">东西都放在哪</a></li><li class="l2"><a href="#take-a-new-version">更新到新版本</a></li><li class="l2"><a href="#from-the-source">从源码运行</a></li></ul></nav></aside>
 </div>
 
 <footer class="foot docs-foot">

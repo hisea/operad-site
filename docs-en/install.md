@@ -3,37 +3,29 @@ description: What you need, how to install the server and the desktop app, and h
 ---
 # Install operad
 
-operad has two parts: a server that does the work, and apps that show it. Both run on your computer. For now you build them from the source, which takes a handful of commands.
+operad has two parts: a server that does the work, and apps that show it. Both run on your computer. The Mac app brings the server with it, so there is one thing to install.
 
 ## What you need
 
-- [Bun](https://bun.com) and git.
-- At least one coding agent, installed and signed in: Claude Code, Codex, pi, Grok or Antigravity (agy). operad uses your own accounts.
-- For the desktop app: a Mac with [Native Shell](https://nsh.dev) (`nsh`) and Rust.
+- A Mac with Apple Silicon and macOS 14 or later. Without one, [run the server from the source](#from-the-source).
+- git. macOS offers to install it the first time something asks for it.
+- At least one coding agent: Claude Code, Codex, pi, Grok or Antigravity (agy). operad uses your own accounts, and the app helps you install the agent and log in.
 
-## 1. Start the server
+## 1. Install the app
 
-```sh
-git clone https://github.com/hisea/operad
-cd operad
-bun install
-bun link
-operad serve install
-```
-
-The server now runs in the background. It starts again when you log in, and tasks go on when no app is open.
-
-## 2. Build the desktop app
-
-In the same folder:
+Download the disk image from [the latest release](https://github.com/hisea/operad/releases/latest), open it and move operad to Applications. Or use Homebrew:
 
 ```sh
-bun scripts/desktop-package.ts --sign -
+brew install --cask hisea/tap/operad
 ```
 
-Move `operad.app` from `dist/desktop/` to your Applications folder and open it.
+The app is signed and notarized by Apple.
 
-> `--sign -` makes an app for this computer only. If you have an Apple Developer ID, put its name there instead. Updates need one more step: once you have a bot, ask it how to set them up, and build the app again.
+## 2. Open it
+
+operad asks whether to keep running on this computer. Say **Yes**: tasks and bots then go on when the window is closed, and start again when you log in.
+
+The page **Get started** shows your agents. Install one or log in where it says so, then make your first bot.
 
 ## 3. Check that it works
 
@@ -43,6 +35,8 @@ At the foot of the app's sidebar it says **This computer** with a green dot. If 
 operad doctor
 ```
 
+Homebrew puts this command in place. With the disk image, run `/Applications/operad.app/Contents/Resources/bin/operad doctor`.
+
 It goes through everything operad needs and prints `FAIL` beside what is wrong. [When something goes wrong](trouble.md) says what to do about it.
 
 ## Where your things are
@@ -51,10 +45,26 @@ Everything is in one folder, `~/.operad`: your chats, tasks, bots and settings. 
 
 ## Take a new version
 
+The app looks for new versions itself. When one is ready, **Restart to update** shows in the sidebar; the server is updated with it.
+
+## From the source
+
+For Linux, or to change operad itself. You need [Bun](https://bun.com), git and a coding agent.
+
 ```sh
-git pull
+git clone https://github.com/hisea/operad
+cd operad
 bun install
-operad serve restart
+bun link
+operad serve install
+```
+
+The server now runs in the background. To take a new version, run `git pull`, `bun install` and `operad serve restart`.
+
+To build the desktop app too, you need a Mac with [Native Shell](https://nsh.dev) (`nsh`) and Rust. Run this in the same folder and move `operad.app` from `dist/desktop/` to Applications:
+
+```sh
+bun scripts/desktop-package.ts --sign -
 ```
 
 Then go on with [your first project and task](first-task.md).

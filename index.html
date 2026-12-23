@@ -117,7 +117,7 @@
       <h1>Make your bots follow your development process.</h1>
       <p class="lede">Bots remember what you tell them and open tasks for you. Coding agents take each task through the steps you set for the project: code, checks, review, or your own. It all runs on your computer, with the agents you already use.</p>
       <div class="actions">
-        <a class="btn btn-pri" href="#install">Run from source</a>
+        <a class="btn btn-pri" href="#install">Install operad</a>
         <a class="btn btn-lift" href="docs/">Read the manual</a>
       </div>
     </div>
@@ -525,19 +525,16 @@ $ operad node join                      # once on the worker machine</div>
   <section class="band" id="install" aria-labelledby="install-h">
     <div class="band-head">
       <h2 id="install-h">Run it on your own machine.</h2>
-      <p class="band-sub">operad is in active development. There is no public package or app download yet — builds are coming soon. Today you can clone the repository and run the server and apps from source.</p>
+      <p class="band-sub">The Mac app brings its server with it: one thing to install, signed and notarized, and it updates itself. For Macs with Apple Silicon and macOS 14 or later.</p>
     </div>
 
     <div class="install-grid">
       <div class="install-box">
-        <pre><code>git clone https://github.com/hisea/operad.git
-cd operad
-bun install
-bun link
-operad serve install</code></pre>
+        <pre><code>brew install --cask hisea/tap/operad</code></pre>
         <div class="install-notes">
-          <p>You need Bun, git, and at least one supported coding agent installed and signed in. Packaging the macOS desktop app needs macOS, Native Shell (<code>nsh</code>) and Rust; building the iPhone app uses Xcode from <code>ios/</code>.</p>
-          <p><a href="https://github.com/hisea/operad">Source and build steps on GitHub</a> · <a href="docs/">User manual</a></p>
+          <p>Or <a href="https://github.com/hisea/operad/releases/latest">download the disk image</a> and move operad to Applications. You need git and at least one coding agent; the app helps you install one and log in.</p>
+          <p>On Linux, <a href="docs/install/#from-the-source">run the server from the source</a>. The iPhone app is not in the App Store yet; it can be built from the source.</p>
+          <p><a href="https://github.com/hisea/operad">Source on GitHub</a> · <a href="docs/">User manual</a></p>
         </div>
       </div>
 

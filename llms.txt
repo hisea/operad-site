@@ -4,7 +4,7 @@
 
 ## Pages
 
-- [operad.io (English)](https://operad.io/): bots and the wiki, tasks (Code, Checks, Review, Merge), coding agents, desktop and iPhone apps, Telegram, worker nodes, and running from source
+- [operad.io (English)](https://operad.io/): bots and the wiki, tasks (Code, Checks, Review, Merge), coding agents, desktop and iPhone apps, Telegram, worker nodes, and installing
 - [operad.io/zh (中文)](https://operad.io/zh/): the same page in Simplified Chinese
 
 ## Documentation

@@ -424,7 +424,7 @@ writeFileSync(
 
 ## Pages
 
-- [operad.io (English)](${SITE}/): bots and the wiki, tasks (Code, Checks, Review, Merge), coding agents, desktop and iPhone apps, Telegram, worker nodes, and running from source
+- [operad.io (English)](${SITE}/): bots and the wiki, tasks (Code, Checks, Review, Merge), coding agents, desktop and iPhone apps, Telegram, worker nodes, and installing
 - [operad.io/zh (中文)](${SITE}/zh/): the same page in Simplified Chinese
 
 ## Documentation
